@@ -1,0 +1,12 @@
+quantity	value
+n_domains	157
+n_permutations	20
+median_icc_shipped	0.4440
+median_icc_permuted_mean	0.4276
+median_icc_permuted_sd	0.0182
+median_icc_max_abs_change	0.0671
+sign_stable_shipped	0.6040
+sign_stable_permuted_mean	0.6151
+sign_stable_permuted_sd	0.0088
+rel_sd_shipped	0.701
+rel_sd_permuted_mean	0.688

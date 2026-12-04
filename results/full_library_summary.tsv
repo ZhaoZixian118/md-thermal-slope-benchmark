@@ -1,0 +1,15 @@
+stratifier	group	n_domains	median_icc_slope_3	q25	q75	median_icc_slope_5	median_icc_rmsf320	frac_icc_slope_lt0	frac_icc_slope_ge0.8	median_kappa
+all	all domains	5398	0.494	0.025	0.718	0.787	0.947	0.241	0.138	0.507
+cath_class	1 mainly alpha	1632	0.31	-0.334	0.617	0.788	0.931	0.35	0.081	0.622
+cath_class	2 mainly beta	1382	0.544	0.131	0.751	0.759	0.956	0.203	0.173	0.495
+cath_class	3 alpha/beta	948	0.522	0.111	0.727	0.764	0.953	0.21	0.136	0.483
+length	<= 81 res	1369	0.121	-0.619	0.532	0.82	0.931	0.443	0.059	0.638
+length	81-114 res	1333	0.408	-0.06	0.664	0.717	0.951	0.276	0.098	0.58
+length	114-169 res	1355	0.573	0.219	0.742	0.727	0.952	0.166	0.159	0.518
+length	> 169 res	1341	0.663	0.471	0.792	0.846	0.948	0.075	0.236	0.352
+class_x_length	class 1, short	1031	0.131	-0.67	0.494	0.818	0.925	0.453	0.045	0.69
+class_x_length	class 1, long	601	0.531	0.182	0.708	0.746	0.939	0.175	0.143	0.524
+class_x_length	class 2, short	716	0.38	-0.127	0.696	0.714	0.954	0.291	0.115	0.557
+class_x_length	class 2, long	666	0.643	0.395	0.789	0.79	0.956	0.11	0.236	0.444
+class_x_length	class 3, short	531	0.361	-0.158	0.662	0.691	0.96	0.296	0.098	0.571
+class_x_length	class 3, long	417	0.624	0.435	0.763	0.804	0.947	0.101	0.185	0.41

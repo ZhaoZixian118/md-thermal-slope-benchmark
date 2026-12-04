@@ -1,0 +1,3 @@
+pool	n_proteins	rho_slope	rho_rmsf379	partial_rho	partial_q25	partial_q75
+ProTherm DDG	15	-0.284	-0.220	0.103	-0.105	0.202
+Domainome DDG	21	-0.195	-0.374	0.139	0.060	0.258

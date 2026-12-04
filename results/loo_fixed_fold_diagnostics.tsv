@@ -1,0 +1,665 @@
+pool	model	protein	fe_iterations	fe_converged	fe_hessian_condition	cond_success	cond_iterations	cond_max_grad	cond_max_abs_beta	seconds
+Domainome|prereg	M0 protein only	O14776	6	True	75044.060	True	0	0.000	0.0000	0.00
+Domainome|prereg	M0 protein only	O14907	6	True	72933.475	True	0	0.000	0.0000	0.00
+Domainome|prereg	M0 protein only	O75334	6	True	71261.681	True	0	0.000	0.0000	0.00
+Domainome|prereg	M0 protein only	O75554	6	True	72581.493	True	0	0.000	0.0000	0.00
+Domainome|prereg	M0 protein only	P54274	6	True	71390.122	True	0	0.000	0.0000	0.00
+Domainome|prereg	M0 protein only	P61978	6	True	70209.742	True	0	0.000	0.0000	0.00
+Domainome|prereg	M0 protein only	Q01826	6	True	68285.120	True	0	0.000	0.0000	0.00
+Domainome|prereg	M0 protein only	Q02410	6	True	69212.860	True	0	0.000	0.0000	0.00
+Domainome|prereg	M0 protein only	Q05066	6	True	68523.746	True	0	0.000	0.0000	0.00
+Domainome|prereg	M0 protein only	Q07157	6	True	72956.927	True	0	0.000	0.0000	0.00
+Domainome|prereg	M0 protein only	Q495M9	6	True	66841.762	True	0	0.000	0.0000	0.00
+Domainome|prereg	M0 protein only	Q6P3W2	6	True	72055.909	True	0	0.000	0.0000	0.00
+Domainome|prereg	M0 protein only	Q7Z6G8	6	True	66793.139	True	0	0.000	0.0000	0.00
+Domainome|prereg	M0 protein only	Q86UR5	6	True	64753.414	True	0	0.000	0.0000	0.00
+Domainome|prereg	M0 protein only	Q8IV48	6	True	71230.519	True	0	0.000	0.0000	0.00
+Domainome|prereg	M0 protein only	Q92945	6	True	71103.209	True	0	0.000	0.0000	0.00
+Domainome|prereg	M0 protein only	Q9NR80	6	True	72288.641	True	0	0.000	0.0000	0.00
+Domainome|prereg	M0 protein only	Q9Y6X8	6	True	67112.582	True	0	0.000	0.0000	0.00
+Domainome|prereg	M1 + RSA	O14776	9	True	111526.439	True	8	0.000	2.1404	0.08
+Domainome|prereg	M1 + RSA	O14907	7	True	107509.022	True	8	0.000	2.0838	0.08
+Domainome|prereg	M1 + RSA	O75334	7	True	105414.813	True	8	0.000	2.0532	0.09
+Domainome|prereg	M1 + RSA	O75554	8	True	108403.741	True	8	0.000	2.1216	0.09
+Domainome|prereg	M1 + RSA	P54274	7	True	106066.859	True	8	0.000	2.0657	0.09
+Domainome|prereg	M1 + RSA	P61978	7	True	102912.490	True	8	0.000	2.0284	0.13
+Domainome|prereg	M1 + RSA	Q01826	7	True	98893.123	True	8	0.000	2.0638	0.21
+Domainome|prereg	M1 + RSA	Q02410	7	True	104892.073	True	8	0.000	1.9877	0.43
+Domainome|prereg	M1 + RSA	Q05066	7	True	100850.061	True	8	0.000	2.0335	0.42
+Domainome|prereg	M1 + RSA	Q07157	7	True	107533.889	True	8	0.000	2.0819	0.09
+Domainome|prereg	M1 + RSA	Q495M9	8	True	99089.555	True	8	0.000	2.1563	0.21
+Domainome|prereg	M1 + RSA	Q6P3W2	8	True	107894.891	True	8	0.000	2.1164	0.58
+Domainome|prereg	M1 + RSA	Q7Z6G8	8	True	98199.204	True	9	0.000	2.2310	0.26
+Domainome|prereg	M1 + RSA	Q86UR5	9	True	95731.706	True	8	0.000	2.1437	0.08
+Domainome|prereg	M1 + RSA	Q8IV48	8	True	104469.684	True	8	0.000	2.1329	0.08
+Domainome|prereg	M1 + RSA	Q92945	7	True	104268.194	True	8	0.000	2.0679	0.09
+Domainome|prereg	M1 + RSA	Q9NR80	7	True	107748.108	True	8	0.000	2.0667	0.20
+Domainome|prereg	M1 + RSA	Q9Y6X8	7	True	100971.086	True	8	0.000	2.0185	0.22
+Domainome|prereg	M2 + conservation	O14776	8	True	134031.281	True	10	0.000	1.8841	0.56
+Domainome|prereg	M2 + conservation	O14907	8	True	128625.191	True	11	0.000	1.8197	0.17
+Domainome|prereg	M2 + conservation	O75334	8	True	127992.423	True	11	0.000	1.7650	0.11
+Domainome|prereg	M2 + conservation	O75554	8	True	129973.143	True	11	0.000	1.8531	0.11
+Domainome|prereg	M2 + conservation	P54274	8	True	126970.349	True	10	0.000	1.8096	0.10
+Domainome|prereg	M2 + conservation	P61978	10	True	122117.399	True	10	0.000	1.7801	0.10
+Domainome|prereg	M2 + conservation	Q01826	8	True	119903.826	True	10	0.000	1.7987	0.10
+Domainome|prereg	M2 + conservation	Q02410	8	True	127290.278	True	10	0.000	1.6385	0.11
+Domainome|prereg	M2 + conservation	Q05066	8	True	120908.937	True	10	0.000	1.7720	0.15
+Domainome|prereg	M2 + conservation	Q07157	10	True	128816.883	True	10	0.000	1.8190	0.21
+Domainome|prereg	M2 + conservation	Q495M9	8	True	120605.702	True	10	0.000	1.8834	0.27
+Domainome|prereg	M2 + conservation	Q6P3W2	8	True	129897.862	True	10	0.000	1.8632	0.16
+Domainome|prereg	M2 + conservation	Q7Z6G8	8	True	118298.510	True	10	0.000	1.9727	0.18
+Domainome|prereg	M2 + conservation	Q86UR5	8	True	112683.108	False	9	0.000	1.9056	0.38
+Domainome|prereg	M2 + conservation	Q8IV48	8	True	125289.167	True	11	0.000	1.8770	0.13
+Domainome|prereg	M2 + conservation	Q92945	10	True	124620.843	True	10	0.000	1.8059	0.10
+Domainome|prereg	M2 + conservation	Q9NR80	8	True	129007.871	True	10	0.000	1.8084	0.10
+Domainome|prereg	M2 + conservation	Q9Y6X8	8	True	120848.784	True	10	0.000	1.7785	0.12
+Domainome|prereg	M3 + AA class	O14776	8	True	151105.122	True	27	0.000	2.9818	0.48
+Domainome|prereg	M3 + AA class	O14907	8	True	145209.677	True	25	0.000	3.0173	0.43
+Domainome|prereg	M3 + AA class	O75334	8	True	144645.126	True	25	0.000	2.9344	0.37
+Domainome|prereg	M3 + AA class	O75554	8	True	146171.672	True	26	0.000	2.2851	0.34
+Domainome|prereg	M3 + AA class	P54274	8	True	142664.025	True	26	0.000	3.0009	0.28
+Domainome|prereg	M3 + AA class	P61978	8	True	137155.706	True	25	0.000	2.9887	0.29
+Domainome|prereg	M3 + AA class	Q01826	8	True	133573.352	True	24	0.000	3.0991	0.36
+Domainome|prereg	M3 + AA class	Q02410	8	True	142451.575	True	27	0.000	2.7280	0.38
+Domainome|prereg	M3 + AA class	Q05066	8	True	137373.446	True	23	0.000	3.1522	0.32
+Domainome|prereg	M3 + AA class	Q07157	8	True	145977.650	True	24	0.000	2.9560	0.42
+Domainome|prereg	M3 + AA class	Q495M9	13	True	131470.525	True	64	0.000	33.5296	0.96
+Domainome|prereg	M3 + AA class	Q6P3W2	8	True	146372.210	True	23	0.000	3.0266	0.39
+Domainome|prereg	M3 + AA class	Q7Z6G8	8	True	132146.768	True	24	0.000	3.0580	0.31
+Domainome|prereg	M3 + AA class	Q86UR5	8	True	126483.272	True	27	0.000	3.0799	0.27
+Domainome|prereg	M3 + AA class	Q8IV48	9	True	139120.154	True	25	0.000	3.0595	0.30
+Domainome|prereg	M3 + AA class	Q92945	8	True	139700.216	True	26	0.000	3.1130	0.33
+Domainome|prereg	M3 + AA class	Q9NR80	9	True	144971.223	True	26	0.000	3.0238	0.27
+Domainome|prereg	M3 + AA class	Q9Y6X8	8	True	139292.358	True	24	0.000	2.0762	0.28
+Domainome|prereg	M4 + RMSF@320	O14776	9	True	173816.333	True	31	0.000	3.0324	0.31
+Domainome|prereg	M4 + RMSF@320	O14907	8	True	166577.176	True	29	0.000	3.0594	0.29
+Domainome|prereg	M4 + RMSF@320	O75334	8	True	167143.638	True	29	0.000	2.9960	0.28
+Domainome|prereg	M4 + RMSF@320	O75554	9	True	168616.457	True	34	0.000	2.3196	0.33
+Domainome|prereg	M4 + RMSF@320	P54274	9	True	164619.742	True	30	0.000	3.0366	0.31
+Domainome|prereg	M4 + RMSF@320	P61978	8	True	158063.112	True	32	0.000	3.0976	0.37
+Domainome|prereg	M4 + RMSF@320	Q01826	8	True	153746.890	True	27	0.000	3.0874	0.26
+Domainome|prereg	M4 + RMSF@320	Q02410	8	True	163386.265	True	35	0.000	2.7357	0.35
+Domainome|prereg	M4 + RMSF@320	Q05066	8	True	157550.033	True	30	0.000	3.0746	0.30
+Domainome|prereg	M4 + RMSF@320	Q07157	8	True	168793.573	True	34	0.000	2.9341	0.33
+Domainome|prereg	M4 + RMSF@320	Q495M9	16	True	149589.039	True	75	0.000	34.6413	0.69
+Domainome|prereg	M4 + RMSF@320	Q6P3W2	9	True	169191.364	True	28	0.000	3.0831	0.31
+Domainome|prereg	M4 + RMSF@320	Q7Z6G8	8	True	154823.971	True	34	0.000	3.1031	0.31
+Domainome|prereg	M4 + RMSF@320	Q86UR5	8	True	145667.853	True	28	0.000	3.1657	0.27
+Domainome|prereg	M4 + RMSF@320	Q8IV48	9	True	160553.154	True	29	0.000	3.1222	1.51
+Domainome|prereg	M4 + RMSF@320	Q92945	8	True	160971.325	True	28	0.000	3.1646	0.67
+Domainome|prereg	M4 + RMSF@320	Q9NR80	9	True	167372.399	True	32	0.000	3.0680	3.08
+Domainome|prereg	M4 + RMSF@320	Q9Y6X8	8	True	160728.375	True	29	0.000	2.1476	0.96
+Domainome|prereg	M5 + slope	O14776	9	True	184184.285	True	32	0.000	2.9660	1.77
+Domainome|prereg	M5 + slope	O14907	8	True	176099.219	True	35	0.000	2.9964	0.33
+Domainome|prereg	M5 + slope	O75334	8	True	176665.729	True	35	0.000	2.9153	0.34
+Domainome|prereg	M5 + slope	O75554	9	True	179305.834	True	38	0.000	2.2438	0.42
+Domainome|prereg	M5 + slope	P54274	9	True	174463.308	True	39	0.000	2.9862	0.42
+Domainome|prereg	M5 + slope	P61978	8	True	167974.323	True	31	0.000	3.0223	0.28
+Domainome|prereg	M5 + slope	Q01826	8	True	162723.473	True	41	0.000	3.0062	0.40
+Domainome|prereg	M5 + slope	Q02410	8	True	173007.395	True	33	0.000	2.6206	0.36
+Domainome|prereg	M5 + slope	Q05066	8	True	166673.379	True	38	0.000	3.0467	0.35
+Domainome|prereg	M5 + slope	Q07157	9	True	179540.624	True	42	0.000	2.9412	0.86
+Domainome|prereg	M5 + slope	Q495M9	13	True	160701.209	True	88	0.000	33.8399	1.11
+Domainome|prereg	M5 + slope	Q6P3W2	9	True	179711.337	True	34	0.000	3.0098	1.60
+Domainome|prereg	M5 + slope	Q7Z6G8	8	True	164396.709	True	32	0.000	3.0368	2.53
+Domainome|prereg	M5 + slope	Q86UR5	9	True	153488.004	True	35	0.000	3.0850	1.55
+Domainome|prereg	M5 + slope	Q8IV48	9	True	171002.058	True	42	0.000	3.0596	0.57
+Domainome|prereg	M5 + slope	Q92945	8	True	170460.630	True	31	0.000	3.1471	0.29
+Domainome|prereg	M5 + slope	Q9NR80	8	True	177582.368	True	37	0.000	3.0047	0.37
+Domainome|prereg	M5 + slope	Q9Y6X8	8	True	171604.509	True	37	0.000	2.2155	0.36
+Domainome|prereg	M6 + slope + SeqDance	O14776	9	True	195832.265	True	43	0.000	3.0784	0.51
+Domainome|prereg	M6 + slope + SeqDance	O14907	8	True	187101.977	True	40	0.000	3.0689	0.38
+Domainome|prereg	M6 + slope + SeqDance	O75334	8	True	188249.217	True	45	0.000	2.9882	0.52
+Domainome|prereg	M6 + slope + SeqDance	O75554	9	True	190656.631	True	43	0.000	2.3106	0.50
+Domainome|prereg	M6 + slope + SeqDance	P54274	9	True	186318.838	True	37	0.000	3.0389	2.04
+Domainome|prereg	M6 + slope + SeqDance	P61978	8	True	178406.389	True	34	0.000	3.0619	0.95
+Domainome|prereg	M6 + slope + SeqDance	Q01826	8	True	172854.186	True	44	0.000	3.0787	0.40
+Domainome|prereg	M6 + slope + SeqDance	Q02410	8	True	182509.741	True	50	0.000	2.6719	0.51
+Domainome|prereg	M6 + slope + SeqDance	Q05066	8	True	179532.541	True	46	0.000	3.0694	0.98
+Domainome|prereg	M6 + slope + SeqDance	Q07157	9	True	190428.786	True	38	0.000	3.0152	0.38
+Domainome|prereg	M6 + slope + SeqDance	Q495M9	13	True	170701.969	True	88	0.000	32.4133	0.90
+Domainome|prereg	M6 + slope + SeqDance	Q6P3W2	8	True	191175.595	True	42	0.000	3.0858	0.43
+Domainome|prereg	M6 + slope + SeqDance	Q7Z6G8	9	True	175331.903	True	39	0.000	3.1483	0.37
+Domainome|prereg	M6 + slope + SeqDance	Q86UR5	9	True	161740.371	True	46	0.000	3.0962	0.44
+Domainome|prereg	M6 + slope + SeqDance	Q8IV48	9	True	181418.214	True	46	0.000	3.1520	0.51
+Domainome|prereg	M6 + slope + SeqDance	Q92945	8	True	181646.799	True	38	0.000	3.2030	0.36
+Domainome|prereg	M6 + slope + SeqDance	Q9NR80	9	True	188876.867	True	43	0.000	3.0480	0.46
+Domainome|prereg	M6 + slope + SeqDance	Q9Y6X8	8	True	182627.709	True	42	0.000	2.2329	0.40
+Domainome|prereg	M4b + SeqDance (paper order, no slope)	O14776	9	True	186505.114	True	36	0.000	3.1350	0.41
+Domainome|prereg	M4b + SeqDance (paper order, no slope)	O14907	8	True	178427.456	True	35	0.000	3.1213	0.40
+Domainome|prereg	M4b + SeqDance (paper order, no slope)	O75334	8	True	179660.418	True	36	0.000	3.0571	0.31
+Domainome|prereg	M4b + SeqDance (paper order, no slope)	O75554	9	True	180918.519	False	37	0.000	2.3683	0.61
+Domainome|prereg	M4b + SeqDance (paper order, no slope)	P54274	9	True	177370.019	True	39	0.000	3.0790	0.38
+Domainome|prereg	M4b + SeqDance (paper order, no slope)	P61978	8	True	169290.080	True	33	0.000	3.1275	0.45
+Domainome|prereg	M4b + SeqDance (paper order, no slope)	Q01826	8	True	164529.734	True	39	0.000	3.1541	0.39
+Domainome|prereg	M4b + SeqDance (paper order, no slope)	Q02410	8	True	173995.849	True	34	0.000	2.7819	1.33
+Domainome|prereg	M4b + SeqDance (paper order, no slope)	Q05066	8	True	171254.940	True	32	0.000	3.1004	-0.71
+Domainome|prereg	M4b + SeqDance (paper order, no slope)	Q07157	8	True	180844.080	True	31	0.000	2.9981	0.37
+Domainome|prereg	M4b + SeqDance (paper order, no slope)	Q495M9	13	True	160477.326	True	74	0.000	32.5321	0.91
+Domainome|prereg	M4b + SeqDance (paper order, no slope)	Q6P3W2	9	True	181771.241	True	34	0.000	3.1381	0.34
+Domainome|prereg	M4b + SeqDance (paper order, no slope)	Q7Z6G8	9	True	167051.089	True	36	0.000	3.1835	0.34
+Domainome|prereg	M4b + SeqDance (paper order, no slope)	Q86UR5	9	True	154811.209	True	38	0.000	3.1547	0.37
+Domainome|prereg	M4b + SeqDance (paper order, no slope)	Q8IV48	9	True	172128.005	True	36	0.000	3.1942	0.35
+Domainome|prereg	M4b + SeqDance (paper order, no slope)	Q92945	8	True	172936.299	True	39	0.000	3.2072	0.40
+Domainome|prereg	M4b + SeqDance (paper order, no slope)	Q9NR80	9	True	179640.817	True	35	0.000	3.0980	0.37
+Domainome|prereg	M4b + SeqDance (paper order, no slope)	Q9Y6X8	8	True	172543.458	True	35	0.000	2.1577	0.34
+Domainome|all	M0 protein only	O14776	6	True	135162.101	True	0	0.000	0.0000	0.00
+Domainome|all	M0 protein only	O14907	5	True	122833.815	True	0	0.000	0.0000	0.00
+Domainome|all	M0 protein only	O75334	5	True	124088.474	True	0	0.000	0.0000	0.00
+Domainome|all	M0 protein only	O75554	6	True	125002.794	True	0	0.000	0.0000	0.00
+Domainome|all	M0 protein only	P54274	6	True	125196.455	True	0	0.000	0.0000	0.00
+Domainome|all	M0 protein only	P61978	6	True	127356.223	True	0	0.000	0.0000	0.00
+Domainome|all	M0 protein only	Q01826	5	True	126415.700	True	0	0.000	0.0000	0.00
+Domainome|all	M0 protein only	Q02410	5	True	122073.248	True	0	0.000	0.0000	0.00
+Domainome|all	M0 protein only	Q05066	6	True	123251.336	True	0	0.000	0.0000	0.00
+Domainome|all	M0 protein only	Q06787	6	True	127375.778	True	0	0.000	0.0000	0.00
+Domainome|all	M0 protein only	Q07157	6	True	124962.503	True	0	0.000	0.0000	0.00
+Domainome|all	M0 protein only	Q495M9	6	True	124962.503	True	0	0.000	0.0000	0.00
+Domainome|all	M0 protein only	Q6P3W2	5	True	125679.314	True	0	0.000	0.0000	0.00
+Domainome|all	M0 protein only	Q7Z6G8	5	True	124982.305	True	0	0.000	0.0000	0.00
+Domainome|all	M0 protein only	Q86UR5	5	True	122073.248	True	0	0.000	0.0000	0.00
+Domainome|all	M0 protein only	Q8IV48	6	True	129227.593	True	0	0.000	0.0000	0.00
+Domainome|all	M0 protein only	Q92945	6	True	127356.223	True	0	0.000	0.0000	0.00
+Domainome|all	M0 protein only	Q9BYW2	5	True	129269.910	True	0	0.000	0.0000	0.00
+Domainome|all	M0 protein only	Q9NR80	5	True	126734.181	True	0	0.000	0.0000	0.00
+Domainome|all	M0 protein only	Q9Y6X8	5	True	125318.772	True	0	0.000	0.0000	0.00
+Domainome|all	M1 + RSA	O14776	7	True	211406.460	True	8	0.000	2.0999	0.16
+Domainome|all	M1 + RSA	O14907	7	True	192603.518	True	8	0.000	2.0903	0.16
+Domainome|all	M1 + RSA	O75334	8	True	196113.257	True	8	0.000	2.1210	0.22
+Domainome|all	M1 + RSA	O75554	8	True	197088.623	True	8	0.000	2.1261	0.18
+Domainome|all	M1 + RSA	P54274	7	True	198656.877	True	8	0.000	2.0347	0.27
+Domainome|all	M1 + RSA	P61978	7	True	199737.579	True	8	0.000	2.0504	0.16
+Domainome|all	M1 + RSA	Q01826	7	True	197248.578	True	8	0.000	2.0714	0.15
+Domainome|all	M1 + RSA	Q02410	7	True	192393.585	True	8	0.000	2.0386	0.14
+Domainome|all	M1 + RSA	Q05066	8	True	194993.756	True	8	0.000	2.1143	0.15
+Domainome|all	M1 + RSA	Q06787	7	True	199129.798	True	8	0.000	2.0594	0.13
+Domainome|all	M1 + RSA	Q07157	7	True	197006.609	True	8	0.000	2.0727	0.13
+Domainome|all	M1 + RSA	Q495M9	7	True	197170.125	True	8	0.000	2.1111	0.16
+Domainome|all	M1 + RSA	Q6P3W2	7	True	197496.743	True	8	0.000	2.0420	0.15
+Domainome|all	M1 + RSA	Q7Z6G8	8	True	196619.089	True	8	0.000	2.1515	0.15
+Domainome|all	M1 + RSA	Q86UR5	7	True	191923.770	True	8	0.000	2.1127	0.14
+Domainome|all	M1 + RSA	Q8IV48	7	True	202515.029	True	8	0.000	2.1048	0.20
+Domainome|all	M1 + RSA	Q92945	7	True	199480.797	True	8	0.000	2.0922	0.17
+Domainome|all	M1 + RSA	Q9BYW2	7	True	203205.591	True	8	0.000	2.1188	0.14
+Domainome|all	M1 + RSA	Q9NR80	7	True	200196.280	True	8	0.000	2.0235	0.14
+Domainome|all	M1 + RSA	Q9Y6X8	7	True	199225.514	True	8	0.000	2.0475	0.13
+Domainome|all	M2 + conservation	O14776	8	True	248420.940	True	9	0.000	1.8651	0.18
+Domainome|all	M2 + conservation	O14907	8	True	224909.921	True	9	0.000	1.8594	0.19
+Domainome|all	M2 + conservation	O75334	7	True	234140.982	True	10	0.000	1.8355	0.17
+Domainome|all	M2 + conservation	O75554	8	True	231951.976	True	9	0.000	1.8659	0.15
+Domainome|all	M2 + conservation	P54274	8	True	234040.407	True	10	0.000	1.7851	0.18
+Domainome|all	M2 + conservation	P61978	8	True	233249.383	True	9	0.000	1.8223	0.16
+Domainome|all	M2 + conservation	Q01826	8	True	233068.419	True	9	0.000	1.8278	0.19
+Domainome|all	M2 + conservation	Q02410	10	True	229522.780	True	10	0.000	1.7239	0.30
+Domainome|all	M2 + conservation	Q05066	9	True	228810.828	True	9	0.000	1.8805	0.15
+Domainome|all	M2 + conservation	Q06787	8	True	235271.599	True	9	0.000	1.8138	0.15
+Domainome|all	M2 + conservation	Q07157	8	True	231742.077	True	9	0.000	1.8366	0.15
+Domainome|all	M2 + conservation	Q495M9	10	True	233354.091	True	9	0.000	1.8681	0.21
+Domainome|all	M2 + conservation	Q6P3W2	7	True	233175.365	True	9	0.000	1.8120	0.19
+Domainome|all	M2 + conservation	Q7Z6G8	8	True	231672.175	True	9	0.000	1.9142	0.18
+Domainome|all	M2 + conservation	Q86UR5	8	True	223746.887	True	9	0.000	1.8698	0.15
+Domainome|all	M2 + conservation	Q8IV48	8	True	238089.716	True	9	0.000	1.8651	0.16
+Domainome|all	M2 + conservation	Q92945	8	True	233975.928	True	9	0.000	1.8569	0.30
+Domainome|all	M2 + conservation	Q9BYW2	8	True	239081.224	True	9	0.000	1.8802	0.16
+Domainome|all	M2 + conservation	Q9NR80	8	True	234927.961	True	9	0.000	1.7877	0.16
+Domainome|all	M2 + conservation	Q9Y6X8	7	True	233923.391	True	9	0.000	1.8145	0.16
+Domainome|all	M3 + AA class	O14776	8	True	281028.243	True	26	0.000	3.1924	0.44
+Domainome|all	M3 + AA class	O14907	8	True	253760.434	True	24	0.000	3.3029	0.37
+Domainome|all	M3 + AA class	O75334	8	True	263317.018	True	26	0.000	3.1652	0.40
+Domainome|all	M3 + AA class	O75554	9	True	263754.559	True	25	0.000	3.3865	0.42
+Domainome|all	M3 + AA class	P54274	8	True	264613.639	True	25	0.000	3.1560	0.62
+Domainome|all	M3 + AA class	P61978	8	True	263242.946	True	22	0.000	3.1989	0.37
+Domainome|all	M3 + AA class	Q01826	8	True	262255.205	True	22	0.000	3.2711	0.46
+Domainome|all	M3 + AA class	Q02410	8	True	257480.202	True	21	0.000	3.1685	0.38
+Domainome|all	M3 + AA class	Q05066	8	True	260256.272	True	22	0.000	2.9784	0.38
+Domainome|all	M3 + AA class	Q06787	8	True	265131.122	True	23	0.000	3.1925	0.53
+Domainome|all	M3 + AA class	Q07157	8	True	263373.173	True	21	0.000	3.0698	0.43
+Domainome|all	M3 + AA class	Q495M9	9	True	260035.928	True	27	0.000	4.0707	0.49
+Domainome|all	M3 + AA class	Q6P3W2	8	True	264019.120	True	25	0.000	3.2010	0.42
+Domainome|all	M3 + AA class	Q7Z6G8	8	True	260726.636	True	24	0.000	3.2294	0.43
+Domainome|all	M3 + AA class	Q86UR5	8	True	252237.956	True	23	0.000	3.2495	0.37
+Domainome|all	M3 + AA class	Q8IV48	8	True	268703.794	True	22	0.000	3.2189	0.39
+Domainome|all	M3 + AA class	Q92945	8	True	263600.687	True	20	0.000	3.2967	0.41
+Domainome|all	M3 + AA class	Q9BYW2	8	True	271877.917	True	23	0.000	3.0257	0.40
+Domainome|all	M3 + AA class	Q9NR80	8	True	265105.049	True	23	0.000	3.3185	0.47
+Domainome|all	M3 + AA class	Q9Y6X8	8	True	267489.236	False	20	0.000	2.8574	0.92
+Domainome|all	M4 + RMSF@320	O14776	8	True	323022.999	True	30	0.000	3.2254	1.04
+Domainome|all	M4 + RMSF@320	O14907	8	True	288742.563	True	30	0.000	3.3233	0.50
+Domainome|all	M4 + RMSF@320	O75334	8	True	303608.711	True	26	0.000	3.1925	0.62
+Domainome|all	M4 + RMSF@320	O75554	9	True	301247.075	True	29	0.000	3.4434	1.59
+Domainome|all	M4 + RMSF@320	P54274	8	True	306427.625	True	30	0.000	3.1659	2.16
+Domainome|all	M4 + RMSF@320	P61978	8	True	302070.624	True	25	0.000	3.2562	0.68
+Domainome|all	M4 + RMSF@320	Q01826	8	True	301540.725	True	34	0.000	3.2528	0.68
+Domainome|all	M4 + RMSF@320	Q02410	8	True	294830.690	True	27	0.000	3.1553	0.55
+Domainome|all	M4 + RMSF@320	Q05066	8	True	298412.177	True	24	0.000	2.9006	1.84
+Domainome|all	M4 + RMSF@320	Q06787	8	True	305114.513	True	33	0.000	3.2146	0.53
+Domainome|all	M4 + RMSF@320	Q07157	8	True	303104.306	True	26	0.000	3.0827	0.46
+Domainome|all	M4 + RMSF@320	Q495M9	9	True	297191.293	True	30	0.000	4.1645	0.56
+Domainome|all	M4 + RMSF@320	Q6P3W2	8	True	303704.112	True	30	0.000	3.2334	-1.15
+Domainome|all	M4 + RMSF@320	Q7Z6G8	8	True	302185.803	True	30	0.000	3.2586	0.50
+Domainome|all	M4 + RMSF@320	Q86UR5	8	True	289224.856	True	28	0.000	3.2907	0.48
+Domainome|all	M4 + RMSF@320	Q8IV48	8	True	308843.179	True	28	0.000	3.2491	1.74
+Domainome|all	M4 + RMSF@320	Q92945	8	True	304147.947	True	28	0.000	3.3244	1.04
+Domainome|all	M4 + RMSF@320	Q9BYW2	8	True	312756.406	True	33	0.000	3.1011	0.58
+Domainome|all	M4 + RMSF@320	Q9NR80	8	True	306451.944	True	31	0.000	3.3163	0.62
+Domainome|all	M4 + RMSF@320	Q9Y6X8	8	True	307809.977	True	34	0.000	2.9012	1.40
+Domainome|all	M5 + slope	O14776	8	True	333270.937	True	35	0.000	3.1922	0.66
+Domainome|all	M5 + slope	O14907	8	True	297589.231	True	38	0.000	3.2961	0.82
+Domainome|all	M5 + slope	O75334	8	True	311426.322	True	32	0.000	3.1531	0.55
+Domainome|all	M5 + slope	O75554	9	True	311854.273	True	35	0.000	3.3836	0.60
+Domainome|all	M5 + slope	P54274	8	True	315986.213	True	30	0.000	3.1316	0.53
+Domainome|all	M5 + slope	P61978	8	True	311623.047	True	31	0.000	3.2291	0.62
+Domainome|all	M5 + slope	Q01826	8	True	310106.085	True	33	0.000	3.2183	0.54
+Domainome|all	M5 + slope	Q02410	8	True	303064.410	True	31	0.000	3.0969	0.57
+Domainome|all	M5 + slope	Q05066	8	True	307491.228	True	33	0.000	2.8689	0.62
+Domainome|all	M5 + slope	Q06787	8	True	314756.323	True	34	0.000	3.1761	0.71
+Domainome|all	M5 + slope	Q07157	8	True	313941.841	True	36	0.000	3.0546	0.70
+Domainome|all	M5 + slope	Q495M9	9	True	306634.399	True	31	0.000	4.0938	0.57
+Domainome|all	M5 + slope	Q6P3W2	8	True	314252.009	True	35	0.000	3.2064	0.72
+Domainome|all	M5 + slope	Q7Z6G8	8	True	310977.317	True	35	0.000	3.2235	1.00
+Domainome|all	M5 + slope	Q86UR5	8	True	296323.573	True	39	0.000	3.2548	1.16
+Domainome|all	M5 + slope	Q8IV48	8	True	318316.025	True	34	0.000	3.2169	0.70
+Domainome|all	M5 + slope	Q92945	8	True	313239.202	True	35	0.000	3.3056	0.77
+Domainome|all	M5 + slope	Q9BYW2	8	True	322106.703	True	35	0.000	3.1107	0.73
+Domainome|all	M5 + slope	Q9NR80	8	True	315345.285	True	35	0.000	3.2790	0.92
+Domainome|all	M5 + slope	Q9Y6X8	8	True	317729.198	True	37	0.000	2.9072	0.85
+Domainome|all	M6 + slope + SeqDance	O14776	8	True	363570.267	True	37	0.000	3.1842	0.78
+Domainome|all	M6 + slope + SeqDance	O14907	8	True	322339.476	True	37	0.000	3.2967	1.03
+Domainome|all	M6 + slope + SeqDance	O75334	8	True	340970.549	True	42	0.000	3.1516	0.98
+Domainome|all	M6 + slope + SeqDance	O75554	9	True	338418.031	True	42	0.000	3.3881	0.96
+Domainome|all	M6 + slope + SeqDance	P54274	8	True	345416.588	True	37	0.000	3.1210	0.85
+Domainome|all	M6 + slope + SeqDance	P61978	8	True	340520.177	True	40	0.000	3.2231	0.85
+Domainome|all	M6 + slope + SeqDance	Q01826	8	True	338582.892	True	40	0.000	3.2086	0.89
+Domainome|all	M6 + slope + SeqDance	Q02410	8	True	328043.277	True	38	0.000	3.0869	0.76
+Domainome|all	M6 + slope + SeqDance	Q05066	8	True	338884.888	True	40	0.000	2.8601	0.81
+Domainome|all	M6 + slope + SeqDance	Q06787	8	True	342608.459	True	39	0.000	3.1679	0.93
+Domainome|all	M6 + slope + SeqDance	Q07157	8	True	341426.338	True	38	0.000	3.0611	0.73
+Domainome|all	M6 + slope + SeqDance	Q495M9	9	True	336224.586	True	37	0.000	4.0858	0.75
+Domainome|all	M6 + slope + SeqDance	Q6P3W2	8	True	341856.850	True	41	0.000	3.2044	-0.33
+Domainome|all	M6 + slope + SeqDance	Q7Z6G8	8	True	340376.612	True	34	0.000	3.2170	1.25
+Domainome|all	M6 + slope + SeqDance	Q86UR5	8	True	322181.727	True	35	0.000	3.2499	1.00
+Domainome|all	M6 + slope + SeqDance	Q8IV48	8	True	347273.900	True	38	0.000	3.2131	1.27
+Domainome|all	M6 + slope + SeqDance	Q92945	8	True	343358.762	True	36	0.000	3.2999	1.10
+Domainome|all	M6 + slope + SeqDance	Q9BYW2	8	True	351960.483	True	39	0.000	3.1050	1.14
+Domainome|all	M6 + slope + SeqDance	Q9NR80	8	True	344335.825	True	37	0.000	3.2837	1.24
+Domainome|all	M6 + slope + SeqDance	Q9Y6X8	8	True	346653.628	True	41	0.000	2.8864	2.12
+Domainome|all	M4b + SeqDance (paper order, no slope)	O14776	8	True	354566.273	True	35	0.000	3.2276	1.08
+Domainome|all	M4b + SeqDance (paper order, no slope)	O14907	8	True	314273.602	True	29	0.000	3.3298	0.94
+Domainome|all	M4b + SeqDance (paper order, no slope)	O75334	8	True	334049.666	True	34	0.000	3.1974	1.25
+Domainome|all	M4b + SeqDance (paper order, no slope)	O75554	9	True	328553.344	True	33	0.000	3.4480	1.86
+Domainome|all	M4b + SeqDance (paper order, no slope)	P54274	8	True	337025.089	True	39	0.000	3.1634	1.39
+Domainome|all	M4b + SeqDance (paper order, no slope)	P61978	8	True	331795.752	True	34	0.000	3.2553	1.09
+Domainome|all	M4b + SeqDance (paper order, no slope)	Q01826	8	True	330678.482	True	36	0.000	3.2495	1.45
+Domainome|all	M4b + SeqDance (paper order, no slope)	Q02410	8	True	320736.214	True	30	0.000	3.1519	1.21
+Domainome|all	M4b + SeqDance (paper order, no slope)	Q05066	8	True	330749.266	True	36	0.000	2.8956	1.27
+Domainome|all	M4b + SeqDance (paper order, no slope)	Q06787	8	True	333874.901	True	35	0.000	3.2137	1.28
+Domainome|all	M4b + SeqDance (paper order, no slope)	Q07157	8	True	331661.545	True	35	0.000	3.0940	1.37
+Domainome|all	M4b + SeqDance (paper order, no slope)	Q495M9	10	True	327659.374	True	33	0.000	4.1701	1.74
+Domainome|all	M4b + SeqDance (paper order, no slope)	Q6P3W2	8	True	333133.114	True	34	0.000	3.2390	1.82
+Domainome|all	M4b + SeqDance (paper order, no slope)	Q7Z6G8	8	True	332711.336	True	36	0.000	3.2606	1.79
+Domainome|all	M4b + SeqDance (paper order, no slope)	Q86UR5	8	True	315963.160	True	37	0.000	3.2893	1.79
+Domainome|all	M4b + SeqDance (paper order, no slope)	Q8IV48	8	True	338821.750	True	35	0.000	3.2513	-0.07
+Domainome|all	M4b + SeqDance (paper order, no slope)	Q92945	8	True	334896.641	True	35	0.000	3.3240	1.96
+Domainome|all	M4b + SeqDance (paper order, no slope)	Q9BYW2	8	True	343526.429	True	40	0.000	3.1014	1.98
+Domainome|all	M4b + SeqDance (paper order, no slope)	Q9NR80	8	True	336295.056	True	32	0.000	3.3263	1.63
+Domainome|all	M4b + SeqDance (paper order, no slope)	Q9Y6X8	8	True	337591.378	True	32	0.000	2.8872	1.12
+ProTherm|ddG|>=1.0|prereg	M0 protein only	P00282	5	True	99271.100	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|prereg	M0 protein only	P00644	5	True	60969.821	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|prereg	M0 protein only	P00648	5	True	80971.068	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|prereg	M0 protein only	P00651	5	True	89939.142	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|prereg	M0 protein only	P00698	5	True	92446.610	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|prereg	M0 protein only	P01051	5	True	95312.233	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|prereg	M0 protein only	P01857	5	True	93245.181	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|prereg	M0 protein only	P03034	5	True	94863.060	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|prereg	M0 protein only	P04156	5	True	95421.728	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|prereg	M0 protein only	P07311	5	True	95421.728	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|prereg	M0 protein only	P08505	5	True	95561.918	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|prereg	M0 protein only	P0A7Y4	5	True	93783.567	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|prereg	M0 protein only	P0AA04	5	True	95421.728	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|prereg	M0 protein only	P0ABE7	5	True	94538.722	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|prereg	M0 protein only	P0AFG6	5	True	91858.798	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|prereg	M0 protein only	P11540	5	True	94974.371	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|prereg	M0 protein only	P13479	5	True	95280.492	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|prereg	M0 protein only	P24821	5	True	92832.369	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|prereg	M0 protein only	P30289	5	True	94539.483	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|prereg	M0 protein only	Q16595	5	True	95561.918	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|prereg	M0 protein only	Q8WZ42	5	True	95561.918	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|prereg	M1 + RSA	P00282	5	True	81067.833	True	6	0.000	1.0735	0.32
+ProTherm|ddG|>=1.0|prereg	M1 + RSA	P00644	5	True	50458.862	True	6	0.000	0.9413	0.07
+ProTherm|ddG|>=1.0|prereg	M1 + RSA	P00648	5	True	67234.223	True	5	0.000	1.0050	0.17
+ProTherm|ddG|>=1.0|prereg	M1 + RSA	P00651	5	True	74220.270	True	6	0.000	1.0875	0.08
+ProTherm|ddG|>=1.0|prereg	M1 + RSA	P00698	5	True	73854.148	True	6	0.000	1.1809	0.09
+ProTherm|ddG|>=1.0|prereg	M1 + RSA	P01051	5	True	78360.195	True	6	0.000	1.0741	0.08
+ProTherm|ddG|>=1.0|prereg	M1 + RSA	P01857	5	True	75697.207	True	6	0.000	1.1135	0.15
+ProTherm|ddG|>=1.0|prereg	M1 + RSA	P03034	5	True	76800.982	True	6	0.000	1.1170	0.11
+ProTherm|ddG|>=1.0|prereg	M1 + RSA	P04156	5	True	77844.041	True	6	0.000	1.1111	0.12
+ProTherm|ddG|>=1.0|prereg	M1 + RSA	P07311	5	True	78426.174	True	6	0.000	1.0870	0.08
+ProTherm|ddG|>=1.0|prereg	M1 + RSA	P08505	5	True	78381.172	True	6	0.000	1.0853	0.10
+ProTherm|ddG|>=1.0|prereg	M1 + RSA	P0A7Y4	5	True	77684.393	True	6	0.000	1.0884	0.08
+ProTherm|ddG|>=1.0|prereg	M1 + RSA	P0AA04	5	True	77354.923	True	6	0.000	1.1272	0.08
+ProTherm|ddG|>=1.0|prereg	M1 + RSA	P0ABE7	5	True	77245.736	True	6	0.000	1.1054	0.10
+ProTherm|ddG|>=1.0|prereg	M1 + RSA	P0AFG6	5	True	77784.631	True	6	0.000	1.0351	0.12
+ProTherm|ddG|>=1.0|prereg	M1 + RSA	P11540	5	True	77755.615	True	6	0.000	1.1027	0.09
+ProTherm|ddG|>=1.0|prereg	M1 + RSA	P13479	5	True	78605.128	True	6	0.000	1.0787	0.11
+ProTherm|ddG|>=1.0|prereg	M1 + RSA	P24821	5	True	75301.130	True	6	0.000	1.0995	0.10
+ProTherm|ddG|>=1.0|prereg	M1 + RSA	P30289	5	True	78326.502	True	6	0.000	1.0640	0.11
+ProTherm|ddG|>=1.0|prereg	M1 + RSA	Q16595	5	True	78381.172	True	6	0.000	1.0853	0.14
+ProTherm|ddG|>=1.0|prereg	M1 + RSA	Q8WZ42	5	True	78381.172	True	6	0.000	1.0853	0.11
+ProTherm|ddG|>=1.0|prereg	M2 + conservation	P00282	5	True	92355.001	True	8	0.000	0.9829	0.12
+ProTherm|ddG|>=1.0|prereg	M2 + conservation	P00644	5	True	53570.520	True	8	0.000	0.7758	0.07
+ProTherm|ddG|>=1.0|prereg	M2 + conservation	P00648	5	True	74638.258	True	8	0.000	0.9399	0.23
+ProTherm|ddG|>=1.0|prereg	M2 + conservation	P00651	5	True	83627.718	True	8	0.000	0.9821	0.14
+ProTherm|ddG|>=1.0|prereg	M2 + conservation	P00698	5	True	85332.551	True	8	0.000	1.1355	0.11
+ProTherm|ddG|>=1.0|prereg	M2 + conservation	P01051	5	True	89594.073	True	8	0.000	0.9702	0.29
+ProTherm|ddG|>=1.0|prereg	M2 + conservation	P01857	5	True	85348.166	True	8	0.000	1.0125	0.21
+ProTherm|ddG|>=1.0|prereg	M2 + conservation	P03034	5	True	87784.936	True	8	0.000	1.0133	0.09
+ProTherm|ddG|>=1.0|prereg	M2 + conservation	P04156	5	True	89529.646	True	8	0.000	1.0258	0.38
+ProTherm|ddG|>=1.0|prereg	M2 + conservation	P07311	5	True	89413.605	True	8	0.000	0.9870	0.09
+ProTherm|ddG|>=1.0|prereg	M2 + conservation	P08505	5	True	89674.457	True	8	0.000	0.9850	0.10
+ProTherm|ddG|>=1.0|prereg	M2 + conservation	P0A7Y4	5	True	88197.063	True	8	0.000	0.9871	0.09
+ProTherm|ddG|>=1.0|prereg	M2 + conservation	P0AA04	5	True	87628.041	True	8	0.000	1.0182	0.09
+ProTherm|ddG|>=1.0|prereg	M2 + conservation	P0ABE7	5	True	88005.657	True	8	0.000	1.0060	0.09
+ProTherm|ddG|>=1.0|prereg	M2 + conservation	P0AFG6	5	True	89250.351	True	8	0.000	0.9398	0.17
+ProTherm|ddG|>=1.0|prereg	M2 + conservation	P11540	5	True	89227.409	True	8	0.000	1.0159	0.10
+ProTherm|ddG|>=1.0|prereg	M2 + conservation	P13479	5	True	89584.325	True	8	0.000	0.9748	0.11
+ProTherm|ddG|>=1.0|prereg	M2 + conservation	P24821	5	True	84041.964	True	8	0.000	0.9609	0.10
+ProTherm|ddG|>=1.0|prereg	M2 + conservation	P30289	5	True	89165.420	True	8	0.000	0.9654	0.10
+ProTherm|ddG|>=1.0|prereg	M2 + conservation	Q16595	5	True	89674.457	True	8	0.000	0.9850	0.13
+ProTherm|ddG|>=1.0|prereg	M2 + conservation	Q8WZ42	5	True	89674.457	True	8	0.000	0.9850	0.12
+ProTherm|ddG|>=1.0|prereg	M3 + AA class	P00282	7	True	96335.513	True	27	0.000	0.9117	0.45
+ProTherm|ddG|>=1.0|prereg	M3 + AA class	P00644	6	True	58479.714	True	26	0.000	1.3702	0.29
+ProTherm|ddG|>=1.0|prereg	M3 + AA class	P00648	6	True	77550.575	True	25	0.000	0.9707	0.27
+ProTherm|ddG|>=1.0|prereg	M3 + AA class	P00651	6	True	87591.999	True	22	0.000	1.1851	0.30
+ProTherm|ddG|>=1.0|prereg	M3 + AA class	P00698	6	True	88300.282	True	22	0.000	1.1580	0.39
+ProTherm|ddG|>=1.0|prereg	M3 + AA class	P01051	6	True	93186.123	True	21	0.000	0.9232	0.26
+ProTherm|ddG|>=1.0|prereg	M3 + AA class	P01857	6	True	89901.836	True	21	0.000	1.2250	0.27
+ProTherm|ddG|>=1.0|prereg	M3 + AA class	P03034	6	True	91551.526	True	21	0.000	1.1903	0.26
+ProTherm|ddG|>=1.0|prereg	M3 + AA class	P04156	5	True	92837.444	True	24	0.000	0.8919	0.29
+ProTherm|ddG|>=1.0|prereg	M3 + AA class	P07311	6	True	93780.801	True	22	0.000	0.8586	0.28
+ProTherm|ddG|>=1.0|prereg	M3 + AA class	P08505	5	True	92839.576	True	23	0.000	0.9611	0.40
+ProTherm|ddG|>=1.0|prereg	M3 + AA class	P0A7Y4	5	True	91880.851	True	27	0.000	0.9415	0.35
+ProTherm|ddG|>=1.0|prereg	M3 + AA class	P0AA04	6	True	91876.915	True	25	0.000	0.8697	0.34
+ProTherm|ddG|>=1.0|prereg	M3 + AA class	P0ABE7	6	True	92038.899	True	24	0.000	0.8743	0.32
+ProTherm|ddG|>=1.0|prereg	M3 + AA class	P0AFG6	5	True	91573.506	True	24	0.000	1.0121	0.27
+ProTherm|ddG|>=1.0|prereg	M3 + AA class	P11540	6	True	93487.804	True	23	0.000	0.8427	0.26
+ProTherm|ddG|>=1.0|prereg	M3 + AA class	P13479	6	True	93641.806	True	26	0.000	0.9067	0.29
+ProTherm|ddG|>=1.0|prereg	M3 + AA class	P24821	6	True	89408.670	True	26	0.000	1.0225	0.31
+ProTherm|ddG|>=1.0|prereg	M3 + AA class	P30289	6	True	93249.637	True	22	0.000	0.9225	0.25
+ProTherm|ddG|>=1.0|prereg	M3 + AA class	Q16595	6	True	93418.427	True	27	0.000	0.8955	0.32
+ProTherm|ddG|>=1.0|prereg	M3 + AA class	Q8WZ42	6	True	93678.711	True	23	0.000	0.8778	0.30
+ProTherm|ddG|>=1.0|prereg	M4 + RMSF@320	P00282	6	True	105604.275	True	30	0.000	0.7862	0.44
+ProTherm|ddG|>=1.0|prereg	M4 + RMSF@320	P00644	6	True	63569.873	True	35	0.000	1.4772	0.30
+ProTherm|ddG|>=1.0|prereg	M4 + RMSF@320	P00648	6	True	87249.812	True	29	0.000	0.8778	0.29
+ProTherm|ddG|>=1.0|prereg	M4 + RMSF@320	P00651	6	True	95643.861	True	37	0.000	1.0452	0.52
+ProTherm|ddG|>=1.0|prereg	M4 + RMSF@320	P00698	6	True	97670.767	True	31	0.000	1.0495	0.35
+ProTherm|ddG|>=1.0|prereg	M4 + RMSF@320	P01051	6	True	102421.832	True	26	0.000	0.7917	0.35
+ProTherm|ddG|>=1.0|prereg	M4 + RMSF@320	P01857	6	True	98863.124	True	31	0.000	1.0713	0.40
+ProTherm|ddG|>=1.0|prereg	M4 + RMSF@320	P03034	6	True	99216.505	True	30	0.000	1.0357	0.43
+ProTherm|ddG|>=1.0|prereg	M4 + RMSF@320	P04156	6	True	102181.343	True	28	0.000	0.7647	0.43
+ProTherm|ddG|>=1.0|prereg	M4 + RMSF@320	P07311	8	True	102351.408	True	30	0.000	0.6887	0.39
+ProTherm|ddG|>=1.0|prereg	M4 + RMSF@320	P08505	6	True	102341.595	True	29	0.000	0.8346	0.40
+ProTherm|ddG|>=1.0|prereg	M4 + RMSF@320	P0A7Y4	5	True	100531.814	True	32	0.000	0.8153	0.39
+ProTherm|ddG|>=1.0|prereg	M4 + RMSF@320	P0AA04	7	True	100008.345	True	33	0.000	0.7280	0.41
+ProTherm|ddG|>=1.0|prereg	M4 + RMSF@320	P0ABE7	6	True	101115.799	True	28	0.000	0.7411	0.39
+ProTherm|ddG|>=1.0|prereg	M4 + RMSF@320	P0AFG6	7	True	101436.913	True	28	0.000	0.8916	0.31
+ProTherm|ddG|>=1.0|prereg	M4 + RMSF@320	P11540	6	True	101985.216	True	27	0.000	0.6890	0.36
+ProTherm|ddG|>=1.0|prereg	M4 + RMSF@320	P13479	6	True	102789.338	True	29	0.000	0.7756	0.59
+ProTherm|ddG|>=1.0|prereg	M4 + RMSF@320	P24821	5	True	96524.378	True	31	0.000	1.0945	0.34
+ProTherm|ddG|>=1.0|prereg	M4 + RMSF@320	P30289	6	True	101902.749	True	33	0.000	0.7859	0.34
+ProTherm|ddG|>=1.0|prereg	M4 + RMSF@320	Q16595	6	True	102948.639	True	30	0.000	0.7664	0.47
+ProTherm|ddG|>=1.0|prereg	M4 + RMSF@320	Q8WZ42	6	True	103173.958	True	27	0.000	0.7488	0.34
+ProTherm|ddG|>=1.0|prereg	M5 + slope	P00282	6	True	113833.722	True	34	0.000	0.7901	0.39
+ProTherm|ddG|>=1.0|prereg	M5 + slope	P00644	6	True	68965.092	True	43	0.000	1.4755	0.42
+ProTherm|ddG|>=1.0|prereg	M5 + slope	P00648	6	True	93750.093	True	33	0.000	0.8817	0.47
+ProTherm|ddG|>=1.0|prereg	M5 + slope	P00651	6	True	102519.371	True	33	0.000	1.0758	0.39
+ProTherm|ddG|>=1.0|prereg	M5 + slope	P00698	7	True	106304.634	True	36	0.000	1.0381	0.46
+ProTherm|ddG|>=1.0|prereg	M5 + slope	P01051	6	True	110183.577	True	33	0.000	0.7922	0.42
+ProTherm|ddG|>=1.0|prereg	M5 + slope	P01857	6	True	106985.684	True	33	0.000	1.0644	0.41
+ProTherm|ddG|>=1.0|prereg	M5 + slope	P03034	6	True	106278.071	True	32	0.000	1.0418	0.42
+ProTherm|ddG|>=1.0|prereg	M5 + slope	P04156	5	True	109709.363	True	31	0.000	0.7664	0.38
+ProTherm|ddG|>=1.0|prereg	M5 + slope	P07311	6	True	110809.453	True	28	0.000	0.6917	0.35
+ProTherm|ddG|>=1.0|prereg	M5 + slope	P08505	6	True	110512.455	True	36	0.000	0.8379	0.47
+ProTherm|ddG|>=1.0|prereg	M5 + slope	P0A7Y4	5	True	107387.777	True	34	0.000	0.8196	-1.34
+ProTherm|ddG|>=1.0|prereg	M5 + slope	P0AA04	8	True	108265.187	True	34	0.000	0.7319	0.45
+ProTherm|ddG|>=1.0|prereg	M5 + slope	P0ABE7	6	True	108619.259	True	32	0.000	0.7416	0.39
+ProTherm|ddG|>=1.0|prereg	M5 + slope	P0AFG6	6	True	109860.471	True	33	0.000	0.9067	0.39
+ProTherm|ddG|>=1.0|prereg	M5 + slope	P11540	6	True	109167.150	True	31	0.000	0.6909	0.40
+ProTherm|ddG|>=1.0|prereg	M5 + slope	P13479	6	True	110650.592	True	36	0.000	0.7813	0.43
+ProTherm|ddG|>=1.0|prereg	M5 + slope	P24821	6	True	105886.583	True	29	0.000	1.0966	0.31
+ProTherm|ddG|>=1.0|prereg	M5 + slope	P30289	6	True	109388.141	True	36	0.000	0.7920	0.58
+ProTherm|ddG|>=1.0|prereg	M5 + slope	Q16595	6	True	111129.650	True	32	0.000	0.7694	0.40
+ProTherm|ddG|>=1.0|prereg	M5 + slope	Q8WZ42	6	True	111343.799	True	35	0.000	0.7515	0.40
+ProTherm|ddG|>=1.0|prereg	M6 + slope + SeqDance	P00282	6	True	146445.804	True	33	0.000	0.7989	0.37
+ProTherm|ddG|>=1.0|prereg	M6 + slope + SeqDance	P00644	6	True	90861.349	True	36	0.000	1.4762	0.30
+ProTherm|ddG|>=1.0|prereg	M6 + slope + SeqDance	P00648	6	True	121956.932	True	37	0.000	0.8997	0.36
+ProTherm|ddG|>=1.0|prereg	M6 + slope + SeqDance	P00651	6	True	129515.474	True	45	0.000	1.0733	0.47
+ProTherm|ddG|>=1.0|prereg	M6 + slope + SeqDance	P00698	6	True	134506.712	True	43	0.000	1.0332	0.50
+ProTherm|ddG|>=1.0|prereg	M6 + slope + SeqDance	P01051	6	True	140315.145	True	33	0.000	0.7964	0.42
+ProTherm|ddG|>=1.0|prereg	M6 + slope + SeqDance	P01857	6	True	136332.682	True	34	0.000	1.0698	0.47
+ProTherm|ddG|>=1.0|prereg	M6 + slope + SeqDance	P03034	6	True	134809.807	True	36	0.000	1.0506	0.41
+ProTherm|ddG|>=1.0|prereg	M6 + slope + SeqDance	P04156	6	True	138881.276	True	33	0.000	0.7699	0.40
+ProTherm|ddG|>=1.0|prereg	M6 + slope + SeqDance	P07311	7	True	140752.188	True	35	0.000	0.6992	0.43
+ProTherm|ddG|>=1.0|prereg	M6 + slope + SeqDance	P08505	10	True	140962.762	True	34	0.000	0.8430	0.41
+ProTherm|ddG|>=1.0|prereg	M6 + slope + SeqDance	P0A7Y4	5	True	134588.299	True	33	0.000	0.8247	0.42
+ProTherm|ddG|>=1.0|prereg	M6 + slope + SeqDance	P0AA04	6	True	137789.125	True	33	0.000	0.7368	0.54
+ProTherm|ddG|>=1.0|prereg	M6 + slope + SeqDance	P0ABE7	6	True	137577.549	True	34	0.000	0.7475	0.41
+ProTherm|ddG|>=1.0|prereg	M6 + slope + SeqDance	P0AFG6	6	True	139135.418	True	33	0.000	0.9085	0.51
+ProTherm|ddG|>=1.0|prereg	M6 + slope + SeqDance	P11540	6	True	137940.062	True	34	0.000	0.6941	0.63
+ProTherm|ddG|>=1.0|prereg	M6 + slope + SeqDance	P13479	7	True	141088.101	True	34	0.000	0.7907	0.70
+ProTherm|ddG|>=1.0|prereg	M6 + slope + SeqDance	P24821	6	True	135062.460	True	36	0.000	1.0997	0.52
+ProTherm|ddG|>=1.0|prereg	M6 + slope + SeqDance	P30289	6	True	138503.861	True	35	0.000	0.7953	0.44
+ProTherm|ddG|>=1.0|prereg	M6 + slope + SeqDance	Q16595	6	True	141735.299	True	35	0.000	0.7737	0.42
+ProTherm|ddG|>=1.0|prereg	M6 + slope + SeqDance	Q8WZ42	6	True	142010.361	True	35	0.000	0.7557	0.49
+ProTherm|ddG|>=1.0|prereg	M4b + SeqDance (paper order, no slope)	P00282	7	True	134038.561	True	34	0.000	0.7936	0.41
+ProTherm|ddG|>=1.0|prereg	M4b + SeqDance (paper order, no slope)	P00644	6	True	83305.786	True	30	0.000	1.4747	0.30
+ProTherm|ddG|>=1.0|prereg	M4b + SeqDance (paper order, no slope)	P00648	6	True	112260.657	True	30	0.000	0.8941	0.33
+ProTherm|ddG|>=1.0|prereg	M4b + SeqDance (paper order, no slope)	P00651	6	True	119874.415	True	34	0.000	1.0444	0.41
+ProTherm|ddG|>=1.0|prereg	M4b + SeqDance (paper order, no slope)	P00698	10	True	121628.281	True	27	0.000	1.0500	0.35
+ProTherm|ddG|>=1.0|prereg	M4b + SeqDance (paper order, no slope)	P01051	6	True	128881.320	True	31	0.000	0.7956	0.38
+ProTherm|ddG|>=1.0|prereg	M4b + SeqDance (paper order, no slope)	P01857	6	True	124546.595	True	30	0.000	1.0796	0.40
+ProTherm|ddG|>=1.0|prereg	M4b + SeqDance (paper order, no slope)	P03034	6	True	124297.379	True	34	0.000	1.0433	0.41
+ProTherm|ddG|>=1.0|prereg	M4b + SeqDance (paper order, no slope)	P04156	6	True	127937.907	True	30	0.000	0.7678	0.37
+ProTherm|ddG|>=1.0|prereg	M4b + SeqDance (paper order, no slope)	P07311	8	True	128264.660	True	33	0.000	0.6942	0.38
+ProTherm|ddG|>=1.0|prereg	M4b + SeqDance (paper order, no slope)	P08505	6	True	129164.974	True	30	0.000	0.8391	0.34
+ProTherm|ddG|>=1.0|prereg	M4b + SeqDance (paper order, no slope)	P0A7Y4	6	True	124437.502	True	30	0.000	0.8199	0.33
+ProTherm|ddG|>=1.0|prereg	M4b + SeqDance (paper order, no slope)	P0AA04	6	True	125387.204	True	29	0.000	0.7320	0.35
+ProTherm|ddG|>=1.0|prereg	M4b + SeqDance (paper order, no slope)	P0ABE7	6	True	126998.826	True	34	0.000	0.7469	0.39
+ProTherm|ddG|>=1.0|prereg	M4b + SeqDance (paper order, no slope)	P0AFG6	6	True	127548.584	True	30	0.000	0.8933	0.34
+ProTherm|ddG|>=1.0|prereg	M4b + SeqDance (paper order, no slope)	P11540	5	True	127304.900	True	34	0.000	0.6922	0.40
+ProTherm|ddG|>=1.0|prereg	M4b + SeqDance (paper order, no slope)	P13479	6	True	129552.348	True	32	0.000	0.7839	0.38
+ProTherm|ddG|>=1.0|prereg	M4b + SeqDance (paper order, no slope)	P24821	8	True	122073.159	True	34	0.000	1.0967	0.36
+ProTherm|ddG|>=1.0|prereg	M4b + SeqDance (paper order, no slope)	P30289	6	True	127809.784	True	34	0.000	0.7884	0.36
+ProTherm|ddG|>=1.0|prereg	M4b + SeqDance (paper order, no slope)	Q16595	5	True	129907.893	True	32	0.000	0.7703	0.31
+ProTherm|ddG|>=1.0|prereg	M4b + SeqDance (paper order, no slope)	Q8WZ42	6	True	130170.089	True	31	0.000	0.7528	0.33
+ProTherm|ddG|>=1.0|all	M0 protein only	P00171	5	True	128014.443	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|all	M0 protein only	P00282	5	True	121766.499	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|all	M0 protein only	P00644	5	True	82781.697	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|all	M0 protein only	P00648	5	True	107150.085	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|all	M0 protein only	P00651	5	True	116358.059	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|all	M0 protein only	P00698	5	True	119692.375	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|all	M0 protein only	P01051	5	True	122640.130	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|all	M0 protein only	P01857	5	True	120509.899	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|all	M0 protein only	P02417	5	True	119126.219	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|all	M0 protein only	P03034	5	True	122092.655	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|all	M0 protein only	P03040	5	True	122755.637	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|all	M0 protein only	P04156	5	True	122754.452	True	0	0.000	0.0000	0.01
+ProTherm|ddG|>=1.0|all	M0 protein only	P07311	5	True	119923.975	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|all	M0 protein only	P08505	5	True	122899.341	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|all	M0 protein only	P0A7Y4	5	True	119145.275	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|all	M0 protein only	P0AA04	5	True	122754.452	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|all	M0 protein only	P0ABE7	5	True	116075.989	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|all	M0 protein only	P0AFG6	5	True	119092.400	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|all	M0 protein only	P11540	5	True	121235.934	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|all	M0 protein only	P13479	5	True	122608.604	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|all	M0 protein only	P24821	5	True	120086.483	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|all	M0 protein only	P30289	5	True	121590.228	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|all	M0 protein only	Q16595	5	True	122754.452	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|all	M0 protein only	Q8WZ42	5	True	122562.766	True	0	0.000	0.0000	0.00
+ProTherm|ddG|>=1.0|all	M1 + RSA	P00171	6	True	105527.892	True	5	0.000	1.0046	0.08
+ProTherm|ddG|>=1.0|all	M1 + RSA	P00282	6	True	101126.899	True	6	0.000	0.9642	0.10
+ProTherm|ddG|>=1.0|all	M1 + RSA	P00644	6	True	71071.055	True	6	0.000	0.8298	0.08
+ProTherm|ddG|>=1.0|all	M1 + RSA	P00648	6	True	89952.442	False	5	0.000	0.9165	0.43
+ProTherm|ddG|>=1.0|all	M1 + RSA	P00651	7	True	97627.694	True	5	0.000	0.9716	0.08
+ProTherm|ddG|>=1.0|all	M1 + RSA	P00698	8	True	98027.607	True	6	0.000	1.0367	0.10
+ProTherm|ddG|>=1.0|all	M1 + RSA	P01051	6	True	102324.581	True	5	0.000	0.9695	0.09
+ProTherm|ddG|>=1.0|all	M1 + RSA	P01857	6	True	99717.177	True	5	0.000	0.9935	0.39
+ProTherm|ddG|>=1.0|all	M1 + RSA	P02417	6	True	100964.868	True	6	0.000	0.9382	0.20
+ProTherm|ddG|>=1.0|all	M1 + RSA	P03034	6	True	100801.126	True	5	0.000	0.9970	0.11
+ProTherm|ddG|>=1.0|all	M1 + RSA	P03040	6	True	101949.239	True	5	0.000	0.9850	0.09
+ProTherm|ddG|>=1.0|all	M1 + RSA	P04156	6	True	101864.000	False	4	0.000	0.9947	0.43
+ProTherm|ddG|>=1.0|all	M1 + RSA	P07311	6	True	98271.926	True	5	0.000	1.0034	0.08
+ProTherm|ddG|>=1.0|all	M1 + RSA	P08505	6	True	102327.554	True	5	0.000	0.9781	0.09
+ProTherm|ddG|>=1.0|all	M1 + RSA	P0A7Y4	6	True	99975.282	True	5	0.000	0.9885	0.08
+ProTherm|ddG|>=1.0|all	M1 + RSA	P0AA04	6	True	101419.439	True	5	0.000	1.0057	0.08
+ProTherm|ddG|>=1.0|all	M1 + RSA	P0ABE7	8	True	93260.904	True	6	0.000	1.1029	0.09
+ProTherm|ddG|>=1.0|all	M1 + RSA	P0AFG6	6	True	101374.894	True	6	0.000	0.9408	0.10
+ProTherm|ddG|>=1.0|all	M1 + RSA	P11540	6	True	101391.665	True	5	0.000	0.9744	0.09
+ProTherm|ddG|>=1.0|all	M1 + RSA	P13479	6	True	102505.899	True	5	0.000	0.9731	0.08
+ProTherm|ddG|>=1.0|all	M1 + RSA	P24821	6	True	99351.874	True	5	0.000	0.9833	0.09
+ProTherm|ddG|>=1.0|all	M1 + RSA	P30289	6	True	102144.489	False	5	0.000	0.9595	0.46
+ProTherm|ddG|>=1.0|all	M1 + RSA	Q16595	6	True	102668.479	True	5	0.000	0.9723	0.10
+ProTherm|ddG|>=1.0|all	M1 + RSA	Q8WZ42	6	True	102355.372	True	6	0.000	0.9658	0.45
+ProTherm|ddG|>=1.0|all	M2 + conservation	P00171	6	True	126536.205	True	8	0.000	0.9258	0.14
+ProTherm|ddG|>=1.0|all	M2 + conservation	P00282	7	True	121853.629	True	8	0.000	0.8903	0.13
+ProTherm|ddG|>=1.0|all	M2 + conservation	P00644	5	True	86966.551	True	8	0.000	0.6646	0.11
+ProTherm|ddG|>=1.0|all	M2 + conservation	P00648	6	True	105573.492	True	8	0.000	0.8469	0.15
+ProTherm|ddG|>=1.0|all	M2 + conservation	P00651	7	True	116420.738	True	8	0.000	0.8862	0.14
+ProTherm|ddG|>=1.0|all	M2 + conservation	P00698	6	True	119034.970	True	8	0.000	0.9932	0.12
+ProTherm|ddG|>=1.0|all	M2 + conservation	P01051	6	True	123706.604	True	8	0.000	0.8849	0.13
+ProTherm|ddG|>=1.0|all	M2 + conservation	P01857	7	True	119080.486	True	8	0.000	0.9120	0.29
+ProTherm|ddG|>=1.0|all	M2 + conservation	P02417	5	True	121998.829	True	9	0.000	0.8617	0.15
+ProTherm|ddG|>=1.0|all	M2 + conservation	P03034	6	True	121758.649	True	8	0.000	0.9130	0.13
+ProTherm|ddG|>=1.0|all	M2 + conservation	P03040	6	True	123193.303	True	8	0.000	0.9112	0.13
+ProTherm|ddG|>=1.0|all	M2 + conservation	P04156	6	True	123632.885	False	8	0.000	0.9233	0.47
+ProTherm|ddG|>=1.0|all	M2 + conservation	P07311	5	True	116344.901	True	8	0.000	0.9295	0.45
+ProTherm|ddG|>=1.0|all	M2 + conservation	P08505	6	True	123780.917	True	8	0.000	0.8962	0.13
+ProTherm|ddG|>=1.0|all	M2 + conservation	P0A7Y4	5	True	119242.227	True	8	0.000	0.9109	0.12
+ProTherm|ddG|>=1.0|all	M2 + conservation	P0AA04	6	True	121585.732	True	8	0.000	0.9181	0.21
+ProTherm|ddG|>=1.0|all	M2 + conservation	P0ABE7	6	True	110460.613	True	8	0.000	1.0206	0.24
+ProTherm|ddG|>=1.0|all	M2 + conservation	P0AFG6	5	True	122689.449	True	8	0.000	0.8626	0.12
+ProTherm|ddG|>=1.0|all	M2 + conservation	P11540	7	True	122753.949	True	8	0.000	0.9063	0.13
+ProTherm|ddG|>=1.0|all	M2 + conservation	P13479	7	True	123451.043	True	8	0.000	0.8887	0.12
+ProTherm|ddG|>=1.0|all	M2 + conservation	P24821	6	True	118208.887	True	8	0.000	0.8753	0.12
+ProTherm|ddG|>=1.0|all	M2 + conservation	P30289	6	True	123090.626	True	8	0.000	0.8748	0.13
+ProTherm|ddG|>=1.0|all	M2 + conservation	Q16595	6	True	123828.205	True	8	0.000	0.8904	0.13
+ProTherm|ddG|>=1.0|all	M2 + conservation	Q8WZ42	6	True	121450.476	True	8	0.000	0.8887	0.12
+ProTherm|ddG|>=1.0|all	M3 + AA class	P00171	9	True	132012.560	True	24	0.000	0.7661	0.39
+ProTherm|ddG|>=1.0|all	M3 + AA class	P00282	12	True	125976.850	True	24	0.000	0.7119	0.56
+ProTherm|ddG|>=1.0|all	M3 + AA class	P00644	12	True	85969.005	True	24	0.000	1.2521	0.32
+ProTherm|ddG|>=1.0|all	M3 + AA class	P00648	5	True	109525.285	True	25	0.000	0.6868	0.36
+ProTherm|ddG|>=1.0|all	M3 + AA class	P00651	6	True	121352.174	True	27	0.000	0.8673	0.41
+ProTherm|ddG|>=1.0|all	M3 + AA class	P00698	6	True	123064.152	True	23	0.000	0.8511	0.36
+ProTherm|ddG|>=1.0|all	M3 + AA class	P01051	6	True	127717.726	True	24	0.000	0.7110	0.40
+ProTherm|ddG|>=1.0|all	M3 + AA class	P01857	6	True	124078.065	True	24	0.000	0.8805	-1.42
+ProTherm|ddG|>=1.0|all	M3 + AA class	P02417	5	True	126124.136	True	24	0.000	0.7100	0.38
+ProTherm|ddG|>=1.0|all	M3 + AA class	P03034	6	True	126053.538	True	26	0.000	0.8340	0.38
+ProTherm|ddG|>=1.0|all	M3 + AA class	P03040	6	True	127230.299	True	27	0.000	0.7469	0.46
+ProTherm|ddG|>=1.0|all	M3 + AA class	P04156	6	True	127470.103	True	23	0.000	0.7610	0.34
+ProTherm|ddG|>=1.0|all	M3 + AA class	P07311	6	True	120411.696	True	25	0.000	0.7559	0.49
+ProTherm|ddG|>=1.0|all	M3 + AA class	P08505	6	True	127524.079	True	26	0.000	0.7181	0.48
+ProTherm|ddG|>=1.0|all	M3 + AA class	P0A7Y4	7	True	124486.349	True	26	0.000	0.7434	0.40
+ProTherm|ddG|>=1.0|all	M3 + AA class	P0AA04	6	True	126380.836	True	24	0.000	0.7474	0.39
+ProTherm|ddG|>=1.0|all	M3 + AA class	P0ABE7	6	True	114153.411	True	23	0.000	0.8390	0.33
+ProTherm|ddG|>=1.0|all	M3 + AA class	P0AFG6	6	True	126133.646	True	24	0.000	0.7131	0.37
+ProTherm|ddG|>=1.0|all	M3 + AA class	P11540	6	True	127313.431	True	25	0.000	0.7444	0.34
+ProTherm|ddG|>=1.0|all	M3 + AA class	P13479	6	True	128111.150	True	27	0.000	0.7210	0.41
+ProTherm|ddG|>=1.0|all	M3 + AA class	P24821	6	True	123671.484	True	22	0.000	0.9303	0.31
+ProTherm|ddG|>=1.0|all	M3 + AA class	P30289	6	True	127566.929	True	23	0.000	0.6998	0.34
+ProTherm|ddG|>=1.0|all	M3 + AA class	Q16595	6	True	128128.471	True	27	0.000	0.7196	0.41
+ProTherm|ddG|>=1.0|all	M3 + AA class	Q8WZ42	5	True	126723.991	True	27	0.000	0.7248	0.76
+ProTherm|ddG|>=1.0|all	M4 + RMSF@320	P00171	6	True	145354.542	False	26	0.000	0.5843	0.82
+ProTherm|ddG|>=1.0|all	M4 + RMSF@320	P00282	5	True	139643.077	True	27	0.000	0.6175	0.40
+ProTherm|ddG|>=1.0|all	M4 + RMSF@320	P00644	6	True	102051.341	True	34	0.000	1.2851	0.48
+ProTherm|ddG|>=1.0|all	M4 + RMSF@320	P00648	10	True	122992.985	True	31	0.000	0.6287	0.70
+ProTherm|ddG|>=1.0|all	M4 + RMSF@320	P00651	6	True	133894.217	True	34	0.000	0.8010	0.82
+ProTherm|ddG|>=1.0|all	M4 + RMSF@320	P00698	6	True	136735.055	True	26	0.000	0.7994	0.68
+ProTherm|ddG|>=1.0|all	M4 + RMSF@320	P01051	6	True	141547.712	True	27	0.000	0.5886	0.77
+ProTherm|ddG|>=1.0|all	M4 + RMSF@320	P01857	7	True	137574.971	True	31	0.000	0.8084	0.97
+ProTherm|ddG|>=1.0|all	M4 + RMSF@320	P02417	6	True	138987.617	True	27	0.000	0.5351	0.67
+ProTherm|ddG|>=1.0|all	M4 + RMSF@320	P03034	6	True	138196.603	True	28	0.000	0.7697	0.65
+ProTherm|ddG|>=1.0|all	M4 + RMSF@320	P03040	6	True	140846.906	True	27	0.000	0.7027	0.71
+ProTherm|ddG|>=1.0|all	M4 + RMSF@320	P04156	5	True	141327.457	True	29	0.000	0.5844	0.85
+ProTherm|ddG|>=1.0|all	M4 + RMSF@320	P07311	6	True	134447.953	True	27	0.000	0.6403	0.67
+ProTherm|ddG|>=1.0|all	M4 + RMSF@320	P08505	10	True	141619.267	True	27	0.000	0.6117	0.76
+ProTherm|ddG|>=1.0|all	M4 + RMSF@320	P0A7Y4	6	True	136397.986	True	29	0.000	0.5745	0.75
+ProTherm|ddG|>=1.0|all	M4 + RMSF@320	P0AA04	6	True	139027.384	True	27	0.000	0.5764	0.70
+ProTherm|ddG|>=1.0|all	M4 + RMSF@320	P0ABE7	6	True	124881.009	True	32	0.000	0.6439	0.74
+ProTherm|ddG|>=1.0|all	M4 + RMSF@320	P0AFG6	6	True	140270.741	True	29	0.000	0.6487	0.60
+ProTherm|ddG|>=1.0|all	M4 + RMSF@320	P11540	6	True	140264.783	True	30	0.000	0.5640	0.60
+ProTherm|ddG|>=1.0|all	M4 + RMSF@320	P13479	9	True	141711.167	True	28	0.000	0.5754	0.74
+ProTherm|ddG|>=1.0|all	M4 + RMSF@320	P24821	6	True	135767.762	True	28	0.000	0.9658	0.63
+ProTherm|ddG|>=1.0|all	M4 + RMSF@320	P30289	6	True	141330.026	True	27	0.000	0.6019	0.77
+ProTherm|ddG|>=1.0|all	M4 + RMSF@320	Q16595	6	True	142315.937	True	28	0.000	0.5821	0.66
+ProTherm|ddG|>=1.0|all	M4 + RMSF@320	Q8WZ42	6	True	140300.461	True	30	0.000	0.5660	0.81
+ProTherm|ddG|>=1.0|all	M5 + slope	P00171	6	True	158071.737	True	32	0.000	0.5936	0.85
+ProTherm|ddG|>=1.0|all	M5 + slope	P00282	6	True	151590.313	True	35	0.000	0.6369	1.35
+ProTherm|ddG|>=1.0|all	M5 + slope	P00644	6	True	112162.648	True	32	0.000	1.1918	0.66
+ProTherm|ddG|>=1.0|all	M5 + slope	P00648	6	True	135032.099	True	36	0.000	0.6479	0.87
+ProTherm|ddG|>=1.0|all	M5 + slope	P00651	6	True	145224.186	True	33	0.000	0.8656	0.90
+ProTherm|ddG|>=1.0|all	M5 + slope	P00698	6	True	151352.724	False	34	0.000	0.7862	1.52
+ProTherm|ddG|>=1.0|all	M5 + slope	P01051	6	True	154334.569	True	34	0.000	0.6042	0.75
+ProTherm|ddG|>=1.0|all	M5 + slope	P01857	6	True	151093.021	True	34	0.000	0.8058	0.79
+ProTherm|ddG|>=1.0|all	M5 + slope	P02417	6	True	150749.887	True	37	0.000	0.5529	-0.77
+ProTherm|ddG|>=1.0|all	M5 + slope	P03034	6	True	149929.005	True	35	0.000	0.7964	0.56
+ProTherm|ddG|>=1.0|all	M5 + slope	P03040	6	True	154565.406	True	37	0.000	0.6784	0.61
+ProTherm|ddG|>=1.0|all	M5 + slope	P04156	6	True	153838.038	True	35	0.000	0.5906	0.59
+ProTherm|ddG|>=1.0|all	M5 + slope	P07311	6	True	148095.574	True	31	0.000	0.6426	0.54
+ProTherm|ddG|>=1.0|all	M5 + slope	P08505	6	True	154801.244	False	39	0.000	0.6303	1.12
+ProTherm|ddG|>=1.0|all	M5 + slope	P0A7Y4	6	True	147958.416	True	38	0.000	0.5839	0.75
+ProTherm|ddG|>=1.0|all	M5 + slope	P0AA04	6	True	152471.619	True	33	0.000	0.5638	0.61
+ProTherm|ddG|>=1.0|all	M5 + slope	P0ABE7	6	True	135055.381	True	36	0.000	0.6560	0.50
+ProTherm|ddG|>=1.0|all	M5 + slope	P0AFG6	6	True	153589.976	True	36	0.000	0.6785	0.51
+ProTherm|ddG|>=1.0|all	M5 + slope	P11540	6	True	152347.260	True	34	0.000	0.5577	0.63
+ProTherm|ddG|>=1.0|all	M5 + slope	P13479	6	True	154432.422	True	36	0.000	0.5978	0.54
+ProTherm|ddG|>=1.0|all	M5 + slope	P24821	6	True	150439.168	True	34	0.000	0.9483	0.54
+ProTherm|ddG|>=1.0|all	M5 + slope	P30289	6	True	153834.199	True	35	0.000	0.6225	0.52
+ProTherm|ddG|>=1.0|all	M5 + slope	Q16595	6	True	155552.118	True	36	0.000	0.5960	0.71
+ProTherm|ddG|>=1.0|all	M5 + slope	Q8WZ42	6	True	153084.920	True	35	0.000	0.5847	0.78
+ProTherm|ddG|>=1.0|all	M6 + slope + SeqDance	P00171	6	True	204088.798	True	41	0.000	0.6237	0.67
+ProTherm|ddG|>=1.0|all	M6 + slope + SeqDance	P00282	6	True	196366.364	True	44	0.000	0.6466	0.69
+ProTherm|ddG|>=1.0|all	M6 + slope + SeqDance	P00644	6	True	146220.551	True	40	0.000	1.1873	0.48
+ProTherm|ddG|>=1.0|all	M6 + slope + SeqDance	P00648	6	True	177661.796	True	37	0.000	0.6608	0.56
+ProTherm|ddG|>=1.0|all	M6 + slope + SeqDance	P00651	6	True	186267.344	True	39	0.000	0.8656	0.55
+ProTherm|ddG|>=1.0|all	M6 + slope + SeqDance	P00698	6	True	194330.336	True	37	0.000	0.7829	0.57
+ProTherm|ddG|>=1.0|all	M6 + slope + SeqDance	P01051	6	True	199304.687	True	36	0.000	0.6101	0.58
+ProTherm|ddG|>=1.0|all	M6 + slope + SeqDance	P01857	6	True	195360.457	True	38	0.000	0.8132	0.65
+ProTherm|ddG|>=1.0|all	M6 + slope + SeqDance	P02417	6	True	195554.116	True	38	0.000	0.5564	0.75
+ProTherm|ddG|>=1.0|all	M6 + slope + SeqDance	P03034	6	True	193388.394	True	36	0.000	0.8059	0.61
+ProTherm|ddG|>=1.0|all	M6 + slope + SeqDance	P03040	6	True	199810.350	True	36	0.000	0.6915	0.54
+ProTherm|ddG|>=1.0|all	M6 + slope + SeqDance	P04156	6	True	197867.044	True	39	0.000	0.6193	0.63
+ProTherm|ddG|>=1.0|all	M6 + slope + SeqDance	P07311	6	True	190590.059	True	35	0.000	0.6464	0.78
+ProTherm|ddG|>=1.0|all	M6 + slope + SeqDance	P08505	6	True	200061.973	True	41	0.000	0.6367	1.05
+ProTherm|ddG|>=1.0|all	M6 + slope + SeqDance	P0A7Y4	6	True	188019.182	True	35	0.000	0.6119	0.86
+ProTherm|ddG|>=1.0|all	M6 + slope + SeqDance	P0AA04	6	True	196740.185	True	37	0.000	0.5810	1.11
+ProTherm|ddG|>=1.0|all	M6 + slope + SeqDance	P0ABE7	6	True	173341.199	True	36	0.000	0.6881	0.83
+ProTherm|ddG|>=1.0|all	M6 + slope + SeqDance	P0AFG6	6	True	197820.235	True	37	0.000	0.6814	1.14
+ProTherm|ddG|>=1.0|all	M6 + slope + SeqDance	P11540	7	True	196043.036	True	35	0.000	0.5983	0.73
+ProTherm|ddG|>=1.0|all	M6 + slope + SeqDance	P13479	6	True	200024.026	True	41	0.000	0.6079	1.20
+ProTherm|ddG|>=1.0|all	M6 + slope + SeqDance	P24821	6	True	194439.941	True	35	0.000	0.9423	0.53
+ProTherm|ddG|>=1.0|all	M6 + slope + SeqDance	P30289	6	True	198216.230	True	35	0.000	0.6263	0.59
+ProTherm|ddG|>=1.0|all	M6 + slope + SeqDance	Q16595	6	True	200924.548	True	43	0.000	0.6025	0.67
+ProTherm|ddG|>=1.0|all	M6 + slope + SeqDance	Q8WZ42	6	True	198096.675	True	35	0.000	0.5902	0.60
+ProTherm|ddG|>=1.0|all	M4b + SeqDance (paper order, no slope)	P00171	6	True	187193.864	True	31	0.000	0.5851	0.61
+ProTherm|ddG|>=1.0|all	M4b + SeqDance (paper order, no slope)	P00282	6	True	180263.589	True	34	0.000	0.6226	0.58
+ProTherm|ddG|>=1.0|all	M4b + SeqDance (paper order, no slope)	P00644	6	True	134199.673	True	39	0.000	1.2857	0.52
+ProTherm|ddG|>=1.0|all	M4b + SeqDance (paper order, no slope)	P00648	6	True	162384.387	True	35	0.000	0.6358	0.52
+ProTherm|ddG|>=1.0|all	M4b + SeqDance (paper order, no slope)	P00651	6	True	171613.290	True	39	0.000	0.8008	0.58
+ProTherm|ddG|>=1.0|all	M4b + SeqDance (paper order, no slope)	P00698	6	True	175001.810	True	30	0.000	0.8007	0.49
+ProTherm|ddG|>=1.0|all	M4b + SeqDance (paper order, no slope)	P01051	6	True	182451.890	True	31	0.000	0.5916	0.54
+ProTherm|ddG|>=1.0|all	M4b + SeqDance (paper order, no slope)	P01857	6	True	177840.607	True	36	0.000	0.8151	0.58
+ProTherm|ddG|>=1.0|all	M4b + SeqDance (paper order, no slope)	P02417	5	True	179450.462	True	30	0.000	0.5360	0.47
+ProTherm|ddG|>=1.0|all	M4b + SeqDance (paper order, no slope)	P03034	6	True	177572.275	True	31	0.000	0.7744	0.49
+ProTherm|ddG|>=1.0|all	M4b + SeqDance (paper order, no slope)	P03040	6	True	182217.580	True	31	0.000	0.7146	-1.19
+ProTherm|ddG|>=1.0|all	M4b + SeqDance (paper order, no slope)	P04156	7	True	181410.923	True	31	0.000	0.5865	0.56
+ProTherm|ddG|>=1.0|all	M4b + SeqDance (paper order, no slope)	P07311	6	True	172723.575	True	32	0.000	0.6423	0.57
+ProTherm|ddG|>=1.0|all	M4b + SeqDance (paper order, no slope)	P08505	6	True	182825.834	True	31	0.000	0.6148	0.56
+ProTherm|ddG|>=1.0|all	M4b + SeqDance (paper order, no slope)	P0A7Y4	7	True	172157.147	True	32	0.000	0.5808	0.56
+ProTherm|ddG|>=1.0|all	M4b + SeqDance (paper order, no slope)	P0AA04	6	True	178708.496	True	31	0.000	0.5757	0.55
+ProTherm|ddG|>=1.0|all	M4b + SeqDance (paper order, no slope)	P0ABE7	6	True	159501.754	True	30	0.000	0.6547	0.49
+ProTherm|ddG|>=1.0|all	M4b + SeqDance (paper order, no slope)	P0AFG6	6	True	180851.733	True	31	0.000	0.6497	0.52
+ProTherm|ddG|>=1.0|all	M4b + SeqDance (paper order, no slope)	P11540	8	True	179849.055	True	35	0.000	0.5636	0.70
+ProTherm|ddG|>=1.0|all	M4b + SeqDance (paper order, no slope)	P13479	6	True	183171.430	True	34	0.000	0.5807	0.71
+ProTherm|ddG|>=1.0|all	M4b + SeqDance (paper order, no slope)	P24821	6	True	176011.745	True	33	0.000	0.9644	0.52
+ProTherm|ddG|>=1.0|all	M4b + SeqDance (paper order, no slope)	P30289	6	True	181887.800	True	30	0.000	0.6029	0.44
+ProTherm|ddG|>=1.0|all	M4b + SeqDance (paper order, no slope)	Q16595	6	True	183542.723	True	34	0.000	0.5862	0.49
+ProTherm|ddG|>=1.0|all	M4b + SeqDance (paper order, no slope)	Q8WZ42	6	True	181173.124	True	37	0.000	0.5688	0.56

@@ -1,0 +1,9 @@
+n_replicates	auroc_mean_over_subsets	sd_over_subsets	n_subsets
+1	0.6025	0.0351	5
+2	0.6206	0.0324	10
+3	0.6349	0.0244	10
+4	0.6424	0.0151	5
+5	0.6452	0.0	1
+extrapolated_infinity	0.6534		
+fit_intercept	0.6534		
+fit_slope_1_over_m	-0.0533		

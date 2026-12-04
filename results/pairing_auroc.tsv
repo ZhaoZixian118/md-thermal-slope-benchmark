@@ -1,0 +1,9 @@
+quantity	value
+auroc_shipped	0.5109
+auroc_permuted_mean	0.5092
+auroc_permuted_sd	0.0139
+auroc_permuted_min	0.4886
+auroc_permuted_max	0.5288
+n_permutations	10
+n_proteins	18
+n_positions	661

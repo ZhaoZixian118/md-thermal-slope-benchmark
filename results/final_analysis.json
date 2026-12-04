@@ -1,0 +1,258 @@
+{
+ "results": [
+  {
+   "identity_min": 0.0,
+   "analysis": "ProTherm_DDG_stabilising",
+   "sample": "pre_registered_excl_mixed",
+   "n_proteins": 17,
+   "n_positions": 363,
+   "n_positives": 48,
+   "auc_t_rank": 0.492,
+   "auc_slope_rank": 0.606,
+   "auc_rmsf320_rank": 0.481,
+   "auc_rmsf379_rank": 0.542,
+   "paired_wilcoxon_p": 0.325,
+   "paired_median_diff": -0.25,
+   "paired_n": 17,
+   "perm_p_10000_t_rank": 0.8438
+  },
+  {
+   "identity_min": 0.0,
+   "analysis": "ProTherm_DDG_stabilising",
+   "sample": "R2_incl_mixed",
+   "n_proteins": 24,
+   "n_positions": 519,
+   "n_positives": 70,
+   "auc_t_rank": 0.479,
+   "auc_slope_rank": 0.569,
+   "auc_rmsf320_rank": 0.49,
+   "auc_rmsf379_rank": 0.527,
+   "paired_wilcoxon_p": 0.0917,
+   "paired_median_diff": -0.309,
+   "paired_n": 24,
+   "perm_p_10000_t_rank": 0.4862
+  },
+  {
+   "identity_min": 0.0,
+   "analysis": "ProTherm_DTM_stabilising",
+   "sample": "pre_registered_excl_mixed",
+   "n_proteins": 14,
+   "n_positions": 234,
+   "n_positives": 41,
+   "auc_t_rank": 0.546,
+   "auc_slope_rank": 0.597,
+   "auc_rmsf320_rank": 0.57,
+   "auc_rmsf379_rank": 0.579,
+   "paired_wilcoxon_p": 0.1147,
+   "paired_median_diff": -0.196,
+   "paired_n": 14,
+   "perm_p_10000_t_rank": 0.3183
+  },
+  {
+   "identity_min": 0.0,
+   "analysis": "ProTherm_DTM_stabilising",
+   "sample": "R2_incl_mixed",
+   "n_proteins": 16,
+   "n_positions": 290,
+   "n_positives": 49,
+   "auc_t_rank": 0.572,
+   "auc_slope_rank": 0.578,
+   "auc_rmsf320_rank": 0.546,
+   "auc_rmsf379_rank": 0.557,
+   "paired_wilcoxon_p": 0.3055,
+   "paired_median_diff": -0.071,
+   "paired_n": 16,
+   "perm_p_10000_t_rank": 0.0935
+  },
+  {
+   "identity_min": 0.0,
+   "analysis": "Domainome_damaging",
+   "sample": "pre_registered_excl_mixed",
+   "n_proteins": 19,
+   "n_positions": 679,
+   "n_positives": 85,
+   "auc_t_rank": 0.521,
+   "auc_slope_rank": 0.641,
+   "auc_rmsf320_rank": 0.752,
+   "auc_rmsf379_rank": 0.735,
+   "paired_wilcoxon_p": 0.0065,
+   "paired_median_diff": -0.2,
+   "paired_n": 19,
+   "perm_p_10000_t_rank": 0.5963
+  },
+  {
+   "identity_min": 0.0,
+   "analysis": "Domainome_damaging",
+   "sample": "R2_incl_mixed",
+   "n_proteins": 21,
+   "n_positions": 1263,
+   "n_positives": 152,
+   "auc_t_rank": 0.509,
+   "auc_slope_rank": 0.625,
+   "auc_rmsf320_rank": 0.754,
+   "auc_rmsf379_rank": 0.732,
+   "paired_wilcoxon_p": 0.0002,
+   "paired_median_diff": -0.239,
+   "paired_n": 21,
+   "perm_p_10000_t_rank": 0.7168
+  },
+  {
+   "identity_min": 0.9,
+   "analysis": "ProTherm_DDG_stabilising",
+   "sample": "pre_registered_excl_mixed",
+   "n_proteins": 16,
+   "n_positions": 315,
+   "n_positives": 45,
+   "auc_t_rank": 0.491,
+   "auc_slope_rank": 0.589,
+   "auc_rmsf320_rank": 0.468,
+   "auc_rmsf379_rank": 0.527,
+   "paired_wilcoxon_p": 0.3332,
+   "paired_median_diff": -0.277,
+   "paired_n": 16,
+   "perm_p_10000_t_rank": 0.8377
+  },
+  {
+   "identity_min": 0.9,
+   "analysis": "ProTherm_DDG_stabilising",
+   "sample": "R2_incl_mixed",
+   "n_proteins": 21,
+   "n_positions": 440,
+   "n_positives": 63,
+   "auc_t_rank": 0.479,
+   "auc_slope_rank": 0.544,
+   "auc_rmsf320_rank": 0.461,
+   "auc_rmsf379_rank": 0.498,
+   "paired_wilcoxon_p": 0.1923,
+   "paired_median_diff": -0.287,
+   "paired_n": 21,
+   "perm_p_10000_t_rank": 0.5096
+  },
+  {
+   "identity_min": 0.9,
+   "analysis": "ProTherm_DTM_stabilising",
+   "sample": "pre_registered_excl_mixed",
+   "n_proteins": 11,
+   "n_positions": 171,
+   "n_positives": 33,
+   "auc_t_rank": 0.517,
+   "auc_slope_rank": 0.573,
+   "auc_rmsf320_rank": 0.55,
+   "auc_rmsf379_rank": 0.557,
+   "paired_wilcoxon_p": 0.084,
+   "paired_median_diff": -0.333,
+   "paired_n": 11,
+   "perm_p_10000_t_rank": 0.7533
+  },
+  {
+   "identity_min": 0.9,
+   "analysis": "ProTherm_DTM_stabilising",
+   "sample": "R2_incl_mixed",
+   "n_proteins": 12,
+   "n_positions": 201,
+   "n_positives": 38,
+   "auc_t_rank": 0.514,
+   "auc_slope_rank": 0.562,
+   "auc_rmsf320_rank": 0.533,
+   "auc_rmsf379_rank": 0.546,
+   "paired_wilcoxon_p": 0.1006,
+   "paired_median_diff": -0.206,
+   "paired_n": 12,
+   "perm_p_10000_t_rank": 0.7629
+  },
+  {
+   "identity_min": 0.9,
+   "analysis": "Domainome_damaging",
+   "sample": "pre_registered_excl_mixed",
+   "n_proteins": 18,
+   "n_positions": 659,
+   "n_positives": 81,
+   "auc_t_rank": 0.512,
+   "auc_slope_rank": 0.644,
+   "auc_rmsf320_rank": 0.761,
+   "auc_rmsf379_rank": 0.743,
+   "paired_wilcoxon_p": 0.0036,
+   "paired_median_diff": -0.228,
+   "paired_n": 18,
+   "perm_p_10000_t_rank": 0.7919
+  },
+  {
+   "identity_min": 0.9,
+   "analysis": "Domainome_damaging",
+   "sample": "R2_incl_mixed",
+   "n_proteins": 20,
+   "n_positions": 1207,
+   "n_positives": 143,
+   "auc_t_rank": 0.505,
+   "auc_slope_rank": 0.618,
+   "auc_rmsf320_rank": 0.761,
+   "auc_rmsf379_rank": 0.736,
+   "paired_wilcoxon_p": 0.0003,
+   "paired_median_diff": -0.262,
+   "paired_n": 20,
+   "perm_p_10000_t_rank": 0.8412
+  }
+ ],
+ "paired_bh": [
+  {
+   "label": "ProTherm_DDG_stabilising|pre_registered_excl_mixed|id>=0.0",
+   "p": 0.325,
+   "q": 0.3332
+  },
+  {
+   "label": "ProTherm_DDG_stabilising|R2_incl_mixed|id>=0.0",
+   "p": 0.0917,
+   "q": 0.17204999999999998
+  },
+  {
+   "label": "ProTherm_DTM_stabilising|pre_registered_excl_mixed|id>=0.0",
+   "p": 0.1147,
+   "q": 0.17204999999999998
+  },
+  {
+   "label": "ProTherm_DTM_stabilising|R2_incl_mixed|id>=0.0",
+   "p": 0.3055,
+   "q": 0.3332
+  },
+  {
+   "label": "Domainome_damaging|pre_registered_excl_mixed|id>=0.0",
+   "p": 0.0065,
+   "q": 0.0195
+  },
+  {
+   "label": "Domainome_damaging|R2_incl_mixed|id>=0.0",
+   "p": 0.0002,
+   "q": 0.0018
+  },
+  {
+   "label": "ProTherm_DDG_stabilising|pre_registered_excl_mixed|id>=0.9",
+   "p": 0.3332,
+   "q": 0.3332
+  },
+  {
+   "label": "ProTherm_DDG_stabilising|R2_incl_mixed|id>=0.9",
+   "p": 0.1923,
+   "q": 0.25639999999999996
+  },
+  {
+   "label": "ProTherm_DTM_stabilising|pre_registered_excl_mixed|id>=0.9",
+   "p": 0.084,
+   "q": 0.17204999999999998
+  },
+  {
+   "label": "ProTherm_DTM_stabilising|R2_incl_mixed|id>=0.9",
+   "p": 0.1006,
+   "q": 0.17204999999999998
+  },
+  {
+   "label": "Domainome_damaging|pre_registered_excl_mixed|id>=0.9",
+   "p": 0.0036,
+   "q": 0.014400000000000001
+  },
+  {
+   "label": "Domainome_damaging|R2_incl_mixed|id>=0.9",
+   "p": 0.0003,
+   "q": 0.0018
+  }
+ ]
+}

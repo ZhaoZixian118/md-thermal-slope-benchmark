@@ -1,0 +1,6 @@
+m,auroc_659,auroc_661,n_sites,n_proteins,n_positives,note
+1,0.601668,0.600798,661,18,81,mean over all C(5,1)=5 subsets; domain-wide ranks
+2,0.619719,0.618827,661,18,81,mean over all C(5,2)=10 subsets; domain-wide ranks
+3,0.634060,0.633120,661,18,81,mean over all C(5,3)=10 subsets; domain-wide ranks
+4,0.641525,0.640641,661,18,81,mean over all C(5,4)=5 subsets; domain-wide ranks
+5,0.644336,0.643433,661,18,81,mean over all C(5,5)=1 subset; domain-wide ranks

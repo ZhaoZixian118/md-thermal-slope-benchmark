@@ -1,0 +1,15 @@
+metric	value
+domains_retained	157
+icc5_slope_median	0.444
+icc5_rmsf_median	0.948
+icc5_slope_q25	-0.065
+icc5_slope_q75	0.683
+icc5_rmsf_q25	0.907
+icc5_rmsf_q75	0.973
+n_icc_negative_slope	45
+n_icc_negative_rmsf	0
+n_icc_ge_0.8_slope	19
+n_icc_ge_0.8_rmsf	143
+single_rep_rho_slope	0.138
+single_rep_rho_rmsf	0.786
+single_rep_ratio	5.7

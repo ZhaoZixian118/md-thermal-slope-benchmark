@@ -1,0 +1,3 @@
+test	n	stat	p
+domain_level_median_rmsf_rank	148	0.448 vs 0.619	7.75e-16
+protein_level_positive_rate	18	0.135 vs 0.107	0.468

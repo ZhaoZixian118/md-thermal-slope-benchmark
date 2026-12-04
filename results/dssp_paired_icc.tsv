@@ -1,0 +1,4 @@
+definition	window	n_domains	median_icc_occ_deriv	median_icc_rmsf_deriv	median_delta	boot_ci_lo	boot_ci_hi	wilcoxon_p	n_positive
+B	320-379	157	0.605	0.444	0.156	0.107	0.202	0.0	107
+B	320-450	157	0.925	0.783	0.14	0.084	0.197	0.0	137
+C	320-379	157	0.526	0.444	0.068	0.01	0.15	0.0086	93

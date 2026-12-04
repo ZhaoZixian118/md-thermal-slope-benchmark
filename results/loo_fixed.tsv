@@ -1,0 +1,65 @@
+pool	model	method	n_proteins	loo_auroc	ci_lo	ci_hi	delta_vs_previous
+Domainome|prereg	M0 protein only	a	18	0.500000	0.500000	0.500000	-0.023000
+Domainome|prereg	M0 protein only	b	18	0.500000	0.500000	0.500000	-0.023000
+Domainome|prereg	M1 + RSA	a	18	0.872874	0.848484	0.897916	0.013874
+Domainome|prereg	M1 + RSA	b	18	0.872874	0.848484	0.897916	0.013874
+Domainome|prereg	M2 + conservation	a	18	0.884854	0.855610	0.912465	0.017454
+Domainome|prereg	M2 + conservation	b	18	0.884854	0.855610	0.912465	0.017454
+Domainome|prereg	M3 + AA class	a	18	0.898878	0.871141	0.927598	0.021078
+Domainome|prereg	M3 + AA class	b	18	0.899602	0.872014	0.927693	0.021802
+Domainome|prereg	M4 + RMSF@320	a	18	0.898363	0.872994	0.925204	0.020863
+Domainome|prereg	M4 + RMSF@320	b	18	0.898697	0.873128	0.926090	0.021197
+Domainome|prereg	M5 + slope	a	18	0.903047	0.875350	0.931318	0.022847
+Domainome|prereg	M5 + slope	b	18	0.902472	0.874457	0.931312	0.022272
+Domainome|prereg	M6 + slope + SeqDance	a	18	0.902738	0.873311	0.931707	NA
+Domainome|prereg	M6 + slope + SeqDance	b	18	0.902208	0.872649	0.931293	NA
+Domainome|prereg	M4b + SeqDance (paper order, no slope)	a	18	0.896234	0.867883	0.925440	0.020534
+Domainome|prereg	M4b + SeqDance (paper order, no slope)	b	18	0.896154	0.867637	0.925439	0.020454
+Domainome|all	M0 protein only	a	20	0.500000	0.500000	0.500000	-0.006100
+Domainome|all	M0 protein only	b	20	0.500000	0.500000	0.500000	-0.006100
+Domainome|all	M1 + RSA	a	20	0.868508	0.847923	0.888399	0.002908
+Domainome|all	M1 + RSA	b	20	0.868508	0.847923	0.888399	0.002908
+Domainome|all	M2 + conservation	a	20	0.875569	0.854336	0.897929	0.005169
+Domainome|all	M2 + conservation	b	20	0.875569	0.854336	0.897929	0.005169
+Domainome|all	M3 + AA class	a	20	0.889235	0.868449	0.911138	0.004535
+Domainome|all	M3 + AA class	b	20	0.889668	0.869190	0.911598	0.004968
+Domainome|all	M4 + RMSF@320	a	20	0.892674	0.870535	0.914123	0.005074
+Domainome|all	M4 + RMSF@320	b	20	0.892280	0.870212	0.913588	0.004680
+Domainome|all	M5 + slope	a	20	0.896052	0.874552	0.916837	0.006052
+Domainome|all	M5 + slope	b	20	0.895699	0.874492	0.916740	0.005699
+Domainome|all	M6 + slope + SeqDance	a	20	0.894859	0.874418	0.914974	NA
+Domainome|all	M6 + slope + SeqDance	b	20	0.895065	0.874951	0.914977	NA
+Domainome|all	M4b + SeqDance (paper order, no slope)	a	20	0.890845	0.869790	0.911733	NA
+Domainome|all	M4b + SeqDance (paper order, no slope)	b	20	0.890625	0.869268	0.911816	NA
+ProTherm|ddG|>=1.0|prereg	M0 protein only	a	21	0.500000	0.500000	0.500000	-0.001900
+ProTherm|ddG|>=1.0|prereg	M0 protein only	b	21	0.500000	0.500000	0.500000	-0.001900
+ProTherm|ddG|>=1.0|prereg	M1 + RSA	a	21	0.781713	0.700431	0.821497	0.041013
+ProTherm|ddG|>=1.0|prereg	M1 + RSA	b	21	0.781713	0.700431	0.821497	0.041013
+ProTherm|ddG|>=1.0|prereg	M2 + conservation	a	21	0.774920	0.692470	0.816039	0.040320
+ProTherm|ddG|>=1.0|prereg	M2 + conservation	b	21	0.774321	0.693951	0.815450	0.039721
+ProTherm|ddG|>=1.0|prereg	M3 + AA class	a	21	0.778508	0.708749	0.813363	0.034808
+ProTherm|ddG|>=1.0|prereg	M3 + AA class	b	21	0.774249	0.704163	0.810458	0.030549
+ProTherm|ddG|>=1.0|prereg	M4 + RMSF@320	a	21	0.779020	0.700240	0.815942	0.033320
+ProTherm|ddG|>=1.0|prereg	M4 + RMSF@320	b	21	0.778232	0.700240	0.815110	0.032532
+ProTherm|ddG|>=1.0|prereg	M5 + slope	a	21	0.777054	0.699973	0.812482	0.032854
+ProTherm|ddG|>=1.0|prereg	M5 + slope	b	21	0.774843	0.697211	0.810646	0.030643
+ProTherm|ddG|>=1.0|prereg	M6 + slope + SeqDance	a	21	0.771229	0.695143	0.805729	NA
+ProTherm|ddG|>=1.0|prereg	M6 + slope + SeqDance	b	21	0.772268	0.697768	0.806184	NA
+ProTherm|ddG|>=1.0|prereg	M4b + SeqDance (paper order, no slope)	a	21	0.773569	0.695979	0.811069	NA
+ProTherm|ddG|>=1.0|prereg	M4b + SeqDance (paper order, no slope)	b	21	0.771822	0.695960	0.807991	NA
+ProTherm|ddG|>=1.0|all	M0 protein only	a	24	0.500000	0.500000	0.500000	-0.012700
+ProTherm|ddG|>=1.0|all	M0 protein only	b	24	0.500000	0.500000	0.500000	-0.012700
+ProTherm|ddG|>=1.0|all	M1 + RSA	a	24	0.762591	0.671905	0.815100	0.037991
+ProTherm|ddG|>=1.0|all	M1 + RSA	b	24	0.762591	0.671905	0.815100	0.037991
+ProTherm|ddG|>=1.0|all	M2 + conservation	a	24	0.761376	0.678969	0.811979	0.038076
+ProTherm|ddG|>=1.0|all	M2 + conservation	b	24	0.761522	0.679879	0.811953	0.038222
+ProTherm|ddG|>=1.0|all	M3 + AA class	a	24	0.759395	0.677347	0.808110	0.035395
+ProTherm|ddG|>=1.0|all	M3 + AA class	b	24	0.759862	0.681099	0.807810	0.035862
+ProTherm|ddG|>=1.0|all	M4 + RMSF@320	a	24	0.763052	0.676848	0.809348	0.033452
+ProTherm|ddG|>=1.0|all	M4 + RMSF@320	b	24	0.763278	0.678636	0.808779	0.033678
+ProTherm|ddG|>=1.0|all	M5 + slope	a	24	0.761552	0.675535	0.807287	0.033452
+ProTherm|ddG|>=1.0|all	M5 + slope	b	24	0.761936	0.676733	0.807403	0.033836
+ProTherm|ddG|>=1.0|all	M6 + slope + SeqDance	a	24	0.763440	0.681038	0.807385	NA
+ProTherm|ddG|>=1.0|all	M6 + slope + SeqDance	b	24	0.762341	0.678239	0.807129	NA
+ProTherm|ddG|>=1.0|all	M4b + SeqDance (paper order, no slope)	a	24	0.759123	0.673353	0.806814	NA
+ProTherm|ddG|>=1.0|all	M4b + SeqDance (paper order, no slope)	b	24	0.756931	0.670388	0.805081	NA

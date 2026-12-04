@@ -1,0 +1,10 @@
+analysis	variant	value
+z_encoding	absolute slope	0.644
+z_encoding	RMSF@320	0.761
+z_encoding	z(379)-z(320)	0.593
+icc_stratum	low ICC	0.717
+icc_stratum	mid ICC	0.722
+dose_response_ProTherm	|ddG|>=0.0	0.408
+dose_response_ProTherm	|ddG|>=0.25	0.376
+dose_response_ProTherm	|ddG|>=0.5	0.394
+dose_response_ProTherm	|ddG|>=0.75	0.461

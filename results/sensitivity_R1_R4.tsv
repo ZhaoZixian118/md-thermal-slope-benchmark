@@ -1,0 +1,9 @@
+analysis	note	n_proteins	n_positions	auc_t_rank	auc_slope_rank	auc_rmsf320
+R1_threshold_0.3	stable-sign residues only	19	385	0.497	0.617	0.507
+R1_threshold_0.5	stable-sign residues only	17	363	0.497	0.61	0.488
+R1_threshold_0.7	stable-sign residues only	14	352	0.526	0.625	0.451
+R2_mixed_included	all residues (main analysis)	24	519	0.482	0.572	0.495
+R3_highmutation_proteins	>=50 in-domain mutations	7	306	0.471	0.607	0.604
+R4_coverage_low	Domainome, damaging label	7	354	0.393	0.336	0.346
+R4_coverage_mid	Domainome, damaging label	7	476	0.551	0.424	0.26
+R4_coverage_high	Domainome, damaging label	7	433	0.52	0.365	0.186

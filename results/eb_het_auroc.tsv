@@ -1,0 +1,7 @@
+sample	feature	pooled_auroc	ci_lo	ci_hi	n_proteins	n_positions	n_positives
+prereg	slope	0.6443	0.5713	0.7248	18	661	81
+prereg	eb_het	0.6456	0.5667	0.7269	18	661	81
+prereg	rmsf320	0.7615	0.7156	0.8096	18	661	81
+all	slope	0.6187	0.5510	0.6861	20	1207	143
+all	eb_het	0.6337	0.5650	0.6995	20	1207	143
+all	rmsf320	0.7617	0.7235	0.8002	20	1207	143

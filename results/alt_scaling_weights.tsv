@@ -1,0 +1,4 @@
+temperature_K	centered_T_K	signed_weight_share_pct	sampling_variance_share_pct	ols_coefficient_per_K	centered_invT_per_K	arrhenius_variance_share_pct
+320	-29	-48.333333	48.277842	-0.016647532	2.459714514e-04	51.110408
+348	-1	-1.666667	0.057405	-0.000574053	-5.465330220e-06	0.025233
+379	+30	50.000000	51.664753	0.017221584	-2.405061212e-04	48.864359

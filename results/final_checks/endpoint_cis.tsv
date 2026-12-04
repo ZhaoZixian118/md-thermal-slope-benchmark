@@ -1,0 +1,4 @@
+pool	n_prot	n_sites	n_pos	auroc	ci_lo	ci_hi	boot_upper95
+ProTherm DDG (ddG<=-0.5)	16	315	45	0.4920	0.3922	0.5500	0.5429
+ProTherm DTm (dTm>=+0.5)	11	171	33	0.5209	0.2880	0.6357	0.6193
+Domainome (ddG>=+0.5)	18	661	81	0.5109	0.4284	0.5948	0.5811

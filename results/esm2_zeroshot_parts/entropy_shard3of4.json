@@ -1,0 +1,295 @@
+{
+ "stage": "entropy",
+ "shard": 3,
+ "nshards": 4,
+ "domains": 39,
+ "residues": 4354,
+ "seconds": 1136.5,
+ "threads": 8,
+ "provenance": {
+  "backbone_tensors_from_esmdance_ckpt": 197,
+  "mlm_head_tensors_from_official_cache": 5,
+  "hf_snapshot": "~/.cache/huggingface/hub/models--facebook--esm2_t12_35M_UR50D/snapshots/6fbf070e65b0b7291e7bbcd451118c216cff79d8",
+  "layer_norm_eps": 1e-05,
+  "position_embedding_type": "rotary",
+  "pad_token_id": 1,
+  "token_dropout": false,
+  "attn_implementation": "eager"
+ },
+ "per_domain": [
+  {
+   "domain": "1aepA00",
+   "length": 153,
+   "seconds": 53.997,
+   "ms_per_position": 352.92,
+   "chunk": 16
+  },
+  {
+   "domain": "1ayrB02",
+   "length": 177,
+   "seconds": 68.251,
+   "ms_per_position": 385.6,
+   "chunk": 16
+  },
+  {
+   "domain": "1balA00",
+   "length": 51,
+   "seconds": 2.69,
+   "ms_per_position": 52.75,
+   "chunk": 64
+  },
+  {
+   "domain": "1birA00",
+   "length": 104,
+   "seconds": 24.376,
+   "ms_per_position": 234.38,
+   "chunk": 32
+  },
+  {
+   "domain": "1d1lA00",
+   "length": 61,
+   "seconds": 5.965,
+   "ms_per_position": 97.79,
+   "chunk": 64
+  },
+  {
+   "domain": "1e1gA00",
+   "length": 104,
+   "seconds": 23.314,
+   "ms_per_position": 224.17,
+   "chunk": 32
+  },
+  {
+   "domain": "1ehbA00",
+   "length": 82,
+   "seconds": 10.474,
+   "ms_per_position": 127.74,
+   "chunk": 32
+  },
+  {
+   "domain": "1g5aA03",
+   "length": 72,
+   "seconds": 8.108,
+   "ms_per_position": 112.61,
+   "chunk": 32
+  },
+  {
+   "domain": "1i19A01",
+   "length": 76,
+   "seconds": 10.31,
+   "ms_per_position": 135.66,
+   "chunk": 32
+  },
+  {
+   "domain": "1jeyA03",
+   "length": 63,
+   "seconds": 6.794,
+   "ms_per_position": 107.84,
+   "chunk": 64
+  },
+  {
+   "domain": "1jz8A03",
+   "length": 291,
+   "seconds": 205.963,
+   "ms_per_position": 707.78,
+   "chunk": 8
+  },
+  {
+   "domain": "1m6nA05",
+   "length": 85,
+   "seconds": 11.441,
+   "ms_per_position": 134.6,
+   "chunk": 32
+  },
+  {
+   "domain": "1n7sB00",
+   "length": 68,
+   "seconds": 6.278,
+   "ms_per_position": 92.33,
+   "chunk": 32
+  },
+  {
+   "domain": "1pwuA04",
+   "length": 221,
+   "seconds": 62.868,
+   "ms_per_position": 284.47,
+   "chunk": 8
+  },
+  {
+   "domain": "1sbnI00",
+   "length": 63,
+   "seconds": 6.209,
+   "ms_per_position": 98.55,
+   "chunk": 64
+  },
+  {
+   "domain": "1vf6A00",
+   "length": 58,
+   "seconds": 5.021,
+   "ms_per_position": 86.57,
+   "chunk": 64
+  },
+  {
+   "domain": "1wylA01",
+   "length": 103,
+   "seconds": 16.966,
+   "ms_per_position": 164.72,
+   "chunk": 32
+  },
+  {
+   "domain": "1zl8B00",
+   "length": 54,
+   "seconds": 4.563,
+   "ms_per_position": 84.5,
+   "chunk": 64
+  },
+  {
+   "domain": "2cssA00",
+   "length": 121,
+   "seconds": 21.62,
+   "ms_per_position": 178.68,
+   "chunk": 32
+  },
+  {
+   "domain": "2eecA01",
+   "length": 94,
+   "seconds": 14.438,
+   "ms_per_position": 153.59,
+   "chunk": 32
+  },
+  {
+   "domain": "2g16B00",
+   "length": 163,
+   "seconds": 49.179,
+   "ms_per_position": 301.71,
+   "chunk": 16
+  },
+  {
+   "domain": "2hbaA00",
+   "length": 52,
+   "seconds": 3.322,
+   "ms_per_position": 63.88,
+   "chunk": 64
+  },
+  {
+   "domain": "2jxwA00",
+   "length": 75,
+   "seconds": 7.203,
+   "ms_per_position": 96.04,
+   "chunk": 32
+  },
+  {
+   "domain": "2khiA00",
+   "length": 95,
+   "seconds": 15.033,
+   "ms_per_position": 158.24,
+   "chunk": 32
+  },
+  {
+   "domain": "2l81A00",
+   "length": 176,
+   "seconds": 52.099,
+   "ms_per_position": 296.02,
+   "chunk": 16
+  },
+  {
+   "domain": "2m5sA00",
+   "length": 124,
+   "seconds": 23.466,
+   "ms_per_position": 189.24,
+   "chunk": 32
+  },
+  {
+   "domain": "2n7yA00",
+   "length": 76,
+   "seconds": 7.001,
+   "ms_per_position": 92.12,
+   "chunk": 32
+  },
+  {
+   "domain": "2rczA01",
+   "length": 59,
+   "seconds": 4.775,
+   "ms_per_position": 80.92,
+   "chunk": 64
+  },
+  {
+   "domain": "2wwuA01",
+   "length": 284,
+   "seconds": 168.32,
+   "ms_per_position": 592.68,
+   "chunk": 8
+  },
+  {
+   "domain": "3gjnA00",
+   "length": 82,
+   "seconds": 8.728,
+   "ms_per_position": 106.43,
+   "chunk": 32
+  },
+  {
+   "domain": "3k1rA01",
+   "length": 81,
+   "seconds": 9.008,
+   "ms_per_position": 111.21,
+   "chunk": 32
+  },
+  {
+   "domain": "3l1xA01",
+   "length": 72,
+   "seconds": 5.459,
+   "ms_per_position": 75.81,
+   "chunk": 32
+  },
+  {
+   "domain": "3tacB01",
+   "length": 127,
+   "seconds": 22.203,
+   "ms_per_position": 174.82,
+   "chunk": 32
+  },
+  {
+   "domain": "3zqsA01",
+   "length": 88,
+   "seconds": 12.075,
+   "ms_per_position": 137.21,
+   "chunk": 32
+  },
+  {
+   "domain": "4c0xA00",
+   "length": 200,
+   "seconds": 69.451,
+   "ms_per_position": 347.25,
+   "chunk": 16
+  },
+  {
+   "domain": "4ic7E00",
+   "length": 111,
+   "seconds": 17.791,
+   "ms_per_position": 160.28,
+   "chunk": 32
+  },
+  {
+   "domain": "4n73A00",
+   "length": 198,
+   "seconds": 65.567,
+   "ms_per_position": 331.15,
+   "chunk": 16
+  },
+  {
+   "domain": "4ylqT01",
+   "length": 105,
+   "seconds": 16.443,
+   "ms_per_position": 156.6,
+   "chunk": 32
+  },
+  {
+   "domain": "5it3A00",
+   "length": 85,
+   "seconds": 9.663,
+   "ms_per_position": 113.68,
+   "chunk": 32
+  }
+ ],
+ "output": "results/esm2_zeroshot_parts/entropy_shard3of4.tsv"
+}

@@ -1,0 +1,5 @@
+score	auroc	ci_lo	ci_hi	n_positions	n_positives
+entropy	0.8016	0.7183	0.8673	661	81
+wt_nll	0.6797	0.6094	0.7532	661	81
+probe	0.9043	0.8526	0.9452	661	81
+pc1	0.7465	0.6511	0.8252	661	81

@@ -1,0 +1,6 @@
+encoding	lambda	auroc	n_positions
+identity (lambda=1)	1.0	0.6743	659
+sqrt (lambda=0.5)	0.5	0.6743	659
+variance-stabilising (lambda=0.2)	0.2	0.6743	659
+log (lambda=0)	0.0	0.6743	659
+inverse SD, t-like (lambda=-1)	-1.0	0.5278	659

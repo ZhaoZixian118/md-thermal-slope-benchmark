@@ -1,0 +1,50 @@
+[
+ {
+  "analysis": "ProTherm_DDG_stabilising",
+  "subset": "pre_registered_excl_mixed",
+  "t_rank_p": 0.94,
+  "slope_rank_p": 0.061,
+  "rmsf320_rank_p": 0.842,
+  "rmsf379_rank_p": 0.234
+ },
+ {
+  "analysis": "ProTherm_DDG_stabilising",
+  "subset": "R2_incl_mixed",
+  "t_rank_p": 0.541,
+  "slope_rank_p": 0.044,
+  "rmsf320_rank_p": 0.918,
+  "rmsf379_rank_p": 0.3
+ },
+ {
+  "analysis": "ProTherm_DTM_stabilising",
+  "subset": "pre_registered_excl_mixed",
+  "t_rank_p": 0.355,
+  "slope_rank_p": 0.061,
+  "rmsf320_rank_p": 0.138,
+  "rmsf379_rank_p": 0.127
+ },
+ {
+  "analysis": "ProTherm_DTM_stabilising",
+  "subset": "R2_incl_mixed",
+  "t_rank_p": 0.092,
+  "slope_rank_p": 0.085,
+  "rmsf320_rank_p": 0.286,
+  "rmsf379_rank_p": 0.209
+ },
+ {
+  "analysis": "Domainome_damaging",
+  "subset": "pre_registered_excl_mixed",
+  "t_rank_p": 0.5,
+  "slope_rank_p": 0.0,
+  "rmsf320_rank_p": 0.0,
+  "rmsf379_rank_p": 0.0
+ },
+ {
+  "analysis": "Domainome_damaging",
+  "subset": "R2_incl_mixed",
+  "t_rank_p": 0.954,
+  "slope_rank_p": 0.0,
+  "rmsf320_rank_p": 0.0,
+  "rmsf379_rank_p": 0.0
+ }
+]

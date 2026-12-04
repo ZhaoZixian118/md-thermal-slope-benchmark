@@ -1,0 +1,13 @@
+statistic	value
+n_domains	5398
+ols_r2	0.1117
+coef_intercept	0.1661
+se_intercept	0.0002
+coef_log n_res	0.3031
+se_log n_res	0.0002
+coef_log dynamic range	-0.1902
+se_log dynamic range	0.0003
+coef_harmonic growth	0.0151
+se_harmonic growth	0.0002
+coef_kappa	-0.0184
+se_kappa	0.0004

@@ -1,0 +1,11 @@
+section	item	n	stable_share	median_stable	median_unstable	p_mannwhitney
+summary	deduplicated label-eligible positions	18285	0.63314192			
+metric	rmsf_rank	11577		0.44656489	0.59659091	5.40119e-135
+metric	rsa_rank	11577		0.48611111	0.52469136	1.61982e-11
+metric	abs_slope_rank	11577		0.53605769	0.42926911	5.91812e-68
+metric	abs_slope_raw	11577		0.01913409	0.01032725	1.85477e-216
+rmsf_quartile	Q1	4592	0.73954704			
+rmsf_quartile	Q2	4591	0.66281856			
+rmsf_quartile	Q3	4551	0.62469787			
+rmsf_quartile	Q4	4551	0.50428477			
+rmsf_quartile	all	18285	0.63314192			

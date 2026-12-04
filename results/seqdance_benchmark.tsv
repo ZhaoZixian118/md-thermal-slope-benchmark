@@ -1,0 +1,12 @@
+analysis	value	note
+SeqDance alone (oriented)	0.6762	
+MD RMSF@320 (reference)	0.7615	
+static rASA (reference)	0.8635	
+AUROC seqdance (bootstrap)	0.6762	95% CI 0.603-0.747
+AUROC rmsf320 (bootstrap)	0.7615	95% CI 0.713-0.807
+AUROC rsa (bootstrap)	0.8635	95% CI 0.839-0.891
+LOO RSA	0.8597	
+LOO + conservation	0.8683	delta +0.009
+LOO + wild-type AA class	0.8786	delta +0.010
+LOO + MD RMSF@320	0.8784	delta -0.000
+LOO + SeqDance	0.8766	delta -0.002

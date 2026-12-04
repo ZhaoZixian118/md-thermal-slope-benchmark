@@ -1,0 +1,45 @@
+sample	scoring	feature	label	auroc	ci_lo	ci_hi	n_positions	n_feature_positions	n_positives
+prereg	raw	rsa	relative SASA (static, ~1 s)	0.8611	0.8347	0.8902	661	661	81
+prereg	raw	n12	12 A CA contact count (static)	0.788	0.7405	0.8405	661	661	81
+prereg	raw	n8	8 A CA contact count (static)	0.7794	0.7363	0.8215	661	661	81
+prereg	raw	gnm	GNM mean-square fluctuation (static)	0.7693	0.708	0.8413	661	661	81
+prereg	raw	rmsf320	RMSF@320 K (MD)	0.6193	0.5533	0.6977	661	661	81
+prereg	raw	slope	thermal slope, OLS (MD)	0.5572	0.485	0.659	661	661	81
+prereg	raw	zdiff	z(379)-z(320) difference (MD)	0.5582	0.4978	0.6325	661	661	81
+prereg	raw	kd	Kyte-Doolittle hydropathy (sequence only)	0.7271	0.6692	0.7731	661	661	81
+prereg	raw	resid	slope orthogonal to RMSF@320 (MD)	0.5789	0.5294	0.6452	661	661	81
+prereg	raw	rel	relative slope dln(RMSF)/dT (MD)	0.5302	0.4353	0.6276	661	661	81
+prereg	raw	t_rank	t statistic of slope (MD, pre-registered)	0.5055	0.4435	0.5872	661	661	81
+prereg	rank	rsa	relative SASA (static, ~1 s)	0.8626	0.8382	0.8897	661	661	81
+prereg	rank	n12	12 A CA contact count (static)	0.8319	0.7865	0.8766	661	661	81
+prereg	rank	n8	8 A CA contact count (static)	0.8048	0.7682	0.8421	661	661	81
+prereg	rank	gnm	GNM mean-square fluctuation (static)	0.8011	0.7493	0.8568	661	661	81
+prereg	rank	rmsf320	RMSF@320 K (MD)	0.7606	0.7118	0.8061	661	661	81
+prereg	rank	slope	thermal slope, OLS (MD)	0.6434	0.5641	0.7281	661	661	81
+prereg	rank	zdiff	z(379)-z(320) difference (MD)	0.5934	0.5284	0.6662	661	661	81
+prereg	rank	kd	Kyte-Doolittle hydropathy (sequence only)	0.7359	0.6843	0.7874	661	661	81
+prereg	rank	resid	slope orthogonal to RMSF@320 (MD)	0.6359	0.571	0.7072	661	661	81
+prereg	rank	rel	relative slope dln(RMSF)/dT (MD)	0.5263	0.4131	0.6353	661	661	81
+prereg	rank	t_rank	t statistic of slope (MD, pre-registered)	0.5101	0.4273	0.5923	661	661	81
+all	raw	rsa	relative SASA (static, ~1 s)	0.8536	0.8339	0.8787	1207	1207	143
+all	raw	n12	12 A CA contact count (static)	0.7767	0.738	0.8226	1207	1207	143
+all	raw	n8	8 A CA contact count (static)	0.7781	0.7448	0.8105	1207	1207	143
+all	raw	gnm	GNM mean-square fluctuation (static)	0.7431	0.686	0.808	1207	1207	143
+all	raw	rmsf320	RMSF@320 K (MD)	0.6005	0.5664	0.6585	1207	1207	143
+all	raw	slope	thermal slope, OLS (MD)	0.5252	0.4762	0.5918	1207	1207	143
+all	raw	zdiff	z(379)-z(320) difference (MD)	0.542	0.4823	0.6064	1207	1207	143
+all	raw	kd	Kyte-Doolittle hydropathy (sequence only)	0.719	0.6764	0.756	1207	1207	143
+all	raw	resid	slope orthogonal to RMSF@320 (MD)	0.5681	0.5184	0.624	1207	1207	143
+all	raw	rel	relative slope dln(RMSF)/dT (MD)	0.491	0.44	0.5477	1207	1207	143
+all	raw	t_rank	t statistic of slope (MD, pre-registered)	0.474	0.4154	0.5378	1207	1207	143
+all	rank	rsa	relative SASA (static, ~1 s)	0.864	0.8426	0.8848	1207	1207	143
+all	rank	n12	12 A CA contact count (static)	0.8259	0.7924	0.8566	1207	1207	143
+all	rank	n8	8 A CA contact count (static)	0.7973	0.7593	0.8294	1207	1207	143
+all	rank	gnm	GNM mean-square fluctuation (static)	0.7979	0.7538	0.8388	1207	1207	143
+all	rank	rmsf320	RMSF@320 K (MD)	0.7612	0.7223	0.7993	1207	1207	143
+all	rank	slope	thermal slope, OLS (MD)	0.6182	0.5531	0.6836	1207	1207	143
+all	rank	zdiff	z(379)-z(320) difference (MD)	0.5696	0.5094	0.6278	1207	1207	143
+all	rank	kd	Kyte-Doolittle hydropathy (sequence only)	0.7282	0.6792	0.7675	1207	1207	143
+all	rank	resid	slope orthogonal to RMSF@320 (MD)	0.6037	0.5483	0.6555	1207	1207	143
+all	rank	rel	relative slope dln(RMSF)/dT (MD)	0.5143	0.4342	0.59	1207	1207	143
+all	rank	t_rank	t statistic of slope (MD, pre-registered)	0.5049	0.4382	0.5725	1207	1207	143

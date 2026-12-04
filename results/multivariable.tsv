@@ -1,0 +1,25 @@
+pool	model	n_params	loglik	AIC	LR_chi2	LR_df	LR_p	loo_auroc	delta_loo_auroc
+Domainome|prereg	M0 protein only	18	-235.66	507.32				0.523	
+Domainome|prereg	M1 + RSA	19	-165.91	369.81	139.51	1	0.0	0.859	0.3359
+Domainome|prereg	M2 + conservation	20	-158.32	356.63	15.18	1	0.0001	0.8674	0.0085
+Domainome|prereg	M3 + wild-type AA class	25	-147.22	344.43	22.2	5	0.0005	0.8778	0.0103
+Domainome|prereg	M4 + RMSF@320	26	-145.6	343.21	3.22	1	0.0726	0.8775	-0.0003
+Domainome|prereg	M5 + slope	27	-143.47	340.94	4.27	1	0.0389	0.8802	0.0027
+Domainome|all	M0 protein only	20	-434.33	908.67				0.5061	
+Domainome|all	M1 + RSA	21	-310.2	662.4	248.27	1	0.0	0.8656	0.3596
+Domainome|all	M2 + conservation	22	-299.59	643.18	21.22	1	0.0	0.8704	0.0048
+Domainome|all	M3 + wild-type AA class	27	-282.69	619.38	33.8	5	0.0	0.8847	0.0143
+Domainome|all	M4 + RMSF@320	28	-276.38	608.76	12.61	1	0.0004	0.8876	0.0029
+Domainome|all	M5 + slope	29	-274.63	607.26	3.51	1	0.0611	0.89	0.0024
+ProTherm|ddG|>=1.0|prereg	M0 protein only	21	-231.82	505.64				0.5019	
+ProTherm|ddG|>=1.0|prereg	M1 + RSA	22	-191.02	426.05	81.59	1	0.0	0.7407	0.2388
+ProTherm|ddG|>=1.0|prereg	M2 + conservation	23	-190.26	426.51	1.53	1	0.2155	0.7346	-0.0061
+ProTherm|ddG|>=1.0|prereg	M3 + wild-type AA class	28	-181.88	419.77	16.75	5	0.005	0.7437	0.0091
+ProTherm|ddG|>=1.0|prereg	M4 + RMSF@320	29	-178.62	415.25	6.52	1	0.0107	0.7457	0.002
+ProTherm|ddG|>=1.0|prereg	M5 + slope	30	-178.28	416.56	0.68	1	0.4088	0.7442	-0.0015
+ProTherm|ddG|>=1.0|all	M0 protein only	24	-307.0	662.0				0.5127	
+ProTherm|ddG|>=1.0|all	M1 + RSA	25	-260.21	570.41	93.59	1	0.0	0.7246	0.2119
+ProTherm|ddG|>=1.0|all	M2 + conservation	26	-259.42	570.84	1.57	1	0.2095	0.7233	-0.0013
+ProTherm|ddG|>=1.0|all	M3 + wild-type AA class	31	-251.35	564.7	16.13	5	0.0065	0.724	0.0007
+ProTherm|ddG|>=1.0|all	M4 + RMSF@320	32	-248.14	560.28	6.42	1	0.0113	0.7296	0.0056
+ProTherm|ddG|>=1.0|all	M5 + slope	33	-246.88	559.76	2.52	1	0.1123	0.7281	-0.0014

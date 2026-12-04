@@ -1,0 +1,7 @@
+stratifier	length_class	n_domains	median_icc
+narrow range	short	416	0.394
+narrow range	long	508	0.71
+mid range	short	463	0.05
+mid range	long	484	0.689
+wide range	short	490	-0.089
+wide range	long	349	0.491

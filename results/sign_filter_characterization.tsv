@@ -1,0 +1,43 @@
+group	metric	value	n	p_vs_stable	note
+stable	n_sites	665	665		
+stable	n_proteins	20	665		
+stable	n_positives	81	665		
+stable	positive_rate	0.121805	665		
+stable	median_rmsf_rank	0.367470	665		
+stable	median_rsa_rank	0.432584	665		
+stable	median_abs_slope_raw	0.027636	665		
+stable	median_abs_slope_rank	0.491870	665		
+stable	auroc_rmsf320	0.762039	665		
+stable	auroc_slope	0.646193	665		
+unstable	n_sites	542	542		
+unstable	n_proteins	18	542		
+unstable	n_positives	62	542		
+unstable	positive_rate	0.114391	542	0.720797	
+unstable	median_rmsf_rank	0.434146	542	0.000566	
+unstable	median_rsa_rank	0.452462	542	0.149184	
+unstable	median_abs_slope_raw	0.012344	542	0.000000	
+unstable	median_abs_slope_rank	0.433171	542	0.016965	
+unstable	auroc_rmsf320	0.761106	542		
+unstable	auroc_slope	0.581653	542		
+all_labelled	n_sites	1207	1207		
+all_labelled	n_proteins	20	1207		
+all_labelled	n_positives	143	1207		
+all_labelled	positive_rate	0.118476	1207		
+all_labelled	median_rmsf_rank	0.398148	1207		
+all_labelled	median_rsa_rank	0.439189	1207		
+all_labelled	median_abs_slope_raw	0.022554	1207		
+all_labelled	median_abs_slope_rank	0.465517	1207		
+all_labelled	auroc_rmsf320	0.761669	1207		
+all_labelled	auroc_slope	0.618740	1207		
+lowest_RMSF_quartile	n_sites	302	302		cutoff rank <= 0.1943
+lowest_RMSF_quartile	stable_share	0.632450	302		
+lowest_RMSF_quartile	positive_rate	0.258278	302		
+lowest_RSA_quartile	n_sites	302	302		cutoff rank <= 0.2070
+lowest_RSA_quartile	stable_share	0.589404	302		
+lowest_RSA_quartile	positive_rate	0.350993	302		
+highest_RMSF_quartile	n_sites	302	302		
+highest_RMSF_quartile	stable_share	0.519868	302		
+highest_RMSF_quartile	positive_rate	0.013245	302		
+all_labelled	stable_share	0.550953	1207		
+lowest_RMSF_quartile	stable_share_vs_all	0.081498	302		
+lowest_RMSF_quartile	positive_rate_vs_all	0.139803	302		

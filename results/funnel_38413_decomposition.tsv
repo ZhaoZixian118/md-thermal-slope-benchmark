@@ -1,0 +1,5 @@
+category	n_mutants	n_positions	n_proteins	in_two_analysed_pools	description
+ProTherm DDG/DTM	1280	576	44	yes	ProTherm substitutions with a DDG or DTM measurement
+Domainome DDG	22878	1207	20	yes	Human Domainome substitutions with a DDG measurement
+Domainome FITNESS only	14222	775	15	no	Domainome substitutions with a fitness measurement but no DDG
+other	33	31	17	no	32 ProTherm substitutions with only TM/CM/DG/DH/state fields plus 1 COZYME entry

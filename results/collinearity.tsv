@@ -1,0 +1,7 @@
+metric	value
+rank_corr_slope_rmsf379_median	0.796
+vif_median	2.72
+vif_q25	1.60
+vif_q75	4.73
+frac_vif_gt5	0.21
+frac_vif_gt10	0.05

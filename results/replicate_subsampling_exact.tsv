@@ -1,0 +1,45 @@
+block	quantity	value	ci_lo	ci_hi	note
+points	m_1	0.601668			mean over C(5,1)=5 subsets, 18 proteins / 659 sites
+points	m_2	0.619719			mean over C(5,2)=10 subsets, 18 proteins / 659 sites
+points	m_3	0.634060			mean over C(5,3)=10 subsets, 18 proteins / 659 sites
+points	m_4	0.641525			mean over C(5,4)=5 subsets, 18 proteins / 659 sites
+points	m_5	0.644336			mean over C(5,5)=1 subsets, 18 proteins / 659 sites
+points	m_5_headline	0.6443			manuscript section 2.11 reports 0.644
+fit_exact	d_inf	0.620663			curve_fit p0=(2.0,0.5), bounds d>=0,c>=0
+fit_exact	c	1.973743			reliability ICC_m = m/(m+c)
+fit_exact	A_inf	0.669624			Phi(d_inf/sqrt(2))
+fit_exact	RMSE	0.001430			5 points, 2 parameters
+fit_exact	implied_icc5	0.716975			1/(1+c/5), the score reliability implied by the AUROC(m) shape
+fit_exact	fitted_m_1	0.600446			residual +0.001222
+fit_exact	fitted_m_2	0.622235			residual -0.002516
+fit_exact	fitted_m_3	0.633391			residual +0.000669
+fit_exact	fitted_m_4	0.640250			residual +0.001275
+fit_exact	fitted_m_5	0.644910			residual -0.000575
+fit_linear	A_inf	0.652567			published form AUROC = A_inf - b/m
+fit_linear	b	0.053223			coefficient in AUROC = A_inf - b/m; the lstsq coefficient on +1/m is -b
+fit_linear	RMSE	0.003342			5 points, 2 parameters
+fit_linear	fitted_m_1	0.599343			residual +0.002325
+fit_linear	fitted_m_2	0.625955			residual -0.006236
+fit_linear	fitted_m_3	0.634826			residual -0.000766
+fit_linear	fitted_m_4	0.639261			residual +0.002264
+fit_linear	fitted_m_5	0.641922			residual +0.002414
+bootstrap_exact	A_inf_mean	0.673113	0.575726	0.772781	protein-level resampling, B=2000, 2000 valid
+bootstrap_exact	d_inf_mean	0.641017	0.270073	1.057883	same resamples
+bootstrap_exact	c_mean	2.338919	0.616019	5.107934	same resamples
+bootstrap_exact	implied_icc5_mean	0.707943	0.494661	0.890310	1/(1+c/5) recomputed per resample
+bootstrap_exact	n_failed	0			curve_fit non-convergence
+bootstrap_linear	A_inf_mean	0.653489	0.568135	0.739673	same resamples, linear model
+observed	rmsf320_auroc	0.760872	0.714352	0.809861	same 18 proteins / 659 sites; manuscript 0.761 on 661
+observed	delta_rmsf_minus_Ainf	+0.091248	-0.010967	+0.196805	paired per bootstrap resample
+observed	P_Ainf_ge_rmsf	0.0460			bootstrap fraction with A_inf >= observed RMSF@320 AUROC
+observed	P_delta_le_0	0.0505			bootstrap fraction with RMSF - A_inf <= 0
+robustness_661	exact_A_inf	0.668879			pkl-stable 661-site sample instead of code/85's 659
+robustness_661	exact_c	1.998314			same
+robustness_661	exact_RMSE	0.001422			same
+robustness_661	linear_A_inf	0.651649			same
+robustness_661	linear_RMSE	0.003346			same
+robustness_661	rmsf320_auroc	0.760568			same
+diagnostic_rank_convention	auroc_m5_domain_wide_rank	0.644336			used in the fit; matches code/85 and the paper
+diagnostic_rank_convention	auroc_m5_per_protein_rank	0.673470			NOT used; shows the two rank conventions are not equivalent
+sample_diff_659_vs_661	P54274:424	only_in_661			pkl stable flag true; code/85 min/max flag false
+sample_diff_659_vs_661	Q86UR5:686	only_in_661			pkl stable flag true; code/85 min/max flag false

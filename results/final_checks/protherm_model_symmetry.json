@@ -1,0 +1,137 @@
+{
+ "n_proteins": 22,
+ "n_sites": 374,
+ "n_positives": 211,
+ "auroc_convention": "legacy Table S12 0.5-offset ranking; tie-aware value also recorded",
+ "rows": [
+  {
+   "feature": "rsa",
+   "auroc_legacy": 0.7359,
+   "ci_lo": 0.6602,
+   "ci_hi": 0.78,
+   "auroc_tie_aware": 0.739
+  },
+  {
+   "feature": "n12",
+   "auroc_legacy": 0.727,
+   "ci_lo": 0.6811,
+   "ci_hi": 0.762,
+   "auroc_tie_aware": 0.73
+  },
+  {
+   "feature": "n8",
+   "auroc_legacy": 0.7053,
+   "ci_lo": 0.6069,
+   "ci_hi": 0.7539,
+   "auroc_tie_aware": 0.7084
+  },
+  {
+   "feature": "gnm",
+   "auroc_legacy": 0.712,
+   "ci_lo": 0.6542,
+   "ci_hi": 0.7519,
+   "auroc_tie_aware": 0.715
+  },
+  {
+   "feature": "rmsf320",
+   "auroc_legacy": 0.6964,
+   "ci_lo": 0.6113,
+   "ci_hi": 0.7403,
+   "auroc_tie_aware": 0.6995
+  },
+  {
+   "feature": "slope",
+   "auroc_legacy": 0.6176,
+   "ci_lo": 0.5294,
+   "ci_hi": 0.6655,
+   "auroc_tie_aware": 0.6207
+  },
+  {
+   "feature": "zdiff",
+   "auroc_legacy": 0.4731,
+   "ci_lo": 0.4215,
+   "ci_hi": 0.5341,
+   "auroc_tie_aware": 0.4762
+  },
+  {
+   "feature": "kd",
+   "auroc_legacy": 0.6806,
+   "ci_lo": 0.607,
+   "ci_hi": 0.7344,
+   "auroc_tie_aware": 0.6836
+  },
+  {
+   "feature": "resid",
+   "auroc_legacy": 0.5511,
+   "ci_lo": 0.5041,
+   "ci_hi": 0.5906,
+   "auroc_tie_aware": 0.5542
+  },
+  {
+   "feature": "rel",
+   "auroc_legacy": 0.4841,
+   "ci_lo": 0.3875,
+   "ci_hi": 0.565,
+   "auroc_tie_aware": 0.4871
+  },
+  {
+   "feature": "t_rank",
+   "auroc_legacy": 0.4589,
+   "ci_lo": 0.4,
+   "ci_hi": 0.512,
+   "auroc_tie_aware": 0.4619
+  },
+  {
+   "feature": "ESM-2 entropy",
+   "auroc_legacy": 0.4973,
+   "ci_lo": 0.371,
+   "ci_hi": 0.5955,
+   "auroc_tie_aware": 0.5004
+  },
+  {
+   "feature": "SeqDance",
+   "auroc_legacy": 0.6873,
+   "ci_lo": 0.5773,
+   "ci_hi": 0.7384,
+   "auroc_tie_aware": 0.6904
+  },
+  {
+   "feature": "ESMDance",
+   "auroc_legacy": 0.6413,
+   "ci_lo": 0.5612,
+   "ci_hi": 0.6866,
+   "auroc_tie_aware": 0.6444
+  }
+ ],
+ "paired": [
+  {
+   "a": "esm2",
+   "b": "slope",
+   "delta": -0.1204,
+   "ci_lo": -0.2361,
+   "ci_hi": -0.0112,
+   "p": 0.03,
+   "frac_le_0": 0.985
+  },
+  {
+   "a": "esm2",
+   "b": "seqdance",
+   "delta": -0.19,
+   "ci_lo": -0.3213,
+   "ci_hi": -0.0639,
+   "p": 0.005,
+   "frac_le_0": 0.998
+  },
+  {
+   "a": "esmdance",
+   "b": "esm2",
+   "delta": 0.1441,
+   "ci_lo": 0.0382,
+   "ci_hi": 0.2723,
+   "p": 0.006,
+   "frac_le_0": 0.003
+  }
+ ],
+ "B": 2000,
+ "seed": 20261203
+}

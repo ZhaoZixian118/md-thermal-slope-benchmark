@@ -1,0 +1,6 @@
+feature	observed_auroc	ceiling_auroc_if_label_noiseless	fraction_of_ceiling
+static rASA	0.863	0.917	0.941
+12 A contacts	0.832	0.8884	0.936
+MD RMSF@320	0.761	0.8155	0.933
+SeqDance	0.675	0.7172	0.941
+thermal slope	0.644	0.6799	0.947

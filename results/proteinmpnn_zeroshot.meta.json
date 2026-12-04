@@ -1,0 +1,16 @@
+{
+ "weights": "external/ProteinMPNN/vanilla_model_weights/v_48_020.pt",
+ "sha256": "c9cb4a671d79604111231f8dbfc7c590e06f1197453b7a6854ac6661a642f5bd",
+ "domains": 157,
+ "residues": 18363,
+ "K": 10,
+ "seconds": 203.3,
+ "alphabet": "ACDEFGHIKLMNPQRSTVWYX",
+ "median_spearman_with_rsa_bb": 0.5298411473406651,
+ "median_spearman_with_rsa_tf": 0.5452865177171079,
+ "n_domains_rho": 157,
+ "tf_nll_sd_median": 0.18602833151817322,
+ "tf_nll_sd_max": 2.0449280738830566,
+ "num_edges": 48,
+ "note": "corrected checkpoint alphabet; bb entropy is primary"
+}

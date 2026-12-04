@@ -1,0 +1,81 @@
+{
+ "sample": "prereg (stable)",
+ "scoring": "within-domain percentile rank",
+ "direction": "pre-registered: more rigid -> more damaging; flexibility scores negated",
+ "orientations": {
+  "entropy": -1.0,
+  "wt_nll": -1.0,
+  "probe": 1.0,
+  "pc1": -1.0
+ },
+ "n_proteins": 18,
+ "coverage_within_S": {
+  "entropy": 18285,
+  "wt_nll": 18285,
+  "probe": 18285,
+  "pc1": 18285
+ },
+ "n_S": 18285,
+ "results": {
+  "entropy": {
+   "auroc": 0.8016070668369519,
+   "ci": [
+    0.7183415559123354,
+    0.8672899206783568
+   ],
+   "n_missing_eval_positions": 0
+  },
+  "wt_nll": {
+   "auroc": 0.6797147722435078,
+   "ci": [
+    0.6093592885872298,
+    0.7532485148343298
+   ],
+   "n_missing_eval_positions": 0
+  },
+  "probe": {
+   "auroc": 0.9042571306939123,
+   "ci": [
+    0.8525581033884116,
+    0.9452325025180213
+   ],
+   "n_missing_eval_positions": 0
+  },
+  "pc1": {
+   "auroc": 0.746455938697318,
+   "ci": [
+    0.6511480728420329,
+    0.8251815136408867
+   ],
+   "n_missing_eval_positions": 0
+  }
+ },
+ "bootstrap_B": 2000,
+ "rng_seed": 20261126,
+ "entropy_parts": [
+  "entropy_shard0of4.tsv",
+  "entropy_shard1of4.tsv",
+  "entropy_shard2of4.tsv",
+  "entropy_shard3of4.tsv"
+ ],
+ "pc1": {
+  "sign": 1.0,
+  "median_rho": 0.3493
+ },
+ "probe": {
+  "alphas": [
+   1.0,
+   10.0,
+   100.0,
+   300.0,
+   1000.0,
+   3000.0,
+   10000.0
+  ],
+  "rows": 1207,
+  "positives": 143,
+  "proteins": 20
+ },
+ "n_positions": 661,
+ "n_positives": 81
+}

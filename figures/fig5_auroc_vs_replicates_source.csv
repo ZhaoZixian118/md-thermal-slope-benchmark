@@ -1,0 +1,9 @@
+series,m_label,m_plot,auroc,ci_lo,ci_hi,n_proteins,n_sites,source_file,source_key,note
+slope AUROC,1,1,0.601668,,,18,659,results/replicate_subsampling_exact.tsv,points/m_1,"mean over all C(5,1) subsets"
+slope AUROC,2,2,0.619719,,,18,659,results/replicate_subsampling_exact.tsv,points/m_2,"mean over all C(5,2) subsets"
+slope AUROC,3,3,0.634060,,,18,659,results/replicate_subsampling_exact.tsv,points/m_3,"mean over all C(5,3) subsets"
+slope AUROC,4,4,0.641525,,,18,659,results/replicate_subsampling_exact.tsv,points/m_4,"mean over all C(5,4) subsets"
+slope AUROC,5,5,0.644336,,,18,659,results/replicate_subsampling_exact.tsv,points/m_5,"mean over all C(5,5) subsets"
+slope AUROC (asymptote),inf,25,0.669624,0.575726,0.772781,18,659,results/replicate_subsampling_exact.tsv,fit_exact/A_inf,"exact-fit asymptote; CI from bootstrap_exact/A_inf_mean (protein-level bootstrap, B=2000); plotted at m=25 as the display position for infinity"
+reference RMSF@320 K,,,0.760872,,,18,659,results/replicate_subsampling_exact.tsv,observed/rmsf320_auroc,dashed reference line; same 18 proteins / 659 sites
+reference relative SASA,,,0.862600,,,18,661,results/bootstrap_ci.tsv,prereg/rank/rsa,dashed reference line; pre-registered Domainome pool (661 sites)

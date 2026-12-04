@@ -1,0 +1,6 @@
+statistic	value
+within_position_measurement_variance	0.02746
+observed_between_position_variance	0.07296
+label_repeatability_R	0.6237
+n_positions_with_replicates	1263
+n_variants_with_SD	4071188

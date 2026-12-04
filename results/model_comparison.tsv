@@ -1,0 +1,4 @@
+model	median_within_domain_spearman_with_MD_RMSF	oriented_auroc	n_positions	n_positives
+SeqDance (random-init backbone + head)	0.578	0.6753	661	81
+ESMDance (frozen ESM2 + head)	0.514	0.5958	661	81
+ESM2 embeddings, PC1	-0.014	0.4889	661	81

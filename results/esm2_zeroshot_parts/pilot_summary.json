@@ -1,0 +1,8 @@
+{
+ "source": "inline 20-domain pilot, same masked_marginal code path as code/90",
+ "domains": 20,
+ "residues": 2316,
+ "seconds": 469.0,
+ "predicted_full_157_domain_minutes": 59.7,
+ "note": "single process; torch intra-op thread count not recorded, machine has 32 logical cores"
+}

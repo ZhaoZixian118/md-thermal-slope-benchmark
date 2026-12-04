@@ -1,0 +1,10 @@
+term	coef
+rsa	-0.6064
+cons	0.2865
+aa_hydrophobic	0.6235
+aa_aromatic	-0.6189
+aa_polar	-0.5170
+aa_charged	-0.3065
+aa_gly	0.2615
+rmsf320	-0.2342
+slope	-0.2065

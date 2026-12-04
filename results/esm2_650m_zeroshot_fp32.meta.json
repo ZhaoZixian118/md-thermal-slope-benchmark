@@ -1,0 +1,13 @@
+{
+ "checkpoint": "models/esm2_t33_650M_UR50D.pt",
+ "sha256": "ea9d0522b335a8778dea6535a65301f10208dece28cd5865482b0b1fc446168c",
+ "dtype": "fp32",
+ "agreement_threshold_met": false,
+ "domains": 157,
+ "residues": 18363,
+ "seconds": 536.7,
+ "max_tokens": 8192,
+ "max_batch": 32,
+ "median_spearman_with_35M": 0.5568675158627925,
+ "n_domains_rho": 157
+}

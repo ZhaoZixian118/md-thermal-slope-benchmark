@@ -1,0 +1,4 @@
+pool	n_prot	n_sites	n_pos	auroc_t	ci_lo	ci_hi
+ProTherm DDG (ddG<=-0.5, stable)	16	315	45	0.4944	0.3894	0.5517
+ProTherm DTm (dTm>=+0.5, stable)	11	171	33	0.5200	0.2808	0.6321
+Domainome (ddG>=+0.5, stable)	18	659	81	0.5112	0.4316	0.5919

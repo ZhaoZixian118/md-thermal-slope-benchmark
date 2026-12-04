@@ -1,0 +1,5 @@
+check	value
+rmsf320 AUROC Domainome|prereg (4 dp)	0.7615
+rmsf320 AUROC Domainome|all (4 dp)	0.7617
+harmonic fit	RMSF^2 = a + b*T, free intercept (centred OLS in code/95_alt_scaling.py)
+pool sizes	prereg 661; all 1207; |ddG|>=1.0 527

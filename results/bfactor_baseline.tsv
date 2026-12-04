@@ -1,0 +1,13 @@
+pool	feature	auroc	ci_lo	ci_hi	delta_vs_rmsf	delta_ci_lo	delta_ci_hi	p_delta_le_0	n_proteins	n_sites	n_positives	n_domains	note
+ProTherm|ddG|>=1.0|prereg	crystal_CA_Bfactor	0.672957	0.560334	0.737051	-0.029883	-0.101617	0.028061	0.867000	18	340	199	18	X-ray domains only; same B-covered sites for all features; B rank within domain over all matched CA; score=-rank
+ProTherm|ddG|>=1.0|prereg	RMSF@320K	0.702840	0.601380	0.750359	NA	NA	NA	NA	18	340	199	18	X-ray domains only; same B-covered sites for all features; B rank within domain over all matched CA; score=-rank
+ProTherm|ddG|>=1.0|prereg	rASA	0.749706	0.660187	0.794247	0.046866	-0.010403	0.105694	0.038000	18	340	199	18	X-ray domains only; same B-covered sites for all features; B rank within domain over all matched CA; score=-rank
+ProTherm|ddG|>=1.0|all	crystal_CA_Bfactor	0.668318	0.549819	0.736540	-0.041408	-0.104163	0.007655	0.957000	21	435	256	22	X-ray domains only; same B-covered sites for all features; B rank within domain over all matched CA; score=-rank
+ProTherm|ddG|>=1.0|all	RMSF@320K	0.709726	0.610991	0.760246	NA	NA	NA	NA	21	435	256	22	X-ray domains only; same B-covered sites for all features; B rank within domain over all matched CA; score=-rank
+ProTherm|ddG|>=1.0|all	rASA	0.763454	0.697814	0.805230	0.053727	0.007742	0.125879	0.013500	21	435	256	22	X-ray domains only; same B-covered sites for all features; B rank within domain over all matched CA; score=-rank
+Domainome|prereg	crystal_CA_Bfactor	0.546473	0.423077	0.701056	-0.226455	-0.347115	-0.041062	0.990000	7	237	27	7	X-ray domains only; same B-covered sites for all features; B rank within domain over all matched CA; score=-rank
+Domainome|prereg	RMSF@320K	0.772928	0.694396	0.820149	NA	NA	NA	NA	7	237	27	7	X-ray domains only; same B-covered sites for all features; B rank within domain over all matched CA; score=-rank
+Domainome|prereg	rASA	0.858642	0.829365	0.891923	0.085714	0.028163	0.185970	0.000000	7	237	27	7	X-ray domains only; same B-covered sites for all features; B rank within domain over all matched CA; score=-rank
+Domainome|all	crystal_CA_Bfactor	0.562962	0.458547	0.643658	-0.198897	-0.338810	-0.082206	1.000000	7	388	44	7	X-ray domains only; same B-covered sites for all features; B rank within domain over all matched CA; score=-rank
+Domainome|all	RMSF@320K	0.761859	0.688372	0.846034	NA	NA	NA	NA	7	388	44	7	X-ray domains only; same B-covered sites for all features; B rank within domain over all matched CA; score=-rank
+Domainome|all	rASA	0.862943	0.831322	0.903284	0.101084	0.023169	0.172191	0.004000	7	388	44	7	X-ray domains only; same B-covered sites for all features; B rank within domain over all matched CA; score=-rank

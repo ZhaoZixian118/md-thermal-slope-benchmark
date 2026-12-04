@@ -1,0 +1,29 @@
+category	scoring	statistic	value	note
+active/binding	raw	n_inside	223	
+active/binding	raw	median_rmsf320_inside	1.243	
+active/binding	raw	median_rmsf320_outside	1.442	
+active/binding	raw	median_slope_inside	0.0181	
+active/binding	raw	median_slope_outside	0.0155	
+active/binding	rank	n_inside	223	
+active/binding	rank	median_rmsf320_inside	1.243	
+active/binding	rank	median_rmsf320_outside	1.442	
+active/binding	rank	median_slope_inside	0.5523	
+active/binding	rank	median_slope_outside	0.5	
+any annotated site	raw	n_inside	3755	
+any annotated site	raw	median_rmsf320_inside	1.436	
+any annotated site	raw	median_rmsf320_outside	1.44	
+any annotated site	raw	median_slope_inside	0.0155	
+any annotated site	raw	median_slope_outside	0.0155	
+any annotated site	rank	n_inside	3755	
+any annotated site	rank	median_rmsf320_inside	1.436	
+any annotated site	rank	median_rmsf320_outside	1.44	
+any annotated site	rank	median_slope_inside	0.5	
+any annotated site	rank	median_slope_outside	0.5	
+active/binding	paired	n_domains	27	
+active/binding	paired	median_rank_diff	-0.0208	
+active/binding	paired	wilcoxon_p	0.427	
+active/binding	paired	n_annotated_residues	191	
+any annotated site	paired	n_domains	52	
+any annotated site	paired	median_rank_diff	0.0174	
+any annotated site	paired	wilcoxon_p	0.2588	
+any annotated site	paired	n_annotated_residues	1792	

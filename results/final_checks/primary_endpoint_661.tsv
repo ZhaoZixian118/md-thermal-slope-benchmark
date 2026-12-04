@@ -1,0 +1,2 @@
+pool	n_proteins	n_sites	n_positives	auroc_t_rank	perm_p_10000	seed
+Domainome damaging, 661-site pre-specified sample	18	661	81	0.510888	0.7947	20261130

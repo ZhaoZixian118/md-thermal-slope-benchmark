@@ -1,0 +1,789 @@
+{
+ "rows": [
+  {
+   "pool": "Domainome",
+   "feature": "rsa",
+   "auroc_legacy": 0.8626,
+   "auroc_tie": 0.8635,
+   "ci_lo": 0.8381,
+   "ci_hi": 0.8891,
+   "n_sites": 661,
+   "n_positives": 81
+  },
+  {
+   "pool": "Domainome",
+   "feature": "esm35",
+   "auroc_legacy": 0.8007,
+   "auroc_tie": 0.8016,
+   "ci_lo": 0.7217,
+   "ci_hi": 0.8645,
+   "n_sites": 661,
+   "n_positives": 81
+  },
+  {
+   "pool": "Domainome",
+   "feature": "esm650",
+   "auroc_legacy": 0.6881,
+   "auroc_tie": 0.6889,
+   "ci_lo": 0.5964,
+   "ci_hi": 0.7623,
+   "n_sites": 661,
+   "n_positives": 81
+  },
+  {
+   "pool": "Domainome",
+   "feature": "esm650_nll",
+   "auroc_legacy": 0.6351,
+   "auroc_tie": 0.636,
+   "ci_lo": 0.564,
+   "ci_hi": 0.7019,
+   "n_sites": 661,
+   "n_positives": 81
+  },
+  {
+   "pool": "Domainome",
+   "feature": "mpnn",
+   "auroc_legacy": 0.805,
+   "auroc_tie": 0.8058,
+   "ci_lo": 0.7692,
+   "ci_hi": 0.8422,
+   "n_sites": 661,
+   "n_positives": 81
+  },
+  {
+   "pool": "Domainome",
+   "feature": "mpnn_nll",
+   "auroc_legacy": 0.6847,
+   "auroc_tie": 0.6855,
+   "ci_lo": 0.6388,
+   "ci_hi": 0.7434,
+   "n_sites": 661,
+   "n_positives": 81
+  },
+  {
+   "pool": "Domainome",
+   "feature": "mpnn_tf",
+   "auroc_legacy": 0.815,
+   "auroc_tie": 0.8158,
+   "ci_lo": 0.7757,
+   "ci_hi": 0.8563,
+   "n_sites": 661,
+   "n_positives": 81
+  },
+  {
+   "pool": "Domainome",
+   "feature": "mpnn_tf_nll",
+   "auroc_legacy": 0.7374,
+   "auroc_tie": 0.7382,
+   "ci_lo": 0.6972,
+   "ci_hi": 0.7883,
+   "n_sites": 661,
+   "n_positives": 81
+  },
+  {
+   "pool": "Domainome",
+   "feature": "seqdance",
+   "auroc_legacy": 0.6753,
+   "auroc_tie": 0.6762,
+   "ci_lo": 0.6037,
+   "ci_hi": 0.7438,
+   "n_sites": 661,
+   "n_positives": 81
+  },
+  {
+   "pool": "Domainome",
+   "feature": "esmdance",
+   "auroc_legacy": 0.5958,
+   "auroc_tie": 0.5967,
+   "ci_lo": 0.5252,
+   "ci_hi": 0.6745,
+   "n_sites": 661,
+   "n_positives": 81
+  },
+  {
+   "pool": "Domainome",
+   "feature": "rmsf320",
+   "auroc_legacy": 0.7606,
+   "auroc_tie": 0.7615,
+   "ci_lo": 0.7145,
+   "ci_hi": 0.8075,
+   "n_sites": 661,
+   "n_positives": 81
+  },
+  {
+   "pool": "Domainome",
+   "feature": "slope",
+   "auroc_legacy": 0.6434,
+   "auroc_tie": 0.6443,
+   "ci_lo": 0.5724,
+   "ci_hi": 0.7241,
+   "n_sites": 661,
+   "n_positives": 81
+  },
+  {
+   "pool": "Domainome",
+   "feature": "A1",
+   "auroc_legacy": 0.7748,
+   "auroc_tie": 0.7757,
+   "ci_lo": 0.713,
+   "ci_hi": 0.8307,
+   "n_sites": 661,
+   "n_positives": 81
+  },
+  {
+   "pool": "Domainome",
+   "feature": "A2",
+   "auroc_legacy": 0.7233,
+   "auroc_tie": 0.7244,
+   "ci_lo": 0.6449,
+   "ci_hi": 0.7903,
+   "n_sites": 661,
+   "n_positives": 81
+  },
+  {
+   "pool": "Domainome",
+   "feature": "A3",
+   "auroc_legacy": 0.776,
+   "auroc_tie": 0.7768,
+   "ci_lo": 0.7283,
+   "ci_hi": 0.8215,
+   "n_sites": 661,
+   "n_positives": 81
+  },
+  {
+   "pool": "Domainome",
+   "feature": "A1_35",
+   "auroc_legacy": 0.8436,
+   "auroc_tie": 0.8444,
+   "ci_lo": 0.7973,
+   "ci_hi": 0.8849,
+   "n_sites": 661,
+   "n_positives": 81
+  },
+  {
+   "pool": "Domainome",
+   "feature": "A2_35",
+   "auroc_legacy": 0.7921,
+   "auroc_tie": 0.7931,
+   "ci_lo": 0.7177,
+   "ci_hi": 0.8514,
+   "n_sites": 661,
+   "n_positives": 81
+  },
+  {
+   "pool": "Domainome",
+   "feature": "A3_35",
+   "auroc_legacy": 0.8153,
+   "auroc_tie": 0.8162,
+   "ci_lo": 0.7755,
+   "ci_hi": 0.8556,
+   "n_sites": 661,
+   "n_positives": 81
+  },
+  {
+   "pool": "ProTherm",
+   "feature": "rsa",
+   "auroc_legacy": 0.7359,
+   "auroc_tie": 0.739,
+   "ci_lo": 0.6609,
+   "ci_hi": 0.78,
+   "n_sites": 374,
+   "n_positives": 211
+  },
+  {
+   "pool": "ProTherm",
+   "feature": "esm35",
+   "auroc_legacy": 0.4973,
+   "auroc_tie": 0.5004,
+   "ci_lo": 0.3696,
+   "ci_hi": 0.5941,
+   "n_sites": 374,
+   "n_positives": 211
+  },
+  {
+   "pool": "ProTherm",
+   "feature": "esm650",
+   "auroc_legacy": 0.6413,
+   "auroc_tie": 0.6443,
+   "ci_lo": 0.6072,
+   "ci_hi": 0.682,
+   "n_sites": 374,
+   "n_positives": 211
+  },
+  {
+   "pool": "ProTherm",
+   "feature": "esm650_nll",
+   "auroc_legacy": 0.6277,
+   "auroc_tie": 0.6308,
+   "ci_lo": 0.5886,
+   "ci_hi": 0.6878,
+   "n_sites": 374,
+   "n_positives": 211
+  },
+  {
+   "pool": "ProTherm",
+   "feature": "mpnn",
+   "auroc_legacy": 0.7089,
+   "auroc_tie": 0.712,
+   "ci_lo": 0.641,
+   "ci_hi": 0.765,
+   "n_sites": 374,
+   "n_positives": 211
+  },
+  {
+   "pool": "ProTherm",
+   "feature": "mpnn_nll",
+   "auroc_legacy": 0.685,
+   "auroc_tie": 0.6881,
+   "ci_lo": 0.6113,
+   "ci_hi": 0.7328,
+   "n_sites": 374,
+   "n_positives": 211
+  },
+  {
+   "pool": "ProTherm",
+   "feature": "mpnn_tf",
+   "auroc_legacy": 0.7168,
+   "auroc_tie": 0.7199,
+   "ci_lo": 0.6409,
+   "ci_hi": 0.7634,
+   "n_sites": 374,
+   "n_positives": 211
+  },
+  {
+   "pool": "ProTherm",
+   "feature": "mpnn_tf_nll",
+   "auroc_legacy": 0.7165,
+   "auroc_tie": 0.7195,
+   "ci_lo": 0.6445,
+   "ci_hi": 0.7626,
+   "n_sites": 374,
+   "n_positives": 211
+  },
+  {
+   "pool": "ProTherm",
+   "feature": "seqdance",
+   "auroc_legacy": 0.6873,
+   "auroc_tie": 0.6904,
+   "ci_lo": 0.5847,
+   "ci_hi": 0.7381,
+   "n_sites": 374,
+   "n_positives": 211
+  },
+  {
+   "pool": "ProTherm",
+   "feature": "esmdance",
+   "auroc_legacy": 0.6413,
+   "auroc_tie": 0.6444,
+   "ci_lo": 0.5666,
+   "ci_hi": 0.6917,
+   "n_sites": 374,
+   "n_positives": 211
+  },
+  {
+   "pool": "ProTherm",
+   "feature": "rmsf320",
+   "auroc_legacy": 0.6964,
+   "auroc_tie": 0.6995,
+   "ci_lo": 0.6181,
+   "ci_hi": 0.7417,
+   "n_sites": 374,
+   "n_positives": 211
+  },
+  {
+   "pool": "ProTherm",
+   "feature": "slope",
+   "auroc_legacy": 0.6176,
+   "auroc_tie": 0.6207,
+   "ci_lo": 0.5328,
+   "ci_hi": 0.6645,
+   "n_sites": 374,
+   "n_positives": 211
+  },
+  {
+   "pool": "ProTherm",
+   "feature": "A1",
+   "auroc_legacy": 0.7173,
+   "auroc_tie": 0.7205,
+   "ci_lo": 0.6668,
+   "ci_hi": 0.7584,
+   "n_sites": 374,
+   "n_positives": 211
+  },
+  {
+   "pool": "ProTherm",
+   "feature": "A2",
+   "auroc_legacy": 0.7157,
+   "auroc_tie": 0.7188,
+   "ci_lo": 0.6625,
+   "ci_hi": 0.7624,
+   "n_sites": 374,
+   "n_positives": 211
+  },
+  {
+   "pool": "ProTherm",
+   "feature": "A3",
+   "auroc_legacy": 0.7161,
+   "auroc_tie": 0.7191,
+   "ci_lo": 0.6564,
+   "ci_hi": 0.7574,
+   "n_sites": 374,
+   "n_positives": 211
+  },
+  {
+   "pool": "ProTherm",
+   "feature": "A1_35",
+   "auroc_legacy": 0.6308,
+   "auroc_tie": 0.6337,
+   "ci_lo": 0.5263,
+   "ci_hi": 0.7005,
+   "n_sites": 374,
+   "n_positives": 211
+  },
+  {
+   "pool": "ProTherm",
+   "feature": "A2_35",
+   "auroc_legacy": 0.6304,
+   "auroc_tie": 0.6333,
+   "ci_lo": 0.5133,
+   "ci_hi": 0.6966,
+   "n_sites": 374,
+   "n_positives": 211
+  },
+  {
+   "pool": "ProTherm",
+   "feature": "A3_35",
+   "auroc_legacy": 0.6525,
+   "auroc_tie": 0.6555,
+   "ci_lo": 0.554,
+   "ci_hi": 0.7141,
+   "n_sites": 374,
+   "n_positives": 211
+  }
+ ],
+ "paired": [
+  {
+   "pool": "Domainome",
+   "a": "esm650",
+   "b": "esm35",
+   "delta": -0.1127,
+   "ci_lo": -0.201,
+   "ci_hi": -0.0366,
+   "p": 0.001,
+   "frac_le_0": 1.0
+  },
+  {
+   "pool": "Domainome",
+   "a": "mpnn",
+   "b": "rsa",
+   "delta": -0.0576,
+   "ci_lo": -0.0968,
+   "ci_hi": -0.0205,
+   "p": 0.003,
+   "frac_le_0": 0.999
+  },
+  {
+   "pool": "Domainome",
+   "a": "mpnn",
+   "b": "rmsf320",
+   "delta": 0.0444,
+   "ci_lo": -0.0073,
+   "ci_hi": 0.0997,
+   "p": 0.098,
+   "frac_le_0": 0.049
+  },
+  {
+   "pool": "Domainome",
+   "a": "mpnn",
+   "b": "esm650",
+   "delta": 0.1169,
+   "ci_lo": 0.0462,
+   "ci_hi": 0.2062,
+   "p": 0.001,
+   "frac_le_0": 0.001
+  },
+  {
+   "pool": "Domainome",
+   "a": "mpnn",
+   "b": "mpnn_tf",
+   "delta": -0.01,
+   "ci_lo": -0.0209,
+   "ci_hi": 0.0015,
+   "p": 0.091,
+   "frac_le_0": 0.956
+  },
+  {
+   "pool": "Domainome",
+   "a": "mpnn",
+   "b": "esm35",
+   "delta": 0.0042,
+   "ci_lo": -0.0738,
+   "ci_hi": 0.0942,
+   "p": 0.964,
+   "frac_le_0": 0.482
+  },
+  {
+   "pool": "Domainome",
+   "a": "A1",
+   "b": "esm650",
+   "delta": 0.0867,
+   "ci_lo": 0.0442,
+   "ci_hi": 0.132,
+   "p": 0.0,
+   "frac_le_0": 0.0
+  },
+  {
+   "pool": "Domainome",
+   "a": "A2",
+   "b": "esm650",
+   "delta": 0.0352,
+   "ci_lo": -0.0185,
+   "ci_hi": 0.0926,
+   "p": 0.223,
+   "frac_le_0": 0.112
+  },
+  {
+   "pool": "Domainome",
+   "a": "A3",
+   "b": "A1",
+   "delta": 0.0011,
+   "ci_lo": -0.0372,
+   "ci_hi": 0.0401,
+   "p": 0.944,
+   "frac_le_0": 0.472
+  },
+  {
+   "pool": "Domainome",
+   "a": "A1",
+   "b": "rmsf320",
+   "delta": 0.0142,
+   "ci_lo": -0.0495,
+   "ci_hi": 0.0623,
+   "p": 0.59,
+   "frac_le_0": 0.295
+  },
+  {
+   "pool": "Domainome",
+   "a": "A2",
+   "b": "seqdance",
+   "delta": 0.048,
+   "ci_lo": -0.012,
+   "ci_hi": 0.098,
+   "p": 0.1,
+   "frac_le_0": 0.05
+  },
+  {
+   "pool": "Domainome",
+   "a": "A1_35",
+   "b": "esm35",
+   "delta": 0.0429,
+   "ci_lo": -0.007,
+   "ci_hi": 0.095,
+   "p": 0.094,
+   "frac_le_0": 0.047
+  },
+  {
+   "pool": "Domainome",
+   "a": "A2_35",
+   "b": "esm35",
+   "delta": -0.0086,
+   "ci_lo": -0.0578,
+   "ci_hi": 0.0347,
+   "p": 0.713,
+   "frac_le_0": 0.643
+  },
+  {
+   "pool": "Domainome",
+   "a": "A1_35",
+   "b": "rmsf320",
+   "delta": 0.0831,
+   "ci_lo": 0.0256,
+   "ci_hi": 0.1308,
+   "p": 0.008,
+   "frac_le_0": 0.004
+  },
+  {
+   "pool": "Domainome",
+   "a": "A2_35",
+   "b": "seqdance",
+   "delta": 0.1168,
+   "ci_lo": 0.0616,
+   "ci_hi": 0.1676,
+   "p": 0.0,
+   "frac_le_0": 0.0
+  },
+  {
+   "pool": "Domainome",
+   "a": "A1_35",
+   "b": "esmdance",
+   "delta": 0.2478,
+   "ci_lo": 0.1716,
+   "ci_hi": 0.3212,
+   "p": 0.0,
+   "frac_le_0": 0.0
+  },
+  {
+   "pool": "Domainome",
+   "a": "A2_35",
+   "b": "esmdance",
+   "delta": 0.1963,
+   "ci_lo": 0.1208,
+   "ci_hi": 0.265,
+   "p": 0.0,
+   "frac_le_0": 0.0
+  },
+  {
+   "pool": "Domainome",
+   "a": "A3_35",
+   "b": "A1_35",
+   "delta": -0.0284,
+   "ci_lo": -0.063,
+   "ci_hi": 0.0074,
+   "p": 0.119,
+   "frac_le_0": 0.941
+  },
+  {
+   "pool": "Domainome",
+   "a": "A1_35",
+   "b": "rsa",
+   "delta": -0.019,
+   "ci_lo": -0.0664,
+   "ci_hi": 0.02,
+   "p": 0.366,
+   "frac_le_0": 0.817
+  },
+  {
+   "pool": "Domainome",
+   "a": "A1",
+   "b": "rsa",
+   "delta": -0.0878,
+   "ci_lo": -0.1522,
+   "ci_hi": -0.0387,
+   "p": 0.0,
+   "frac_le_0": 1.0
+  },
+  {
+   "pool": "Domainome",
+   "a": "A1",
+   "b": "mpnn",
+   "delta": -0.0302,
+   "ci_lo": -0.0931,
+   "ci_hi": 0.0231,
+   "p": 0.272,
+   "frac_le_0": 0.864
+  },
+  {
+   "pool": "ProTherm",
+   "a": "esm650",
+   "b": "esm35",
+   "delta": 0.144,
+   "ci_lo": 0.0473,
+   "ci_hi": 0.2872,
+   "p": 0.0,
+   "frac_le_0": 0.0
+  },
+  {
+   "pool": "ProTherm",
+   "a": "mpnn",
+   "b": "rsa",
+   "delta": -0.027,
+   "ci_lo": -0.0683,
+   "ci_hi": 0.0319,
+   "p": 0.336,
+   "frac_le_0": 0.833
+  },
+  {
+   "pool": "ProTherm",
+   "a": "mpnn",
+   "b": "rmsf320",
+   "delta": 0.0125,
+   "ci_lo": -0.047,
+   "ci_hi": 0.1014,
+   "p": 0.772,
+   "frac_le_0": 0.386
+  },
+  {
+   "pool": "ProTherm",
+   "a": "mpnn",
+   "b": "esm650",
+   "delta": 0.0676,
+   "ci_lo": -0.0138,
+   "ci_hi": 0.1319,
+   "p": 0.084,
+   "frac_le_0": 0.042
+  },
+  {
+   "pool": "ProTherm",
+   "a": "mpnn",
+   "b": "mpnn_tf",
+   "delta": -0.0079,
+   "ci_lo": -0.0256,
+   "ci_hi": 0.0227,
+   "p": 0.567,
+   "frac_le_0": 0.717
+  },
+  {
+   "pool": "ProTherm",
+   "a": "mpnn",
+   "b": "esm35",
+   "delta": 0.2116,
+   "ci_lo": 0.1016,
+   "ci_hi": 0.3524,
+   "p": 0.0,
+   "frac_le_0": 0.0
+  },
+  {
+   "pool": "ProTherm",
+   "a": "A1",
+   "b": "esm650",
+   "delta": 0.076,
+   "ci_lo": 0.0233,
+   "ci_hi": 0.104,
+   "p": 0.013,
+   "frac_le_0": 0.006
+  },
+  {
+   "pool": "ProTherm",
+   "a": "A2",
+   "b": "esm650",
+   "delta": 0.0744,
+   "ci_lo": 0.0214,
+   "ci_hi": 0.1099,
+   "p": 0.016,
+   "frac_le_0": 0.008
+  },
+  {
+   "pool": "ProTherm",
+   "a": "A3",
+   "b": "A1",
+   "delta": -0.0012,
+   "ci_lo": -0.0219,
+   "ci_hi": 0.0122,
+   "p": 0.749,
+   "frac_le_0": 0.627
+  },
+  {
+   "pool": "ProTherm",
+   "a": "A1",
+   "b": "rmsf320",
+   "delta": 0.0209,
+   "ci_lo": -0.002,
+   "ci_hi": 0.0667,
+   "p": 0.071,
+   "frac_le_0": 0.035
+  },
+  {
+   "pool": "ProTherm",
+   "a": "A2",
+   "b": "seqdance",
+   "delta": 0.0284,
+   "ci_lo": 0.0024,
+   "ci_hi": 0.0968,
+   "p": 0.022,
+   "frac_le_0": 0.011
+  },
+  {
+   "pool": "ProTherm",
+   "a": "A1_35",
+   "b": "esm35",
+   "delta": 0.1335,
+   "ci_lo": 0.0806,
+   "ci_hi": 0.1829,
+   "p": 0.0,
+   "frac_le_0": 0.0
+  },
+  {
+   "pool": "ProTherm",
+   "a": "A2_35",
+   "b": "esm35",
+   "delta": 0.1331,
+   "ci_lo": 0.0601,
+   "ci_hi": 0.1941,
+   "p": 0.006,
+   "frac_le_0": 0.003
+  },
+  {
+   "pool": "ProTherm",
+   "a": "A1_35",
+   "b": "rmsf320",
+   "delta": -0.0656,
+   "ci_lo": -0.1478,
+   "ci_hi": -0.0062,
+   "p": 0.031,
+   "frac_le_0": 0.985
+  },
+  {
+   "pool": "ProTherm",
+   "a": "A2_35",
+   "b": "seqdance",
+   "delta": -0.0569,
+   "ci_lo": -0.1398,
+   "ci_hi": 0.005,
+   "p": 0.069,
+   "frac_le_0": 0.966
+  },
+  {
+   "pool": "ProTherm",
+   "a": "A1_35",
+   "b": "esmdance",
+   "delta": -0.0105,
+   "ci_lo": -0.1038,
+   "ci_hi": 0.0535,
+   "p": 0.807,
+   "frac_le_0": 0.597
+  },
+  {
+   "pool": "ProTherm",
+   "a": "A2_35",
+   "b": "esmdance",
+   "delta": -0.011,
+   "ci_lo": -0.0995,
+   "ci_hi": 0.043,
+   "p": 0.701,
+   "frac_le_0": 0.651
+  },
+  {
+   "pool": "ProTherm",
+   "a": "A3_35",
+   "b": "A1_35",
+   "delta": 0.0217,
+   "ci_lo": -0.0067,
+   "ci_hi": 0.0493,
+   "p": 0.116,
+   "frac_le_0": 0.058
+  },
+  {
+   "pool": "ProTherm",
+   "a": "A1_35",
+   "b": "rsa",
+   "delta": -0.1051,
+   "ci_lo": -0.1999,
+   "ci_hi": -0.0364,
+   "p": 0.005,
+   "frac_le_0": 0.998
+  },
+  {
+   "pool": "ProTherm",
+   "a": "A1",
+   "b": "rsa",
+   "delta": -0.0186,
+   "ci_lo": -0.0487,
+   "ci_hi": 0.0345,
+   "p": 0.406,
+   "frac_le_0": 0.798
+  },
+  {
+   "pool": "ProTherm",
+   "a": "A1",
+   "b": "mpnn",
+   "delta": 0.0084,
+   "ci_lo": -0.0635,
+   "ci_hi": 0.0698,
+   "p": 0.693,
+   "frac_le_0": 0.346
+  }
+ ],
+ "B": 2000,
+ "seed": 20261203,
+ "esm650_file": "results/esm2_650m_zeroshot_fp32.tsv"
+}

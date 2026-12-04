@@ -1,0 +1,10 @@
+class	quantity	n_proteins	n_residues_total	n_domains_annotated	n_domains_test	n_residues_test	median_rank_diff	median_inside_value	median_outside_value	wilcoxon_p	boot_ci_lo	boot_ci_hi	strict_n_domains	strict_n_residues	strict_median_rank_diff	strict_wilcoxon_p	n_feature_intervals	bh_q_all_9	direction
+ACT_SITE	rmsf320	16	29	16	16	29	-0.0032	0.927	1.0748	0.93988	-0.1235	0.2072	3	10	-0.1601		91	0.97995	annotated lower
+ACT_SITE	slope	16	29	16	16	29	0.0018	0.0103	0.0116	0.93988	-0.1766	0.1141	3	10	-0.1766		91	0.97995	annotated higher
+ACT_SITE	resid	16	29	16	16	29	0.0117	-0.0052	-0.0035	0.899933	-0.2016	0.125	3	10	-0.1007		91	0.97995	annotated higher
+METAL	rmsf320	16	56	16	16	56	-0.0127	1.02	1.1794	0.97995	-0.1786	0.2556	12	49	-0.0259	0.339355	349	0.97995	annotated lower
+METAL	slope	16	56	16	16	56	0.0482	0.0115	0.0104	0.211426	-0.0351	0.1364	12	49	0.0482	0.423828	349	0.735287	annotated higher
+METAL	resid	16	56	16	16	56	0.0946	-0.0004	-0.0019	0.002686	0.0271	0.202	12	49	0.0828	0.000977	349	0.02417	annotated higher
+BINDING	rmsf320	27	143	28	28	143	0.0255	1.381	1.3345	0.32721	-0.0453	0.0913	18	126	0.0029	1.0	238	0.736222	annotated higher
+BINDING	slope	27	143	28	28	143	0.0558	0.0215	0.0161	0.245096	-0.0196	0.1284	18	126	0.0439	0.167351	238	0.735287	annotated higher
+BINDING	resid	27	143	28	28	143	-0.0388	-0.0023	-0.0027	0.551874	-0.1178	0.0974	18	126	0.0273	0.442299	238	0.97995	annotated lower

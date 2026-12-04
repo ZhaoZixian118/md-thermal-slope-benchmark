@@ -1,0 +1,4 @@
+pool	n_proteins	n_positions	n_positives	observed_auroc	null_sd	mde_auroc
+ProTherm_stabilising	17	363	48	0.61	0.0362	0.102
+ProTherm_stabilising_all	24	519	70	0.572	0.0295	0.083
+Domainome_damaging	21	1263	152	0.379	0.0238	0.067

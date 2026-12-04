@@ -1,0 +1,4 @@
+reference	occ_rep0	occ_rep1	occ_rep2	occ_rep3	occ_rep4	max_minus_min	median_domain_range
+old	0.8211	0.7671	0.7709	0.7669	0.7704	0.0542	0.0654
+f0_5	0.7609	0.7547	0.7596	0.7561	0.7574	0.0063	0.0521
+f0_25	0.7742	0.7695	0.7721	0.7676	0.7701	0.0065	0.0535

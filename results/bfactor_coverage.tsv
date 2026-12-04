@@ -1,0 +1,5 @@
+pool	n_proteins_full	n_sites_full	n_positives_full	n_proteins_xray	n_sites_xray	n_positives_xray	n_domains_xray	xray_site_share	note
+ProTherm|ddG|>=1.0|prereg	22	374	211	18	340	199	18	0.909091	NMR/other domains excluded
+ProTherm|ddG|>=1.0|all	25	494	280	21	435	256	22	0.880567	NMR/other domains excluded
+Domainome|prereg	18	661	81	7	237	27	7	0.358548	NMR/other domains excluded
+Domainome|all	20	1207	143	7	388	44	7	0.321458	NMR/other domains excluded

@@ -1,0 +1,4 @@
+added_block	against	delta_loo_auroc	ci_lo	ci_hi	margin	verdict
++ MD RMSF@320	static block (RSA+cons+AA)	-0.0003	-0.0091	0.0089	0.02	equivalent
++ thermal slope	+ MD RMSF@320	0.0027	-0.0031	0.0083	0.02	equivalent
++ SeqDance	+ thermal slope	-0.0045	-0.0095	0.0007	0.02	equivalent
