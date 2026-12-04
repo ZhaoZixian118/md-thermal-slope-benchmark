@@ -1,5 +1,9 @@
 # Biophysical limits of molecular dynamics thermal fluctuation slopes and trajectory distillation in protein site ranking
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24833826.svg)](https://doi.org/10.5281/zenodo.24833826)
+
+Archived releases: v1.0.0 at [10.5281/zenodo.24833827](https://doi.org/10.5281/zenodo.24833827).
+
 Analysis code, derived benchmark tables, and reproduction instructions evaluating whether multi-temperature molecular dynamics (MD) thermal fluctuation slopes (dRMSF/dT) and wild-type trajectory-distilled protein language models improve per-residue mutation-site ranking over fast static, evolutionary, and single-temperature baselines.
 
 ## Overview
@@ -72,7 +76,7 @@ Verify all tables and figures from the committed derived tables in `results/` an
   title        = {Biophysical limits of molecular dynamics thermal fluctuation slopes and trajectory distillation in protein site ranking},
   year         = {2026},
   howpublished = {GitHub repository and Zenodo archive},
-  doi          = {[Zenodo DOI]},
-  url          = {[GitHub Repository URL]}
+  doi          = {10.5281/zenodo.24833827},
+  url          = {https://github.com/ZhaoZixian118/md-thermal-slope-benchmark}
 }
 ```
