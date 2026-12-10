@@ -7,27 +7,23 @@ Archived releases: v1.1.0 at [10.5281/zenodo.25070101](https://doi.org/10.5281/z
 Analysis code, derived benchmark tables, and reproduction instructions evaluating whether multi-temperature molecular dynamics (MD) thermal fluctuation slopes (dRMSF/dT) and wild-type trajectory-distilled protein language models improve per-residue mutation-site ranking over fast static, evolutionary, and single-temperature baselines.
 
 
-<p align="center">
-  <img src="figures/fig1_concept.png" width="48%" alt="Figure 1">
-  <img src="figures/fig2_phase_diagram.png" width="48%" alt="Figure 2">
-</p>
-<p align="center"><em>Left: thermal-slope workflow and accuracy-cost context. Right: the 5,398-domain phase diagram separating repeatability from label validity.</em></p>
-
-<p align="center">
-  <img src="figures/fig9_physical_boundaries.png" width="48%" alt="Figure 9">
-  <img src="figures/fig10_pareto_sop.png" width="48%" alt="Figure 10">
-</p>
-<p align="center"><em>Left: physical boundaries and buried-core controls. Right: accuracy-cost Pareto front and the two-stage screening protocol.</em></p>
-
 ## Overview
 
 Across 5,398 CATH domains from mdCATH (five temperatures, five independent trajectories each) and 24,158 single-point substitutions from Human Domainome in-cell abundance (22,878 substitutions) and ProTherm in-vitro stability (1,280 substitutions) mapped onto 157 sequence-verified domains (18,363 residues, 145 proteins), the pre-specified thermal slope t-statistic ranks at chance (AUROC 0.49-0.52; permutation p = 0.75-0.84).
+
+<p align="center"><img src="figures/fig1_concept.png" width="100%" alt="Figure 1"></p>
+<p align="center"><em>Figure 1. Thermal-slope workflow and the accuracy–cost context of the benchmark.</em></p>
+
 
 Three linked biophysical and statistical limits drive this behavior:
 
 1. **Low folded-state repeatability**: five-replicate intraclass correlation (ICC) for the 320-379 K slope has a library-wide median of 0.494 (24.1% negative) versus 0.948 (0.2% negative) for single-temperature 320 K RMSF.
 2. **Temperature-span unfolding trade-off**: widening the fitted window from 320-379 K to 320-450 K raises median slope ICC across the 157 labeled domains (0.444 to 0.783) only by sampling thermal unfolding, reducing Domainome AUROC from 0.645 to 0.528.
 3. **Multiplicative heteroscedasticity**: replicate standard deviation scales with slope magnitude (SD proportional to |slope|^0.74, R^2 = 0.60), causing unmoderated t-statistic normalization to erase amplitude signal (AUROC 0.644 to 0.510). Empirical-Bayes variance moderation restores 0.604, but neither moderation nor harmonic scaling (RMSF^2 proportional to T, AUROC 0.683) reaches 320 K RMSF (0.761).
+
+<p align="center"><img src="figures/fig2_phase_diagram.png" width="100%" alt="Figure 2"></p>
+<p align="center"><em>Figure 2. The 5,398-domain phase diagram separating slope repeatability from label validity.</em></p>
+
 
 On matched sites, 1-s static and zero-shot controls outperform multi-temperature slopes and wild-type trajectory-distilled surrogates (ESMDance, SeqDance). Rather than overwriting frozen language-model representations via trajectory distillation, zero-parameter equal-weight rank fusion with 320 K RMSF improves joint ranking across both 35M and 650M ESM-2 backbones, while 320 K RMSF retains stand-alone signal inside the buried core.
 
@@ -46,6 +42,10 @@ On matched sites, 1-s static and zero-shot controls outperform multi-temperature
 | A1 650M (ESM-2 650M + 320 K RMSF) | Zero-parameter rank fusion | **0.776** | **0.721** |
 
 Inside the buried core (Domainome buried tercile, 15 proteins, 211 sites), 320 K RMSF retains stand-alone ranking signal (tie-aware AUROC **0.630**, p = 0.002).
+
+<p align="center"><img src="figures/fig10_pareto_sop.png" width="100%" alt="Figure 10"></p>
+<p align="center"><em>Figure 10. Accuracy–cost Pareto front and the two-stage screening protocol.</em></p>
+
 
 ## Repository structure
 
