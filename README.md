@@ -2,9 +2,22 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24833826.svg)](https://doi.org/10.5281/zenodo.24833826)
 
-Archived releases: v1.0.0 at [10.5281/zenodo.24833827](https://doi.org/10.5281/zenodo.24833827).
+Archived releases: v1.1.0 at [10.5281/zenodo.25070101](https://doi.org/10.5281/zenodo.25070101); v1.0.0 at [10.5281/zenodo.24833827](https://doi.org/10.5281/zenodo.24833827).
 
 Analysis code, derived benchmark tables, and reproduction instructions evaluating whether multi-temperature molecular dynamics (MD) thermal fluctuation slopes (dRMSF/dT) and wild-type trajectory-distilled protein language models improve per-residue mutation-site ranking over fast static, evolutionary, and single-temperature baselines.
+
+
+<p align="center">
+  <img src="figures/fig1_concept.png" width="48%" alt="Figure 1">
+  <img src="figures/fig2_phase_diagram.png" width="48%" alt="Figure 2">
+</p>
+<p align="center"><em>Left: thermal-slope workflow and accuracy-cost context. Right: the 5,398-domain phase diagram separating repeatability from label validity.</em></p>
+
+<p align="center">
+  <img src="figures/fig9_physical_boundaries.png" width="48%" alt="Figure 9">
+  <img src="figures/fig10_pareto_sop.png" width="48%" alt="Figure 10">
+</p>
+<p align="center"><em>Left: physical boundaries and buried-core controls. Right: accuracy-cost Pareto front and the two-stage screening protocol.</em></p>
 
 ## Overview
 
@@ -76,7 +89,7 @@ Verify all tables and figures from the committed derived tables in `results/` an
   title        = {Biophysical limits of molecular dynamics thermal fluctuation slopes and trajectory distillation in protein site ranking},
   year         = {2026},
   howpublished = {GitHub repository and Zenodo archive},
-  doi          = {10.5281/zenodo.24833827},
+  doi          = {10.5281/zenodo.25070101},
   url          = {https://github.com/ZhaoZixian118/md-thermal-slope-benchmark}
 }
 ```
