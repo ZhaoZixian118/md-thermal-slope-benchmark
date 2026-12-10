@@ -72,13 +72,21 @@ def auroc(name, by):
 
 a = {n: auroc(n, sites) for n in SPANS}
 print({n: round(v, 4) for n, v in a.items()})
+
+def auroc_blocks(name, blocks):
+    xs, ys = [], []
+    for u, v in blocks:
+        for p, y in v:
+            xs.append(-rank[name][(u, p)]); ys.append(y)
+    return F.auroc(np.array(ys), np.array(xs))
+
 rng = np.random.default_rng(20261128)
 prots = list(sites)
 d43, d54 = [], []
 for _ in range(2000):
     idx = rng.integers(0, len(prots), len(prots))
-    sub = {prots[i]: sites[prots[i]] for i in idx}
-    a3, a4, a5 = auroc("3", sub), auroc("4", sub), auroc("5", sub)
+    sub = [(prots[i], sites[prots[i]]) for i in idx]
+    a3, a4, a5 = auroc_blocks("3", sub), auroc_blocks("4", sub), auroc_blocks("5", sub)
     d43.append(a4 - a3); d54.append(a5 - a4)
 rows = [["comparison", "auroc_from", "auroc_to", "delta", "ci_lo", "ci_hi", "n_sites", "n_pos"],
         ["320-413 vs 320-379", f"{a['3']:.4f}", f"{a['4']:.4f}", f"{a['4']-a['3']:+.4f}",

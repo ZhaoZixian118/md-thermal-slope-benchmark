@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Final pre-revision computations from the closing statistical review (2026-11-28).
+"""Final pre-revision computations requested by the three-model review (2026-11-28).
 
 Produces, under results/final_checks/:
   moderated_t.tsv        t statistic variants (standard, moderated constant prior,
@@ -90,33 +90,39 @@ for (u, p), rec in S.items():
 keys = list(feat)
 s2 = np.array([feat[k]["sd"] ** 2 for k in keys])
 ok = s2 > 0
-e = np.log(s2[ok]); emean = e.mean(); evar = ((e - emean) ** 2).mean()
+d = 4.0
 from scipy.special import digamma, polygamma
-grid = np.linspace(0.2, 500.0, 20000)
-tg = polygamma(1, grid / 2.0)
+e = np.log(s2[ok]) - digamma(d / 2.0) + np.log(d / 2.0)
+emean, evar = float(e.mean()), float(e.var(ddof=1))
+from scipy.special import digamma, polygamma
 def d0_solve(target):
-    target = float(np.clip(target, tg.min() * 1.0001, tg.max() * 0.9999))
-    return 2.0 * float(np.interp(target, tg[::-1], grid[::-1]))
-target = evar - polygamma(1, 0.5)          # var(log s^2) = trigamma(d0/2) + trigamma(1/2)
-d0 = d0_solve(target)
-s0sq = float(np.exp(emean + digamma(d0 / 2) - np.log(d0 / 2)))
-# trend prior s0_i = a * |beta|^alpha_trend from the same residues
+    if target <= 0:
+        return 1e4
+    grid = np.geomspace(1e-3, 1e4, 20000)
+    tg = polygamma(1, grid / 2.0)
+    if target >= tg[0]:
+        return float(grid[0])
+    if target <= tg[-1]:
+        return float(grid[-1])
+    return float(np.interp(target, tg[::-1], grid[::-1]))
+d0 = d0_solve(evar - float(polygamma(1, d / 2.0)))
+s0sq = float(np.exp(emean + digamma(d0 / 2.0) - np.log(d0 / 2.0)))
 be = np.array([abs(feat[k]["beta"]) for k in keys])
 mask = (s2 > 0) & (be > 0)
 alpha_fit, loga = np.polyfit(np.log10(be[mask]), np.log10(np.sqrt(s2[mask])), 1)
-trend_resid = np.log10(np.sqrt(s2[mask])) - (loga + alpha_fit * np.log10(be[mask]))
-tvar_trend = trend_resid.var()
-target_t = tvar_trend - polygamma(1, 0.5)
-d0_t = d0_solve(target_t)
+trend_resid_lns2 = 2.0 * np.log(10.0) * (
+    np.log10(np.sqrt(s2[mask])) - (loga + alpha_fit * np.log10(be[mask]))
+)
+d0_t = d0_solve(float(trend_resid_lns2.var(ddof=1)) - float(polygamma(1, d / 2.0)))
 for k in keys:
     m = feat[k]
     if m["sd"] <= 0:
         m["t_mod_const"] = m["t_mod_trend"] = m["powerlaw"] = 0.0
         continue
-    st2 = (d0 * s0sq + 4 * m["sd"] ** 2) / (d0 + 4)
+    st2 = (d0 * s0sq + d * m["sd"] ** 2) / (d0 + d)
     m["t_mod_const"] = m["beta"] / (np.sqrt(st2) / np.sqrt(5))
     s0i = 10 ** (loga + alpha_fit * np.log10(max(abs(m["beta"]), 1e-12)))
-    st2t = (d0_t * s0i ** 2 + 4 * m["sd"] ** 2) / (d0_t + 4)
+    st2t = (d0_t * s0i ** 2 + d * m["sd"] ** 2) / (d0_t + d)
     m["t_mod_trend"] = m["beta"] / (np.sqrt(st2t) / np.sqrt(5))
     m["powerlaw"] = np.sign(m["beta"]) * abs(m["beta"]) ** (1 - alpha_fit)
 
@@ -337,11 +343,16 @@ a3 = span_auroc(by_span["b3"], sites_by_prot); a4 = span_auroc(by_span["b4"], si
 rng = np.random.default_rng(21)
 prots = list(sites_by_prot)
 d43, d54 = [], []
+def span_auroc_blocks(rank, blocks):
+    sites = [((u, p), y, -rank[(u, p)]) for u, v in blocks for (u, p), y in v if (u, p) in rank]
+    y = np.array([s[1] for s in sites]); x = np.array([s[2] for s in sites])
+    return F.auroc(y, x)
+
 for _ in range(2000):
     idx = rng.integers(0, len(prots), len(prots))
-    sub = {prots[i]: sites_by_prot[prots[i]] for i in idx}
-    d43.append(span_auroc(by_span["b4"], sub) - span_auroc(by_span["b3"], sub))
-    d54.append(span_auroc(by_span["b5"], sub) - span_auroc(by_span["b4"], sub))
+    sub = [(prots[i], sites_by_prot[prots[i]]) for i in idx]
+    d43.append(span_auroc_blocks(by_span["b4"], sub) - span_auroc_blocks(by_span["b3"], sub))
+    d54.append(span_auroc_blocks(by_span["b5"], sub) - span_auroc_blocks(by_span["b4"], sub))
 rows = [["comparison", "delta", "ci_lo", "ci_hi"],
         ["320-413 vs 320-379 (Domainome prereg)", f"{a4 - a3:+.4f}", f"{np.percentile(d43,2.5):+.4f}", f"{np.percentile(d43,97.5):+.4f}"],
         ["320-450 vs 320-413 (Domainome prereg)", f"{a5 - a4:+.4f}", f"{np.percentile(d54,2.5):+.4f}", f"{np.percentile(d54,97.5):+.4f}"]]

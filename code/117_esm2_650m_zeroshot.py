@@ -27,7 +27,7 @@ spec = importlib.util.spec_from_file_location("F", os.path.join(ROOT, "code/_fea
 F = importlib.util.module_from_spec(spec); spec.loader.exec_module(F)
 
 CKPT = os.environ.get("ESM650_PATH",
-    "models/esm2_t33_650M_UR50D.pt")
+    "data/models/esm2_t33_650M_UR50D.pt")
 SEQ = "data/processed/domain_sequences.tsv"
 KEEP = "results/domain_assignment_fixed.tsv"
 SLOPES = "results/residue_slopes.tsv"

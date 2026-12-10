@@ -1019,7 +1019,7 @@
  "provenance": {
   "backbone_tensors_from_esmdance_ckpt": 197,
   "mlm_head_tensors_from_official_cache": 5,
-  "hf_snapshot": "~/.cache/huggingface/hub/models--facebook--esm2_t12_35M_UR50D/snapshots/6fbf070e65b0b7291e7bbcd451118c216cff79d8",
+  "hf_snapshot": "<project_path>",
   "layer_norm_eps": 1e-05,
   "position_embedding_type": "rotary",
   "pad_token_id": 1,

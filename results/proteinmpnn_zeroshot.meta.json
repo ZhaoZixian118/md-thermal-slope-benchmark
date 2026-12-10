@@ -1,5 +1,5 @@
 {
- "weights": "external/ProteinMPNN/vanilla_model_weights/v_48_020.pt",
+ "weights": "<project_path>",
  "sha256": "c9cb4a671d79604111231f8dbfc7c590e06f1197453b7a6854ac6661a642f5bd",
  "domains": 157,
  "residues": 18363,

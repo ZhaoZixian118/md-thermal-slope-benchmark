@@ -19,13 +19,13 @@ import torch
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
-sys.path.insert(0, "external/ProteinMPNN")
+sys.path.insert(0, "<project_path>")
 from protein_mpnn_utils import ProteinMPNN  # noqa: E402
 import importlib.util
 spec = importlib.util.spec_from_file_location("F", os.path.join(ROOT, "code/_features.py"))
 F = importlib.util.module_from_spec(spec); spec.loader.exec_module(F)
 
-WEIGHTS = "external/ProteinMPNN/vanilla_model_weights/v_48_020.pt"
+WEIGHTS = "<project_path>"
 KEEP = "results/domain_assignment_fixed.tsv"
 SEQ = "data/processed/domain_sequences.tsv"
 SLOPES = "results/residue_slopes.tsv"

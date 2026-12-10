@@ -12,9 +12,9 @@ Across 5,398 CATH domains from mdCATH (five temperatures, five independent traje
 
 Three linked biophysical and statistical limits drive this behavior:
 
-1. **Low folded-state repeatability**: five-replicate intraclass correlation (ICC) for the 320-379 K slope has a library-wide median of 0.494 (24.1% negative) versus 0.947 (0.2% negative) for single-temperature 320 K RMSF.
+1. **Low folded-state repeatability**: five-replicate intraclass correlation (ICC) for the 320-379 K slope has a library-wide median of 0.494 (24.1% negative) versus 0.948 (0.2% negative) for single-temperature 320 K RMSF.
 2. **Temperature-span unfolding trade-off**: widening the fitted window from 320-379 K to 320-450 K raises median slope ICC across the 157 labeled domains (0.444 to 0.783) only by sampling thermal unfolding, reducing Domainome AUROC from 0.645 to 0.528.
-3. **Multiplicative heteroscedasticity**: replicate standard deviation scales with slope magnitude (SD proportional to |slope|^0.74, R^2 = 0.60), causing unmoderated t-statistic normalization to erase amplitude signal (AUROC 0.644 to 0.510). Empirical-Bayes variance moderation restores 0.650, but neither moderation nor harmonic scaling (RMSF^2 proportional to T, AUROC 0.683) reaches 320 K RMSF (0.761).
+3. **Multiplicative heteroscedasticity**: replicate standard deviation scales with slope magnitude (SD proportional to |slope|^0.74, R^2 = 0.60), causing unmoderated t-statistic normalization to erase amplitude signal (AUROC 0.644 to 0.510). Empirical-Bayes variance moderation restores 0.604, but neither moderation nor harmonic scaling (RMSF^2 proportional to T, AUROC 0.683) reaches 320 K RMSF (0.761).
 
 On matched sites, 1-s static and zero-shot controls outperform multi-temperature slopes and wild-type trajectory-distilled surrogates (ESMDance, SeqDance). Rather than overwriting frozen language-model representations via trajectory distillation, zero-parameter equal-weight rank fusion with 320 K RMSF improves joint ranking across both 35M and 650M ESM-2 backbones, while 320 K RMSF retains stand-alone signal inside the buried core.
 

@@ -49,11 +49,29 @@
 | Table 1 B/C/D（主终点、配对检验、各特征判别力） | 步骤 11 |
 | Table 1 E（信息含量） | 步骤 14–17 |
 | Table 1 F（采样预算） | 步骤 12 |
-| Fig. 1 | 步骤 12 + 19 |
-| Fig. 2a | 步骤 11 + 19；Fig. 2b 步骤 14 + 19；Fig. 2c 步骤 16 + 19 |
-| Fig. 3 | 步骤 12 + 19 |
+| 图件（Fig. 1–10、Fig. S1–S5） | 见 `figures/`；绘图输入在 `results/figure_data/` 与 `figures/*_source.csv`。部分图由 `code/` 中的分析脚本加派生表生成，合成排版见各图文件名。 |
 | 新颖性检索（Table S1） | `code/25_novelty_search.py`、`code/27_funnel_final.py`（需联网，约 5 min） |
 
+
+## 2bis. 最终稿图件清单（v1.1.0）
+
+| 论文位置 | 文件 |
+|---|---|
+| Fig. 1 | `figures/fig1_concept.pdf` |
+| Fig. 2 | `figures/fig2_phase_diagram.pdf` |
+| Fig. 3 | `figures/fig2_structure_slope.pdf` |
+| Fig. 4 | `figures/fig3_encoding.pdf` |
+| Fig. 5 | `figures/fig5_heteroscedasticity_scalings.pdf` |
+| Fig. 6 | `figures/fig06_07_sampling_limits_rebuild.pdf` |
+| Fig. 7 | `figures/fig8_cross_pool_loo.pdf` |
+| Fig. 8 | `figures/fig9_plm_objective_mismatch.pdf` |
+| Fig. 9 | `figures/fig9_physical_boundaries.pdf` |
+| Fig. 10 | `figures/fig10_pareto_sop.pdf` |
+| Fig. S1 | `figures/fig1_reliability.pdf` |
+| Fig. S2 | `figures/fig10_per_protein_heatmap.pdf` |
+| Fig. S3 | `figures/figS1_second_observable.pdf` |
+| Fig. S4 | `figures/figS4_buried_controls.pdf` |
+| Fig. S5 | `figures/fig0_workflow.pdf` |
 
 > Note: the SeqDance/ESMDance inference wrapper is not redistributed because the upstream source is GPL-3.0. The derived per-residue scores used by all analyses are committed as `results/seqdance_raw.tsv` and `results/esmdance_raw.tsv`; re-running the upstream model is optional and requires installing it separately.
 
