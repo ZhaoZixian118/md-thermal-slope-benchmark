@@ -1,4 +1,4 @@
-# Biophysical limits of molecular dynamics thermal fluctuation slopes and trajectory distillation in protein site ranking
+# Accuracy–cost design principles for combining equilibrium molecular dynamics and protein language models in mutation-site ranking
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24833826.svg)](https://doi.org/10.5281/zenodo.24833826)
 
@@ -86,7 +86,7 @@ Verify all tables and figures from the committed derived tables in `results/` an
 ```bibtex
 @misc{meltslope_dyn_2026,
   author       = {[Author Name(s)]},
-  title        = {Biophysical limits of molecular dynamics thermal fluctuation slopes and trajectory distillation in protein site ranking},
+  title        = {Accuracy–cost design principles for combining equilibrium molecular dynamics and protein language models in mutation-site ranking},
   year         = {2026},
   howpublished = {GitHub repository and Zenodo archive},
   doi          = {10.5281/zenodo.25070101},
