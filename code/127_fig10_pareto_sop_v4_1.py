@@ -9,7 +9,7 @@ Zero rounded SaaS cards, zero gradient bars, zero clipart.
 Panel a (Top ~74% height):
   - 13-feature, 4-tier Accuracy–Cost Pareto ladder (exact tie-aware AUROC + 95% bootstrap CIs).
   - Self-explanatory labels (no cryptic A1/A2 internal codes).
-  - Double-headed arrow (~10^6× higher cost, −0.219 AUROC) left endpoint locked directly to rASA (x = 1.6).
+  - Double-headed arrow (~10^6× higher cost, −0.219 AUROC) left endpoint locked directly to RSA (x = 1.6).
   - Streamlined 5-category single-row legend.
   - Verified dual-pool ProTherm strip directly below Panel a.
 
@@ -85,7 +85,7 @@ EMBEDDED_POINTS = [
 
 PROTHERM_NOTE = (
     "In vitro |ΔΔG| ≥ 1.0 (ProTherm, 22p/374s): "
-    "rASA 0.739 · ProteinMPNN 0.712 · 320 K RMSF 0.700 · ESM-2 650M+MD 0.721 · slope 0.621"
+    "RSA 0.739 · ProteinMPNN 0.712 · 320 K RMSF 0.700 · ESM-2 650M+MD 0.721 · slope 0.621"
 )
 
 # ==================== OKABE–ITO STREAMLINED 5-CATEGORY PALETTE ====================
@@ -316,12 +316,12 @@ def build_figure() -> None:
     )
     ax.text(
         7.80, 0.934,
-        "Pareto frontier (rASA 0.863, ~1 s)",
+        "Pareto frontier (RSA 0.863, ~1 s)",
         fontsize=7.2, fontweight="bold", color="#005B8F",
         ha="center", va="bottom", zorder=9,
     )
 
-    # 5. Double-headed arrow: left endpoint directly aligned to rASA (x = 1.6),
+    # 5. Double-headed arrow: left endpoint directly aligned to RSA (x = 1.6),
     #    right endpoint aligned to Thermal slope (x = 13.7), at y = 0.474
     y_arr = 0.474
     ax.plot(
@@ -394,7 +394,7 @@ def build_figure() -> None:
         ),
         "RSA": (
             "ci_hi", 0, 3.5, "center", "bottom",
-            f"rASA\n({rsa_pt['auroc']:.3f})",
+            f"RSA\n({rsa_pt['auroc']:.3f})",
         ),
         "12 Å contacts": (
             "ci_lo", 0, -4.0, "center", "top",
@@ -521,7 +521,7 @@ def build_figure() -> None:
     # 3-column Swiss-editorial layout (pure vector, zero cards/gradients/clipart):
     #   Col 1 (Stage 1): x = 7.5..68.0 (60.5 mm) | Div 1: x = 70.5
     #   Col 2 (Stage 2): x = 73.0..121.0 (48.0 mm) | Div 2: x = 123.5
-    #   Col 3 (Avoid):   x = 126.0..178.0 (52.0 mm)
+    #   Col 3 (Lower-Efficiency):   x = 126.0..178.0 (52.0 mm)
     y_bar = 24.0
     y_hdr = 22.3
     y_l1 = 17.5
@@ -550,7 +550,7 @@ def build_figure() -> None:
     )
     ax_bg.text(
         7.5, y_l1,
-        "Rank sites with static rASA (0.863) +",
+        "Rank sites with static RSA (0.863) +",
         fontsize=7.0, color=C["ink"], ha="left", va="top",
     )
     ax_bg.text(
@@ -560,64 +560,69 @@ def build_figure() -> None:
     )
     ax_bg.text(
         7.5, y_l3,
-        "In vitro ΔΔG (ProTherm): ESM-2 35M fails",
+        "In vitro |ΔΔG| ≥ 1.0: ESM-2 35M near chance",
         fontsize=7.0, fontweight="bold", color=C["vermilion"], ha="left", va="top",
     )
     ax_bg.text(
         7.5, y_l4,
-        "(0.500) → use static rASA + MPNN.",
+        "(0.500) → use static RSA + MPNN.",
         fontsize=7.0, fontweight="bold", color=C["vermilion"], ha="left", va="top",
     )
 
-    # --- Column 2: Stage 2 · Targeted Single-T MD (Hours) ---
+    # --- Column 2: Stage 2 · Targeted 320 K MD (~16 GPU-d) ---
     ax_bg.plot([73.0, 120.5], [y_bar, y_bar], color=C["orange"], lw=1.5, solid_capstyle="butt", zorder=2)
     ax_bg.text(
         73.0, y_hdr,
-        "Stage 2 · Targeted Single-T MD (Hours)",
+        "Stage 2 · Targeted 320 K MD (~16 GPU-d)",
         fontsize=7.2, fontweight="bold", color=C["orange_dk"], ha="left", va="top",
     )
     ax_bg.text(
         73.0, y_l1,
-        "Reserve 320 K RMSF for buried-core",
+        "Targeted 320 K MD on shortlisted cores",
         fontsize=7.0, color=C["ink"], ha="left", va="top",
     )
     ax_bg.text(
         73.0, y_l2,
-        "shortlist (0.630, p = 0.002) or tie-breaking.",
+        "(0.630, p = 0.002; -68% cost vs 3T).",
         fontsize=7.0, color=C["ink"], ha="left", va="top",
     )
     ax_bg.text(
         73.0, y_l3,
-        "Optional secondary filter; no gain over",
+        "Use holo MD for pockets; >95% library",
         fontsize=7.0, style="italic", color=C["slate"], ha="left", va="top",
     )
     ax_bg.text(
         73.0, y_l4,
-        "static rASA on global ranking.",
+        "saving; no global LOO gain over RSA.",
         fontsize=7.0, style="italic", color=C["slate"], ha="left", va="top",
     )
 
-    # --- Column 3: Avoid · Multi-T Thermal Slopes (~50 GPU-d) ---
+    # --- Column 3: Lower-Efficiency Regime · Multi-T Thermal Slopes (~50 GPU-d) ---
     ax_bg.plot([126.0, 178.0], [y_bar, y_bar], color=C["vermilion"], lw=1.5, solid_capstyle="butt", zorder=2)
     ax_bg.text(
         126.0, y_hdr,
-        "Avoid · Multi-T Slopes (~50 GPU-d)",
-        fontsize=7.2, fontweight="bold", color=C["vermilion"], ha="left", va="top",
+        "Lower-Efficiency Regime · Multi-T Slopes",
+        fontsize=7.0, fontweight="bold", color=C["vermilion"], ha="left", va="top",
     )
     ax_bg.text(
         126.0, y_l1,
-        "Collapses to 0.644 (24.1% ICC < 0);",
+        r"High noise-to-signal at ~10$^6$× cost;",
         fontsize=7.0, color=C["ink"], ha="left", va="top",
     )
     ax_bg.text(
         126.0, y_l2,
-        "dynamics-head distillation (ESMDance",
+        "slopes reach 0.644 (24.1% ICC < 0);",
         fontsize=7.0, color=C["ink"], ha="left", va="top",
     )
     ax_bg.text(
         126.0, y_l3,
-        "0.597) transfers thermal noise.",
+        "trajectory-supervised heads (ESMDance",
         fontsize=7.0, color=C["ink"], ha="left", va="top",
+    )
+    ax_bg.text(
+        126.0, y_l4,
+        "0.597) stay within the MD ceiling.",
+        fontsize=7.0, color=C["slate"], ha="left", va="top",
     )
 
     # Save all required outputs

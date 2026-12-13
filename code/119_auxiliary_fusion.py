@@ -217,7 +217,7 @@ def boot(pool, feat):
     y, x = flat(pool, feat)
     a = auroc(y, x); al = auroc_legacy(y, x)
     _, _, sels = sels_for(pool)
-    vals = np.array([auroc_legacy(y[s], x[s]) for s in sels]); vals = vals[vals == vals]
+    vals = np.array([auroc(y[s], x[s]) for s in sels]); vals = vals[vals == vals]
     lo, hi = np.percentile(vals, [2.5, 97.5])
     return a, al, lo, hi, len(y), int(y.sum())
 
@@ -225,10 +225,10 @@ def boot(pool, feat):
 def paired(pool, f1, f2):
     y1, x1 = flat(pool, f1); y2, x2 = flat(pool, f2)
     _, _, sels = sels_for(pool)
-    d0 = auroc_legacy(y1, x1) - auroc_legacy(y2, x2)
-    d = np.array([auroc_legacy(y1[s], x1[s]) - auroc_legacy(y2[s], x2[s]) for s in sels])
+    d0 = auroc(y1, x1) - auroc(y2, x2)
+    d = np.array([auroc(y1[s], x1[s]) - auroc(y2[s], x2[s]) for s in sels])
     d = d[d == d]; lo, hi = np.percentile(d, [2.5, 97.5])
-    p = 2 * min((d <= 0).mean(), (d >= 0).mean())
+    p = min(1.0, 2 * (min((d <= 0).sum(), (d >= 0).sum()) + 1) / (len(d) + 1))
     return float(d0), float(lo), float(hi), float(min(p, 1)), float((d <= 0).mean())
 
 

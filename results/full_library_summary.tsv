@@ -1,5 +1,5 @@
 stratifier	group	n_domains	median_icc_slope_3	q25	q75	median_icc_slope_5	median_icc_rmsf320	frac_icc_slope_lt0	frac_icc_slope_ge0.8	median_kappa
-all	all domains	5398	0.494	0.025	0.718	0.787	0.947	0.241	0.138	0.507
+all	all domains	5398	0.494	0.025	0.718	0.787	0.948	0.241	0.138	0.507
 cath_class	1 mainly alpha	1632	0.31	-0.334	0.617	0.788	0.931	0.35	0.081	0.622
 cath_class	2 mainly beta	1382	0.544	0.131	0.751	0.759	0.956	0.203	0.173	0.495
 cath_class	3 alpha/beta	948	0.522	0.111	0.727	0.764	0.953	0.21	0.136	0.483

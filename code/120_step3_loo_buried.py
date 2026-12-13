@@ -154,8 +154,9 @@ def boot_delta(d1,d2,pool):
     units,idx=sels_for(pool); n=d1["per_n"]; a1=d1["per_au"]; a2=d2["per_au"]
     v1=np.sum(n[idx]*a1[idx],axis=1)/np.sum(n[idx],axis=1)
     v2=np.sum(n[idx]*a2[idx],axis=1)/np.sum(n[idx],axis=1)
-    d=v1-v2; lo,hi=np.percentile(d,[2.5,97.5]); p=2*min((d<=0).mean(),(d>=0).mean())
-    return float(lo),float(hi),float(min(p,1)),float((d<=0).mean())
+    d=v1-v2; lo,hi=np.percentile(d,[2.5,97.5])
+    p=min(1.0,2*(min((d<=0).sum(),(d>=0).sum())+1)/(len(d)+1))
+    return float(lo),float(hi),float(p),float((d<=0).mean())
 
 def auroc_legacy(y,x):
     y=np.asarray(y,int); x=np.asarray(x,float); npos=int(y.sum()); nneg=len(y)-npos
@@ -278,8 +279,9 @@ def paired_buried(pool,f1,f2,nboot=2000,seed=20261203):
         sel=rng.integers(0,len(units),len(units)); r=calc(sel)
         ds_t.append(r[0]-r[2]); ds_l.append(r[1]-r[3])
     def summ(obsd,ds):
-        lo,hi=np.percentile(ds,[2.5,97.5]); p=2*min((np.array(ds)<=0).mean(),(np.array(ds)>=0).mean())
-        return {"delta":round(float(obsd),4),"ci_lo":round(float(lo),4),"ci_hi":round(float(hi),4),"p":round(float(min(p,1)),4)}
+        ds=np.asarray(ds,float); lo,hi=np.percentile(ds,[2.5,97.5])
+        p=min(1.0,2*(min((ds<=0).sum(),(ds>=0).sum())+1)/(len(ds)+1))
+        return {"delta":round(float(obsd),4),"ci_lo":round(float(lo),4),"ci_hi":round(float(hi),4),"p":round(float(p),4)}
     return {"tie":summ(obs[0]-obs[2],ds_t),"legacy":summ(obs[1]-obs[3],ds_l)}
 
 buried_paired={}
