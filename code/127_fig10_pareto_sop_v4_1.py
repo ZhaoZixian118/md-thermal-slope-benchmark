@@ -593,7 +593,7 @@ def build_figure() -> None:
     )
     ax_bg.text(
         73.0, y_l4,
-        "saving; no global LOO gain over RSA.",
+        "saving; pair with frozen ESM-2 (0.844/0.721).",
         fontsize=7.0, style="italic", color=C["slate"], ha="left", va="top",
     )
 

@@ -648,7 +648,7 @@ def build_figure():
         )
     else:
         footnote = (
-            "* Figure 3 case-study domain (2cssA00); "
+            "* Case-study domain (2cssA00); "
             "RSA > RMSF in 16/18 proteins (Wilcoxon p = 0.0043)."
         )
     fig.text(

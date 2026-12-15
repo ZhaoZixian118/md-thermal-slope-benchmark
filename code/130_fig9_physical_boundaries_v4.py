@@ -48,7 +48,7 @@ import pandas as pd
 SCRIPT_DIR = Path(__file__).resolve().parent
 BUILD_DIR = SCRIPT_DIR.parent
 WORKSPACE_ROOT = BUILD_DIR.parent
-RESULTS_DIR = WORKSPACE_ROOT / "PART2_code_results" / "results"
+RESULTS_DIR = BUILD_DIR / "results"
 
 OUT_04 = BUILD_DIR / "04_figures"
 OUT_FIGS = BUILD_DIR / "figures"
@@ -137,13 +137,13 @@ def main() -> None:
         fontsize=9.5, fontweight="bold", color=C["ink"], va="top", ha="left",
     )
     fig.text(
-        5.5 / FIG_W_MM, 78.6 / FIG_H_MM, "Functional-site split (exploratory)",
+        5.5 / FIG_W_MM, 78.6 / FIG_H_MM, "Functional-site split",
         fontsize=7.8, fontweight="bold", color=C["ink"], va="top", ha="left",
     )
 
     # Top horizontal legend for Panel a (zero overlap with data)
     leg_a = [
-        Line2D([0], [0], marker="o", color=C["orange"], lw=1.1, ms=3.8, label="RMSF@320K"),
+        Line2D([0], [0], marker="o", color=C["orange"], lw=1.1, ms=3.8, label="320 K RMSF"),
         Line2D([0], [0], marker="s", color=C["gray"], lw=1.1, ms=3.8, label="Slope"),
         Line2D([0], [0], marker="D", color=C["blue"], lw=1.1, ms=3.8, label="Slope resid."),
     ]
@@ -169,7 +169,7 @@ def main() -> None:
         ("BINDING", "BINDING\n(28 dom)"),
     ]
     quantities = [
-        ("rmsf320", "RMSF@320K", C["orange"], "o", 0.25),
+        ("rmsf320", "320 K RMSF", C["orange"], "o", 0.25),
         ("slope", "Slope", C["gray"], "s", 0.0),
         ("resid", "Slope resid.", C["blue"], "D", -0.25),
     ]
@@ -255,7 +255,7 @@ def main() -> None:
 
     fig.text(
         15.5 / FIG_W_MM, 2.2 / FIG_H_MM,
-        "Exploratory (post hoc); apo-MD lacks ions",
+        "Apo-MD (no bound ions)",
         fontsize=7.0, style="italic", color=C["slate"], va="bottom", ha="left",
     )
 
@@ -267,12 +267,12 @@ def main() -> None:
         fontsize=9.5, fontweight="bold", color=C["ink"], va="top", ha="left",
     )
     fig.text(
-        65.0 / FIG_W_MM, 78.6 / FIG_H_MM, "Quaternary & crystal boundaries",
+        65.0 / FIG_W_MM, 78.6 / FIG_H_MM, "Oligomeric & crystal controls",
         fontsize=7.8, fontweight="bold", color=C["ink"], va="top", ha="left",
     )
 
     leg_b_handles = [
-        Line2D([0], [0], marker="s", color="none", markerfacecolor=C["blue"], markeredgecolor=C["white"], ms=4.4, label="rASA"),
+        Line2D([0], [0], marker="s", color="none", markerfacecolor=C["blue"], markeredgecolor=C["white"], ms=4.4, label="RSA"),
         Line2D([0], [0], marker="o", color="none", markerfacecolor=C["orange"], markeredgecolor=C["white"], ms=4.4, label="320 K RMSF"),
         Line2D([0], [0], marker="^", color="none", markerfacecolor=C["purple"], markeredgecolor=C["white"], ms=4.6, label="B-factor"),
     ]
@@ -334,7 +334,7 @@ def main() -> None:
     ax_b1.set_xlim(0.40, 1.03)
     ax_b1.set_xticks([0.5, 0.7, 0.9])
     ax_b1.set_xticklabels([])
-    ax_b1.text(0.40, len(asm_specs) - 0.25, "Assembly (prereg, Δ = rASA − RMSF)", fontsize=7.0, fontweight="bold", color=C["slate"], va="bottom", ha="left")
+    ax_b1.text(0.40, len(asm_specs) - 0.25, "Assembly (Δ = RSA − RMSF)", fontsize=7.0, fontweight="bold", color=C["slate"], va="bottom", ha="left")
 
     # --- Sub-block b2 (Bottom): X-ray B-factor vs RMSF vs rASA ---
     ax_b2 = fig.add_axes(mm_rect(81.0, 14.2, 35.5, 21.5))
@@ -387,8 +387,8 @@ def main() -> None:
         fontsize=9.5, fontweight="bold", color=C["ink"], va="top", ha="left",
     )
     fig.text(
-        123.5 / FIG_W_MM, 78.6 / FIG_H_MM, "MD retains signal when burial compresses",
-        fontsize=7.3, fontweight="bold", color=C["ink"], va="top", ha="left",
+        123.5 / FIG_W_MM, 78.6 / FIG_H_MM, "MD signal where RSA contrast narrows",
+        fontsize=6.8, fontweight="bold", color=C["ink"], va="top", ha="left",
     )
     fig.text(
         123.5 / FIG_W_MM, 74.5 / FIG_H_MM, "Buried-core tercile (n = 211, 64+)",
@@ -404,7 +404,7 @@ def main() -> None:
 
     model_order = [
         ("esm35", "ESM-2 35M", C["teal"]),
-        ("rsa", "rASA", C["blue"]),
+        ("rsa", "RSA", C["blue"]),
         ("mpnn_tf", "MPNN-TF", C["sky"]),
         ("rmsf320", "320 K RMSF", C["orange"]),
         ("mpnn", "MPNN-BB", C["sky"]),
@@ -437,9 +437,9 @@ def main() -> None:
         val_txt = f"{val:.3f}"
         if is_rmsf:
             perm_p = float(perm_map["rmsf320"][1])
-            val_txt = f"{val:.3f} (p={perm_p:.3f})"
+            val_txt = f"{val:.3f} (p = {perm_p:.3f})"
         ax_c.text(
-            val + 0.011, y, val_txt,
+            val + 0.012, y, val_txt,
             fontsize=7.0,
             fontweight="bold" if (is_rmsf or is_esm35) else "normal",
             color=C["ink"] if (is_rmsf or is_esm35) else C["slate"],

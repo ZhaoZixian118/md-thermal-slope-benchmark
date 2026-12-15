@@ -146,7 +146,7 @@ for sample in ("prereg", "all"):
                 ds = v1 - v2
                 ds = ds[ds == ds]
                 lo, hi = np.percentile(ds, [2.5, 97.5])
-                p = 2 * min((ds <= 0).mean(), (ds >= 0).mean())
+                p = min(1.0, 2 * (min((ds <= 0).sum(), (ds >= 0).sum()) + 1) / (len(ds) + 1))
                 pair_rows.append((sample, ranking, f1, f2, round(float(a1 - a2), 4),
                                   round(float(lo), 4), round(float(hi), 4), round(float(min(p, 1.0)), 4)))
         detail[tag] = {"n_proteins": len(units), "n_positions": n_positions, "n_positives": n_pos,
@@ -157,8 +157,13 @@ with open("results/bootstrap_ci.tsv", "w", newline="") as fh:
     w.writerow(["sample", "scoring", "feature", "label", "auroc", "ci_lo", "ci_hi", "n_positions", "n_feature_positions", "n_positives"])
     w.writerows(ci_rows)
 
-# BH within each (sample, scoring, feature-vs-feature) family of comparisons
-q = bh([r[7] for r in pair_rows])
+# BH within each (sample, scoring) family of comparisons, not across all 220 rows
+q = [0.0] * len(pair_rows)
+for key in sorted({(r[0], r[1]) for r in pair_rows}):
+    idx = [i for i, r in enumerate(pair_rows) if (r[0], r[1]) == key]
+    qs = bh([pair_rows[i][7] for i in idx])
+    for i, qq in zip(idx, qs):
+        q[i] = qq
 with open("results/pairwise_delta_auroc.tsv", "w", newline="") as fh:
     w = csv.writer(fh, delimiter="\t")
     w.writerow(["sample", "scoring", "feat_a", "feat_b", "delta_auroc_a_minus_b",

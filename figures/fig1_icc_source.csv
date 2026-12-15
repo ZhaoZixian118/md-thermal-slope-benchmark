@@ -1,4 +1,4 @@
-domain	n_residues	icc_slope	icc_rmsf320
+domain	n_replicates	icc_slope	icc_rmsf320
 1a1zA00	5	0.2421	0.7822
 1aabA00	5	0.7791	0.9428
 1aamA02	5	0.4741	0.9754

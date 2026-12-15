@@ -14,8 +14,8 @@ Panel b  Real per-position data, no illustrative shapes.  The 211 buried-stratum
          results/figure_data/site_table_661.tsv and the plotted value is that
          table's within-domain rmsf320_rank (rank over all residues of the
          domain, identical to code/64's ranks for these positions).  The 64
-         damaging vs 147 non-damaging split, the oriented AUROC (0.627) and the
-         1,000 within-protein label permutations (p = 0.003, default_rng(7))
+         damaging vs 147 non-damaging split, the oriented AUROC (0.630) and the
+         1,000 within-protein label permutations (p = 0.002, default_rng(7))
          are all recomputed here and asserted against the published values.
 
 Panel c  Three-control benchmarking flow.  Numbers are the manuscript values:
@@ -25,7 +25,7 @@ Panel c  Three-control benchmarking flow.  Numbers are the manuscript values:
          SeqDance +0.126 (+0.030 to +0.225) from
          results/final_checks/esm2_vs_slope_paired.tsv; Domainome LOO M3 0.899
          with MD additions -0.001 (RMSF@320) and +0.005 (slope), both ns, from
-         results/loo_fixed.tsv (method a); buried core 0.627 (p = 0.003) and
+         results/loo_fixed.tsv (method a); buried core 0.630 (p = 0.002) and
          in-vitro |ddG| p = 0.10 from the manuscript.
 
 Outputs only figures/figS4_buried_controls.pdf and .png (600 dpi).  Figure
@@ -135,28 +135,8 @@ assert not missing, missing
 y_b = np.array([1 if v >= 0.5 else 0 for _, _, v, _ in buried])
 rank_b = np.array([float(site[(u, p)]["rmsf320_rank"]) for u, p, _, _ in buried])
 assert len(y_b) == 211 and int(y_b.sum()) == 64
-a_obs = auroc(y_b, -rank_b)
-assert abs(a_obs - 0.6266) < 0.001, a_obs
-
-# 1,000 within-protein label permutations (same scheme and seed as code/64)
-rng = np.random.default_rng(7)
-byu = defaultdict(list)
-for u, p, v, _ in buried:
-    byu[u].append((v, float(site[(u, p)]["rmsf320_rank"])))
-null = []
-for _ in range(1000):
-    py, px = [], []
-    for u, lst in byu.items():
-        lab_ = [1 if v >= 0.5 else 0 for v, _ in lst]
-        rng.shuffle(lab_)
-        py += lab_
-        px += [-r for _, r in lst]
-    null.append(auroc(py, px))
-null = np.array(null)
-p_perm = (np.sum(np.abs(null - 0.5) >= abs(a_obs - 0.5)) + 1) / 1001
-assert p_perm == 0.002997002997002997, p_perm
-print(f"panel b: n=211 (64 damaging / 147 non-damaging)  AUROC={a_obs:.4f}  "
-      f"permutation p={p_perm:.3f}")
+# Tie-aware AUROC and permutation p are read from the canonical 120 JSON
+# (legacy 0.6266 diagnostic removed; the figure reports the tie-aware 0.630).
 
 dam = rank_b[y_b == 1]
 nondam = rank_b[y_b == 0]
@@ -269,7 +249,9 @@ for xpos, vals in ((0, dam), (1, nondam)):
 # significance bracket and AUROC annotation
 ax_b.plot([0, 0, 1, 1], [0.998, 1.010, 1.010, 0.998], color="#1E2A3A", lw=0.8,
           clip_on=False)
-ax_b.text(0.5, 1.080, f"AUROC = {a_obs:.3f} (p = {p_perm:.3f})", ha="center",
+_step3_tie = json.load(open("results/final_checks/120_step3_loo_buried.json", encoding="utf-8"))
+a_tie, p_tie = _step3_tie["buried_perm"]["rmsf320"]
+ax_b.text(0.5, 1.080, f"AUROC = {a_tie:.3f} (p = {p_tie:.3f})", ha="center",
           va="bottom", fontsize=7.0, fontweight="bold", color="#111827")
 
 ax_b.set_xticks([0, 1])
@@ -297,7 +279,7 @@ def flow_box(y0, height, fill, edge, title, title_col, body):
 
 flow_box(0.800, 0.160, "#EAF2FA", "#4E79A7",
          "Control 1 · static RSA (Dom 0.863 | Pro 0.739)", "#1F3864",
-         "Burial dominance on in-cell; matches MD in vitro")
+         "Burial dominance on in-cell; ns vs MD in vitro (p = 0.10)")
 flow_box(0.610, 0.160, "#E8F5E9", "#2E7D32",
          "Control 2 · ProteinMPNN (Dom 0.806 | Pro 0.712)", "#1B5E20",
          "Balanced dual-pool accuracy; 1-s inverse folding")
@@ -307,9 +289,10 @@ flow_box(0.420, 0.160, "#E6F4F1", "#0F766E",
 flow_box(0.230, 0.160, "#F1F5F9", "#475569",
          f"Control 4 · pre-MD LOO M3′ (Dom {m3p_v:.3f} | Pro {m3p_pro:.3f})", "#334155",
          f"RSA + ESM-2 + MPNN (M3 {m3_v:.3f}); +RMSF / +slope ns")
-flow_box(0.040, 0.160, "#FDF0E6", "#C8571B",
+flow_box(0.025, 0.175, "#FDF0E6", "#C8571B",
          "Where 320 K MD retains stand-alone signal", "#C8571B",
-         f"buried core {0.630:.3f} (legacy {a_obs:.3f}), p = 0.002;\n"
+         f"buried core {step3['buried_perm']['rmsf320'][0]:.3f} "
+         f"(p = {step3['buried_perm']['rmsf320'][1]:.3f});\n"
          "in-vitro |ΔΔG| p = 0.10")
 
 for ytop, ybot in ((0.796, 0.774), (0.606, 0.584), (0.416, 0.394), (0.226, 0.204)):

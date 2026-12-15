@@ -218,10 +218,10 @@ def main():
     # Panel letters & titles (aligned across top)
     title_y = 0.948
     fig.text(0.010, title_y, "a", fontsize=9.5, fontweight="bold", va="top", ha="left")
-    fig.text(0.033, title_y, "Biophysical phase map (n = 5,398)", fontsize=7.8, fontweight="bold", va="top", ha="left")
+    fig.text(0.033, title_y, "Repeatability landscape (n = 5,398)", fontsize=7.8, fontweight="bold", va="top", ha="left")
 
     fig.text(0.338, title_y, "b", fontsize=9.5, fontweight="bold", va="top", ha="left")
-    fig.text(0.361, title_y, "3T → 5T unfolding illusion", fontsize=7.8, fontweight="bold", va="top", ha="left")
+    fig.text(0.361, title_y, "3T-to-5T unfolding ICC transition", fontsize=7.8, fontweight="bold", va="top", ha="left")
 
     fig.text(0.684, title_y, "c", fontsize=9.5, fontweight="bold", va="top", ha="left")
     fig.text(0.707, title_y, "Stratified site-ranking AUROC", fontsize=7.8, fontweight="bold", va="top", ha="left")
@@ -313,7 +313,7 @@ def main():
     # Identity reference line y = x
     ax_b.plot([-0.4, 1.0], [-0.4, 1.0], linestyle=":", color="#666666", linewidth=0.75, zorder=3)
 
-    # Dashed highlight box for 5T pseudo-rescue quadrant (x < 0.5 & y >= 0.8) with subtle white halo
+    # Dashed highlight box for 5T unfolding-inflated ICC quadrant (x < 0.5 & y >= 0.8) with subtle white halo
     rect_pr = Rectangle(
         (-0.6, 0.8), 1.1, 0.2,
         facecolor="none", edgecolor="#1A1A1A", linestyle="--", linewidth=1.1, zorder=5,
@@ -321,13 +321,12 @@ def main():
     )
     ax_b.add_patch(rect_pr)
 
-    # Crisp label right below the pseudo-rescue box
+    # Crisp label right below the unfolding-inflated ICC box
     ax_b.text(
-        -0.56, 0.74,
-        f"5T pseudo-rescue: {n_pr:,}/{n_total:,} ({pct_pr:.1f}%)\n"
-        f"med. r(slope$_5$, RMSF$_{{450}}$) = {med_r_pr:.3f}",
-        ha="left", va="top",
-        fontsize=7.0, color=C_VERMILION, fontweight="bold", linespacing=1.22,
+        0.96, 0.74,
+        f"Unfolding-driven ICC ≥ 0.8\n{n_pr:,}/{n_total:,} ({pct_pr:.1f}%); med. r = {med_r_pr:.3f}",
+        ha="right", va="top",
+        fontsize=6.5, color=C_VERMILION, fontweight="bold", linespacing=1.15,
         bbox=dict(boxstyle="square,pad=0.20", facecolor="#FFFFFF", edgecolor="#D8DCE2", linewidth=0.45, alpha=0.94),
         zorder=6,
     )
@@ -354,7 +353,7 @@ def main():
 
     # Opaque sharp-cornered white backing card for the CATH class inset (strictly inside Panel b)
     bg_box = Rectangle(
-        (0.14, 0.02), 0.845, 0.47,
+        (0.13, 0.02), 0.86, 0.47,
         transform=ax_b.transAxes,
         facecolor="#FFFFFF", edgecolor="#C5CCD4", linewidth=0.55, alpha=0.96, zorder=7,
     )
@@ -363,13 +362,13 @@ def main():
     # Two-line inset header cleanly bounded inside the white backing box
     ax_b.text(
         0.17, 0.470,
-        "% pseudo-rescued by CATH",
+        "% shifting to 5T ICC ≥ 0.8 by CATH",
         transform=ax_b.transAxes,
         ha="left", va="top", fontsize=7.0, fontweight="bold", color=C_DARK, zorder=9,
     )
     ax_b.text(
         0.17, 0.395,
-        f"Unmapped v4.2: n = {n_unmapped:,} (total 5,398)",
+        f"Unmapped v4.2: {n_unmapped:,} / 5,398",
         transform=ax_b.transAxes,
         ha="left", va="top", fontsize=7.0, color=C_GRAY, zorder=9,
     )
@@ -508,7 +507,7 @@ def main():
     legend_handles = [
         Line2D([0], [0], marker="o", color=C_VERMILION, lw=1.1, ms=3.8, label="Slope"),
         Line2D([0], [0], marker="o", color=C_AMBER, markeredgecolor=C_AMBER_DARK, lw=1.1, ms=3.8, label="320 K RMSF"),
-        Line2D([0], [0], marker="o", color=C_BLUE, lw=1.1, ms=3.8, label="Static rASA"),
+        Line2D([0], [0], marker="o", color=C_BLUE, lw=1.1, ms=3.8, label="Static RSA"),
     ]
     fig.legend(
         handles=legend_handles,
@@ -539,7 +538,7 @@ def main():
     print(f"Verified n_total = {n_total}")
     print(f"Verified Spearman rho_rmsf = {rho_rmsf:.3f}, rho_len = {rho_len:+.3f}")
     print(f"Verified Two-way ICC(C,5) = {icc_c5_med:.3f} (n={icc_c5_n})")
-    print(f"Verified 5T pseudo-rescue = {n_pr}/{n_total} ({pct_pr:.1f}%), median r = {med_r_pr:.3f}")
+    print(f"Verified unfolding-inflated ICC = {n_pr}/{n_total} ({pct_pr:.1f}%), median r = {med_r_pr:.3f}")
     for item in cath_stats:
         print(f"  {item['label']}: {item['n_pr']}/{item['n']} ({item['pct_pr']:.1f}%)")
 

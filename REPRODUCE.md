@@ -53,25 +53,25 @@
 | 新颖性检索（Table S1） | `code/25_novelty_search.py`、`code/27_funnel_final.py`（需联网，约 5 min） |
 
 
-## 2bis. 最终稿图件清单（v1.1.0）
+## 2bis. 最终稿图件清单（v1.3.0）
 
-| 论文位置 | 文件 |
-|---|---|
-| Fig. 1 | `figures/fig1_concept.pdf` |
-| Fig. 2 | `figures/fig2_phase_diagram.pdf` |
-| Fig. 3 | `figures/fig2_structure_slope.pdf` |
-| Fig. 4 | `figures/fig3_encoding.pdf` |
-| Fig. 5 | `figures/fig5_heteroscedasticity_scalings.pdf` |
-| Fig. 6 | `figures/fig06_07_sampling_limits_rebuild.pdf` |
-| Fig. 7 | `figures/fig8_cross_pool_loo.pdf` |
-| Fig. 8 | `figures/fig9_plm_objective_mismatch.pdf` |
-| Fig. 9 | `figures/fig9_physical_boundaries.pdf` |
-| Fig. 10 | `figures/fig10_pareto_sop.pdf` |
-| Fig. S1 | `figures/fig1_reliability.pdf` |
-| Fig. S2 | `figures/fig10_per_protein_heatmap.pdf` |
-| Fig. S3 | `figures/figS1_second_observable.pdf` |
-| Fig. S4 | `figures/figS4_buried_controls.pdf` |
-| Fig. S5 | `figures/fig0_workflow.pdf` |
+| 论文位置（NC / ACS） | 文件 | 生成脚本 |
+|---|---|---|
+| Fig. 1 / Fig. 1 | `figures/fig1_concept.pdf` | `code/121_fig1_hero_v4.py`（示意图雏形 `code/99_fig1_concept.py`） |
+| Fig. 2 / Fig. 2 | `figures/fig9_plm_objective_mismatch.pdf` | `code/106_fig9_plm.py` / `code/126_fig8_plm_fusion_final.py` |
+| Fig. 3 / Fig. 3 | `figures/fig8_cross_pool_loo.pdf` | `code/108_fig8_cross_pool_v4.py` |
+| Fig. 4 / Fig. 4 | `figures/fig9_physical_boundaries.pdf` | `code/130_fig9_physical_boundaries_v4.py` |
+| Fig. 5 / Fig. 5 | `figures/fig10_pareto_sop.pdf` | `code/127_fig10_pareto_sop_v4_1.py` |
+| Fig. 6 / Fig. 6 | `figures/fig2_phase_diagram.pdf` | `code/129_fig2_phase_diagram_v4.py` |
+| — / Fig. 7（NC SI Fig. S6） | `figures/fig2_structure_slope.pdf` | `code/94_structure_figure_v2.py` / `code/122_fig2_structure_final.py` |
+| Fig. 7 / Fig. 8 | `figures/fig3_encoding.pdf` | `code/123_fig3_encoding_v4.py` |
+| Fig. 8 / Fig. 9 | `figures/fig5_heteroscedasticity_scalings.pdf` | `code/124_fig5_hetero_final.py` |
+| Fig. 9 / Fig. 10 | `figures/fig06_07_sampling_limits_rebuild.pdf` | `code/125_fig6_7_sampling_v4.py` |
+| Fig. S1 / Fig. S1 | `figures/fig1_reliability.pdf` | `code/34_make_figures.py` |
+| Fig. S2 / Fig. S2 | `figures/fig10_per_protein_heatmap.pdf` | `code/107_fig10_heatmap.py` |
+| Fig. S3 / Fig. S3 | `figures/figS1_second_observable.pdf` | `code/34_make_figures.py` |
+| Fig. S4 / Fig. S4 | `figures/figS4_buried_controls.pdf` | `code/115_figS4_buried_controls.py` |
+| Fig. S5 / Fig. S5 | `figures/fig0_workflow.pdf` | `code/34_make_figures.py` |
 
 > Note: the SeqDance/ESMDance inference wrapper is not redistributed because the upstream source is GPL-3.0. The derived per-residue scores used by all analyses are committed as `results/seqdance_raw.tsv` and `results/esmdance_raw.tsv`; re-running the upstream model is optional and requires installing it separately.
 

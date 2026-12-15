@@ -62,7 +62,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=0, help="debug: first N domains")
     ap.add_argument("--chunk", type=int, default=0, help="override batch size")
-    ap.add_argument("--dtype", choices=["half", "bf16", "fp32"], default="half")
+    ap.add_argument("--dtype", choices=["half", "bf16", "fp32"], default="fp32")
     ap.add_argument("--out", default=OUT)
     ap.add_argument("--meta", default=META)
     args = ap.parse_args()
@@ -132,7 +132,7 @@ def main():
         print(f"[{j}/{len(doms)}] {dom} L={L} bs={bs} {time.time()-t0:.1f}s", flush=True)
 
     assert len(rows) == 18363, len(rows)
-    assert all(np.isfinite([x[5] for x in rows]) + np.isfinite([x[6] for x in rows]))
+    assert all(np.isfinite([x[5] for x in rows])) and all(np.isfinite([x[6] for x in rows]))
     with open(args.out, "w", newline="") as fh:
         w = csv.writer(fh, delimiter="\t")
         w.writerow(["domain", "res_index", "uniprot", "uniprot_pos", "aa",

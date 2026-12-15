@@ -1,0 +1,4 @@
+feature,auroc_oriented,ci_lo,ci_hi
+RSA,0.8626,0.8382,0.8897
+ESM2 entropy,0.8016,0.7183,0.8673
+RMSF at 320 K,0.7606,0.7118,0.8061
