@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24833826.svg)](https://doi.org/10.5281/zenodo.24833826)
 
-Archived releases: v1.2.1 at [10.5281/zenodo.25157239](https://doi.org/10.5281/zenodo.25157239); v1.2.0 at [10.5281/zenodo.25157155](https://doi.org/10.5281/zenodo.25157155); v1.1.0 at [10.5281/zenodo.25070101](https://doi.org/10.5281/zenodo.25070101); v1.0.0 at [10.5281/zenodo.24833827](https://doi.org/10.5281/zenodo.24833827).
+Archived releases: v1.3.0 at [10.5281/zenodo.25248387](https://doi.org/10.5281/zenodo.25248387); v1.2.1 at [10.5281/zenodo.25157239](https://doi.org/10.5281/zenodo.25157239); v1.2.0 at [10.5281/zenodo.25157155](https://doi.org/10.5281/zenodo.25157155); v1.1.0 at [10.5281/zenodo.25070101](https://doi.org/10.5281/zenodo.25070101); v1.0.0 at [10.5281/zenodo.24833827](https://doi.org/10.5281/zenodo.24833827).
 
 Analysis code, derived benchmark tables, and reproduction instructions for a compute-efficient two-stage mutation-site ranking workflow that combines fast static and zero-shot predictors with targeted single-temperature 320 K equilibrium molecular dynamics (MD) and parameter-free rank fusion with frozen protein language model (pLM) representations.
 
@@ -87,7 +87,7 @@ Verify all tables and figures from the committed derived tables in `results/` an
   title        = {Single-temperature molecular dynamics and protein language model fusion for compute-efficient mutation-site ranking},
   year         = {2026},
   howpublished = {GitHub repository and Zenodo archive},
-  doi          = {10.5281/zenodo.25157239},
+  doi          = {10.5281/zenodo.25248387},
   url          = {https://github.com/ZhaoZixian118/md-thermal-slope-benchmark}
 }
 ```
