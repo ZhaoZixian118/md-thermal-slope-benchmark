@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24833826.svg)](https://doi.org/10.5281/zenodo.24833826)
 
-Archived releases: v1.3.0 at [10.5281/zenodo.25248387](https://doi.org/10.5281/zenodo.25248387); v1.2.1 at [10.5281/zenodo.25157239](https://doi.org/10.5281/zenodo.25157239); v1.2.0 at [10.5281/zenodo.25157155](https://doi.org/10.5281/zenodo.25157155); v1.1.0 at [10.5281/zenodo.25070101](https://doi.org/10.5281/zenodo.25070101); v1.0.0 at [10.5281/zenodo.24833827](https://doi.org/10.5281/zenodo.24833827).
+Archived releases: v1.4.0 at [10.5281/zenodo.25581024](https://doi.org/10.5281/zenodo.25581024); v1.3.0 at [10.5281/zenodo.25248387](https://doi.org/10.5281/zenodo.25248387); v1.2.1 at [10.5281/zenodo.25157239](https://doi.org/10.5281/zenodo.25157239); v1.2.0 at [10.5281/zenodo.25157155](https://doi.org/10.5281/zenodo.25157155); v1.1.0 at [10.5281/zenodo.25070101](https://doi.org/10.5281/zenodo.25070101); v1.0.0 at [10.5281/zenodo.24833827](https://doi.org/10.5281/zenodo.24833827).
 
 Analysis code, derived benchmark tables, figures, and reproduction instructions for a multi-atlas benchmark of when explicit-solvent molecular dynamics (MD) adds predictive signal over fast structure-aware predictors in protein engineering.
 
@@ -103,7 +103,7 @@ The figure scripts read from `results/ncs_v7/` and write PDF/PNG files to `figur
   title        = {Scaling laws reveal when molecular dynamics adds predictive signal in protein engineering},
   year         = {2026},
   howpublished = {GitHub repository and Zenodo archive},
-  doi          = {10.5281/zenodo.25248387},
+  doi          = {10.5281/zenodo.25581024},
   url          = {https://github.com/ZhaoZixian118/md-thermal-slope-benchmark}
 }
 ```
