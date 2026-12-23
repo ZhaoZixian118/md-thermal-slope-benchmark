@@ -1,45 +1,50 @@
 # Data manifest
 
-Raw upstream database dumps, downloaded model weights, and large intermediate caches (`data/raw/` and `data/processed/`) are excluded from this repository via `.gitignore` to comply with upstream redistribution terms (see `../DATA_LICENSES.md`) and GitHub file-size limits.
+Raw upstream database dumps, downloaded model weights, and large intermediate caches (`data/raw/` and `data/processed/`) are excluded from this repository via `.gitignore` to comply with upstream redistribution terms (see `../DATA_LICENSES.md`) and GitHub file-size limits. Derived tables required for the committed figures are in `results/ncs_v7/`; the two legacy source PDFs used only for cropped panels are in `figures/legacy_sources/`.
 
 ## Upstream datasets and exact versions
 
 | Dataset | Exact version / snapshot | Scope in study | Source URL / DOI |
 |---|---|---|---|
-| **mdCATH** | Hugging Face `main` (S20: 5,398 domains) | 5,398 domains for whole-library ICC; 185 retrieved, 157 retained (18,363 residues, 145 proteins) | https://huggingface.co/datasets/compsciencelab/mdCATH ; https://doi.org/10.57967/hf/5055 |
-| **CATH** | v4.2.0 | Fold-class stratification across 5,398 domains | https://www.cathdb.info/ |
-| **FireProtDB 2.0** | Release 2025-09-22 | 38,413 quantitative substitutions in 157 domains; 24,158 analyzed substitutions | https://loschmidt.chemi.muni.cz/fireprotdb/ |
-| **ProThermDB** | Via FireProtDB 2.0 (2025-09-22) | 1,280 in-vitro ddG / dTm substitutions | https://web.iitm.ac.in/bioinfo2/prothermdb/ |
-| **Human Domainome 1.0** | Via FireProtDB 2.0 (2025-09-22) | 22,878 in-cell abundance DOMAINOME_DDG substitutions | https://doi.org/10.5281/zenodo.11043642 |
-| **SIFTS** | PDBe-KB chain mappings | Initial PDB-to-UniProt mapping prior to BLOSUM62 >=0.90 verification | https://www.ebi.ac.uk/pdbe/docs/sifts/ |
-| **UniProtKB** | Canonical sequences and features | Residue alignment and ACT_SITE / METAL / BINDING annotations | https://www.uniprot.org/ |
-| **RCSB PDB** | X-ray entries and assemblies | C-alpha B-factors (106/157 domains) and monomeric vs multi-chain assemblies | https://www.rcsb.org/ |
-| **ConSurf-DB** | Precomputed conservation rates | Per-site evolutionary rates (155/157 domains; 97.5% mapped) | https://consurfdb.tau.ac.il/ |
+| **mdCATH** | Hugging Face `main` (CATH 4.2.0 S20: 5,398 domains; 320–450 K × 5 NVT replicates) | 5,398-domain whole-library ICC/heteroscedasticity and 320–379 K/320–450 K scaling analyses; 185 domains retrieved for the labeled benchmark subset | https://huggingface.co/datasets/compsciencelab/mdCATH ; https://doi.org/10.57967/hf/5055 |
+| **CATH** | v4.2.0 | Domain boundaries and fold-class stratification across 5,398 domains | https://www.cathdb.info/ |
+| **ATLAS** | CHARMM36m 300 K NPT, 81 chains, 3 × 100 ns replicates | 81 full-length chains (14,963 residues) for single-temperature ICC, Pareto, and cross-force-field analyses | https://doi.org/10.1093/nar/gkad1084 |
+| **MISATO** | AMBER ff14SB + GAFF2, 300 K holo complexes, 10 ns production | 350 explicit-solvent holo complexes (124,849 residues) for holo and buried-core analyses | https://doi.org/10.1038/s43588-024-00627-2 ; Zenodo 7711953 |
+| **MegaScale** | cDNA display proteolysis ΔΔG dataset (Tsuboyama et al. 2023) | Experimental stability labels in matched cohorts | https://doi.org/10.1038/s41586-023-06328-6 |
+| **ProteinGym** | Deep mutational scanning assays (Activity/Binding and Abundance endpoints) | Experimental function/abundance labels; MegaScale-overlapping assays excluded from the union | https://doi.org/10.52202/075280-2810 |
+| **FireProtDB 2.0** | Release 2025-09-22 | Manually curated calorimetry ΔΔG and ΔTm labels | https://loschmidt.chemi.muni.cz/fireprotdb/ |
+| **ProThermDB** | Via FireProtDB 2.0 (2025-09-22) | In-vitro stability labels | https://web.iitm.ac.in/bioinfo2/prothermdb/ |
+| **AlphaFold DB v6** | Precomputed per-residue pLDDT lookup | Static confidence baseline and coverage audit (120,866/128,918 residues populated; 93.75%) | https://alphafold.ebi.ac.uk/ |
+| **SIFTS** | PDBe-KB chain mappings | PDB-to-UniProt mapping cross-check | https://www.ebi.ac.uk/pdbe/docs/sifts/ |
+| **UniProtKB** | Canonical sequences and site annotations | Residue alignment and ACT_SITE / METAL / BINDING annotations | https://www.uniprot.org/ |
+| **RCSB PDB** | Experimental structures and assemblies | Structure context and chain/ligand parsing | https://www.rcsb.org/ |
+| **MMseqs2** | 30% sequence-identity clustering | Cluster assignments used for all bootstrap, permutation, and nested-CV splits | https://github.com/soedinglab/MMseqs2 |
+| **Foldseek** | 3Di structural alphabet | SaProt 3Di encoding | https://github.com/steineggerlab/foldseek |
 
 ## Pretrained model checkpoints
 
-- **ESM-2**: `esm2_t12_35M` and `esm2_t33_650M_UR50D` (FP32; BF16 excluded due to entropy drift) - https://github.com/facebookresearch/esm
-- **ProteinMPNN**: `v_48_020` (`num_edges=48`, 21-token alphabet) - https://github.com/dauparas/ProteinMPNN
-- **SeqDance / ESMDance**: pretrained weights from https://huggingface.co/ChaoHou/SeqDance ; inference code installed separately from https://github.com/ShenLab/SeqDance
+- **ESM-2 650M**: `esm2_t33_650M_UR50D` (FP32/FP16 masked-marginal scoring) - https://github.com/facebookresearch/esm
+- **ProteinMPNN**: `v_48_020` (`num_edges=48`, 21-token alphabet; backbone-only scoring) - https://github.com/dauparas/ProteinMPNN
+- **ThermoMPNN**: MegaScale-trained stability predictor - https://github.com/Kuhlman-Lab/ThermoMPNN
+- **SaProt 650M**: `SaProt_650M_AF2` structure-aware pLM - https://github.com/westlake-repl/SaProt
 
 ## Expected local layout
 
 ```text
 data/
 ├── MANIFEST.md
+├── structures/2lfeA00.pdb    # small example structure for the Fig. 1a1 PyMOL panel
 ├── raw/                      # git-ignored
-│   ├── fp_mutations.tsv      # ~322 MB, FireProtDB 2.0 (2025-09-22)
-│   ├── fp_sequences.tsv      # ~162 MB, FireProtDB 2.0
-│   ├── mdcath_meta/          # ~27 MB, mdCATH index and CATH 4.2.0 metadata
-│   ├── sifts/                # ~2.4 MB, SIFTS tables
-│   └── seqdance/             # ~281 MB, SeqDance/ESMDance weights
+│   ├── fp_mutations.tsv      # FireProtDB 2.0 (2025-09-22)
+│   ├── mdcath_meta/          # mdCATH index and CATH 4.2.0 metadata
+│   ├── sifts/                # SIFTS tables
+│   └── ...
 └── processed/                # git-ignored, generated by code/
-    ├── allrmsf/              # ~104 MB
-    ├── dssp/                 # ~64 MB
-    ├── domains*/             # ~33 MB
-    └── consurf/              # ~1 MB
+    ├── allrmsf/              # mdCATH RMSF arrays
+    ├── domains*/             # extracted domains
+    └── ...
 ```
 
 ## Re-download
 
-To verify statistical tests and figures without re-downloading upstream databases, use the derived tables in `results/` and `figures/` (see `REPRODUCE.md`). To rebuild `data/` from scratch: download FireProtDB 2.0 (2025-09-22), SIFTS and CATH v4.2.0 into `data/raw/`; run the mdCATH HTTP Range retrieval scripts; run the UniProtKB / RCSB PDB / ConSurf-DB annotation scripts; download ESM-2, ProteinMPNN `v_48_020`, and SeqDance/ESMDance checkpoints from their upstream repositories. Checksums of tracked files are in `../FILE_MANIFEST.tsv`.
+To reproduce the figures and summary results without re-downloading upstream data, use the committed tables in `results/ncs_v7/` and follow `REPRODUCE.md` §1. To rebuild `data/v6/` from scratch, download the upstream datasets listed above and follow the pipeline order in `REPRODUCE.md` §2. Raw trajectories are available from mdCATH (Hugging Face DOI 10.57967/hf/5055), ATLAS, and MISATO; experimental benchmarks are available from MegaScale, FireProtDB 2.0, ProThermDB, and ProteinGym. Checksums of tracked files are in `../FILE_MANIFEST.tsv`.

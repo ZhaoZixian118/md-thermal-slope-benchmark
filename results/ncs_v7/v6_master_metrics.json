@@ -1,0 +1,32 @@
+{
+  "seed": 20261219,
+  "n_boot": 200,
+  "n_perm": 200,
+  "tost_margin": 0.03,
+  "n_total_rows": 25488,
+  "n_unique_proteins": 161,
+  "n_unique_clusters_30pct": 124,
+  "output_row_counts": {
+    "test_a_global_pareto": 153,
+    "test_a_pairwise_stats": 213,
+    "test_b_cross_forcefield_paired": 8,
+    "test_b_ff_rmsf_agreement": 3,
+    "test_c_holo_and_core_orthogonal": 17,
+    "test_d_nested_cv_fusion_and_triage": 66
+  },
+  "status": "PASS",
+  "day7_stoploss_verdict": {
+    "n_pure_wetlab_proteins": 161,
+    "n_proteingym_proteins": 69,
+    "n_cross_forcefield_proteins": 19,
+    "n_cross_forcefield_assay_entries": 20,
+    "n_true_holo_proteins": 62,
+    "thresholds": {
+      "pure_wetlab_proteins": 120,
+      "proteingym_proteins": 50,
+      "cross_forcefield_proteins": 30
+    },
+    "plan": "PLAN_B",
+    "note": "coverage counts from analyzed df; cross-FF counts proteins with >=2 non-null MD RMSF columns (unique UniProt IDs)"
+  }
+}

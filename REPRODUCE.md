@@ -1,91 +1,123 @@
 # REPRODUCE — MeltSlope-Dyn
 
-> 目标：**不看对话历史**，只按本文件就能从公开数据重跑出论文里的每一个数字。
-> 环境：Python 3.13；numpy 2.4.6；scipy 1.17.1；h5py 3.16.0；Biopython；matplotlib 3.10.9。**全程 CPU，无需 GPU。**
+This document describes how to regenerate the 12 figures and the main derived result tables from the files in this repository. It uses repository-relative paths only.
 
-## 0. 外部数据（需自行下载，不在仓库内）
+Environment: Python 3.13; NumPy 2.4.6; SciPy 1.17.1; h5py 3.16.0; Biopython; pandas; Matplotlib; Pillow. Core statistical and figure reproduction runs on CPU. Model-scoring stages (ThermoMPNN, SaProt, ESM-2, ProteinMPNN) were run separately with GPU inference and are not required to regenerate figures from the committed derived tables.
 
-| 数据 | 地址 | 落到哪 |
+## 0. External data (not redistributed in this repository)
+
+| Dataset / model | Version / scope | Access |
 |---|---|---|
-| mdCATH 域索引 | `https://huggingface.co/api/datasets/compsciencelab/mdCATH/tree/main/data`（由脚本分页拉取） | `data/raw/mdcath_meta/mdcath_domain_index.csv` |
-| mdCATH 每个域的 HDF5 | `https://huggingface.co/datasets/compsciencelab/mdCATH/resolve/main/data/mdcath_dataset_<DOM>.h5`（**用 HTTP Range 只读，不整包下载**） | `data/processed/domains*/` |
-| SIFTS PDB↔UniProt | `https://ftp.ebi.ac.uk/pub/databases/msd/sifts/flatfiles/tsv/pdb_chain_uniprot.tsv.gz` | `data/sifts/`（共享只读） |
-| SIFTS CATH↔UniProt | `https://ftp.ebi.ac.uk/pub/databases/msd/sifts/flatfiles/csv/pdb_chain_cath_uniprot.csv.gz` | `data/raw/sifts/` |
-| UniProt canonical 序列 | `https://rest.uniprot.org/uniprotkb/search?query=accession:(...)&format=fasta` | `data/raw/uniprot_canonical.fasta` |
-| FireProtDB 2.0 dump | `https://loschmidt.chemi.muni.cz/static/fireprotdb/fireprotdb_dump_2025_09_22.zip` | 共享只读 `data/fireprotdb_dump_2025_09_22/extracted/` |
+| mdCATH | CATH 4.2.0 S20 domains; 5,398 domains; 320–450 K × 5 NVT replicates; 5,398-domain ICC summaries and 185 retrieved domains in the benchmark | https://huggingface.co/datasets/compsciencelab/mdCATH ; DOI 10.57967/hf/5055 ; CATH v4.2.0 at https://www.cathdb.info/ |
+| ATLAS | CHARMM36m, 300 K NPT, 81 full-length chains, 3 × 100 ns replicates | Vander Meersche et al. 2024, DOI 10.1093/nar/gkad1084 |
+| MISATO | AMBER ff14SB/GAFF2, 300 K holo complexes, 350 complexes in the benchmark; 10 ns production RMSF | Siebenmorgen et al. 2024, DOI 10.1038/s43588-024-00627-2 ; Zenodo 7711953 / Hugging Face `StructureCloud/MISATO_MD` |
+| MegaScale | cDNA display proteolysis ΔΔG | Tsuboyama et al. 2023, DOI 10.1038/s41586-023-06328-6 |
+| ProteinGym | Deep mutational scanning assays (Activity/Binding, Abundance) | Notin et al. 2023, DOI 10.52202/075280-2810 |
+| FireProtDB 2.0 | Release 2025-09-22; manually curated ΔΔG and ΔTm | https://loschmidt.chemi.muni.cz/fireprotdb/ |
+| ProThermDB | Accessed through FireProtDB 2.0 | https://web.iitm.ac.in/bioinfo2/prothermdb/ |
+| AlphaFold DB v6 | Precomputed pLDDT lookup for residue coverage | https://alphafold.ebi.ac.uk/ |
+| SIFTS / UniProtKB / RCSB PDB | Chain mapping, canonical sequences, structures | https://www.ebi.ac.uk/pdbe/docs/sifts/ ; https://www.uniprot.org/ ; https://www.rcsb.org/ |
+| ESM-2 650M | `esm2_t33_650M_UR50D` | https://github.com/facebookresearch/esm |
+| ProteinMPNN | `v_48_020` | https://github.com/dauparas/ProteinMPNN |
+| ThermoMPNN | Transfer-learning stability predictor | https://github.com/Kuhlman-Lab/ThermoMPNN |
+| SaProt 650M | `SaProt_650M_AF2` (requires Foldseek 3Di encoding) | https://github.com/westlake-repl/SaProt ; https://github.com/steineggerlab/foldseek |
+| MMseqs2 | 30% sequence-identity clustering | https://github.com/soedinglab/MMseqs2 |
 
-## 1. 按顺序执行
+See `data/MANIFEST.md` and `DATA_LICENSES.md` for upstream terms. The repository contains the derived tables required to regenerate all figures; raw trajectories and model weights are excluded.
 
-| 步骤 | 命令 | 产出 | 耗时 |
-|---|---|---|---|
-| 1 | `python3 -I code/00_fetch_mdcath_index.py data/raw/mdcath_meta/mdcath_domain_index.csv` | 5,398 域索引 | <1 min |
-| 2 | `python3 -I code/01_build_fp_mutations.py data/raw/fp_mutations.tsv` | 4,298,090 条替换 | ~10 min |
-| 3 | `python3 -I code/02_intersect_fp_mdcath.py` | `results/intersect_fp_mdcath.tsv`（180 蛋白） | ~2 min |
-| 4 | `python3 -I code/03_count_candidate_domains.py` | `results/candidate_domains.tsv`（185 域） | ~2 min |
-| 5 | `python3 -I code/04_fetch_domain_data.py results/candidate_domains.tsv 20` | `data/processed/domains/`（三温度） | **~5 min** |
-| 6 | `python3 -I code/17_fetch_all_temps.py` | `data/processed/domains5/`（五温度） | ~60 min（HF 限流时更久） |
-| 7 | `python3 -I code/06_map_domain_residues.py` | `results/domain_residue_map.tsv` | ~3 min |
-| 8 | `python3 -I code/39_fix_mapping.py` | `results/domain_assignment_fixed.tsv`（157 域） | ~5 min |
-| 9 | `python3 -I code/12_build_labels.py` | `data/raw/fp_labels.tsv` | ~10 min |
-| 10 | `python3 -I code/08_residue_slopes.py` | `results/residue_slopes.tsv` | ~1 min |
-| 11 | `python3 -I code/38_final_analysis.py` | `results/final_analysis.json`（**主结果**） | ~15 min（10,000 次置换） |
-| 12 | `python3 -I code/40_reliability_retained.py` | `results/reliability_retained*.tsv`、`figures/fig1_icc_source.csv` | ~5 min |
-| 13 | `python3 -I code/45_label_counts.py` | `results/label_counts.tsv`（**Table S0 的来源**） | <1 min |
-| 14 | `python3 -I code/20_slope_vs_rmsf_by_temp.py` | `figures/fig2_slope_vs_rmsf_source.csv` | ~3 min |
-| 15 | `python3 -I code/31_difference_formula_check.py` | `results/difference_formula_check.tsv` | ~3 min |
-| 16 | `python3 -I code/33_out_of_sample_check.py` | `results/out_of_sample_formula.tsv` | ~3 min |
-| 17 | `python3 -I code/23_partial_and_r2.py`、`code/24_collinearity_check.py` | `results/partial_correlations.tsv`、`results/collinearity.tsv` | ~2 min |
-| 18 | `python3 -I code/29_mde.py`、`code/28_sensitivity_R1_R4.py` | `results/mde.tsv`、`results/sensitivity_R1_R4.tsv` | ~3 min |
-| 19 | `python3 -I code/32_fig1_data.py`（可选，40 已覆盖）→ `python3 -I code/34_make_figures.py` | `figures/*.pdf`、`*.png` | ~1 min |
+## 1. Regenerate the 12 figures from committed derived tables (no raw data needed)
 
-**总耗时约 1.5–2 小时**（第 6 步受 HuggingFace 限流影响最大）。
-
-## 2. 每张表/每个图的来源
-
-| 论文中的东西 | 由哪一步生成 |
-|---|---|
-| Table S0（纳入漏斗） | 步骤 1–13；计数汇总在 `results/label_counts.tsv` |
-| Table 1 A（可重复性） | 步骤 12 |
-| Table 1 B/C/D（主终点、配对检验、各特征判别力） | 步骤 11 |
-| Table 1 E（信息含量） | 步骤 14–17 |
-| Table 1 F（采样预算） | 步骤 12 |
-| 图件（Fig. 1–10、Fig. S1–S5） | 见 `figures/`；绘图输入在 `results/figure_data/` 与 `figures/*_source.csv`。部分图由 `code/` 中的分析脚本加派生表生成，合成排版见各图文件名。 |
-| 新颖性检索（Table S1） | `code/25_novelty_search.py`、`code/27_funnel_final.py`（需联网，约 5 min） |
-
-
-## 2bis. 最终稿图件清单（v1.3.0）
-
-| 论文位置（NC / ACS） | 文件 | 生成脚本 |
-|---|---|---|
-| Fig. 1 / Fig. 1 | `figures/fig1_concept.pdf` | `code/121_fig1_hero_v4.py`（示意图雏形 `code/99_fig1_concept.py`） |
-| Fig. 2 / Fig. 2 | `figures/fig9_plm_objective_mismatch.pdf` | `code/106_fig9_plm.py` / `code/126_fig8_plm_fusion_final.py` |
-| Fig. 3 / Fig. 3 | `figures/fig8_cross_pool_loo.pdf` | `code/108_fig8_cross_pool_v4.py` |
-| Fig. 4 / Fig. 4 | `figures/fig9_physical_boundaries.pdf` | `code/130_fig9_physical_boundaries_v4.py` |
-| Fig. 5 / Fig. 5 | `figures/fig10_pareto_sop.pdf` | `code/127_fig10_pareto_sop_v4_1.py` |
-| Fig. 6 / Fig. 6 | `figures/fig2_phase_diagram.pdf` | `code/129_fig2_phase_diagram_v4.py` |
-| — / Fig. 7（NC SI Fig. S6） | `figures/fig2_structure_slope.pdf` | `code/94_structure_figure_v2.py` / `code/122_fig2_structure_final.py` |
-| Fig. 7 / Fig. 8 | `figures/fig3_encoding.pdf` | `code/123_fig3_encoding_v4.py` |
-| Fig. 8 / Fig. 9 | `figures/fig5_heteroscedasticity_scalings.pdf` | `code/124_fig5_hetero_final.py` |
-| Fig. 9 / Fig. 10 | `figures/fig06_07_sampling_limits_rebuild.pdf` | `code/125_fig6_7_sampling_v4.py` |
-| Fig. S1 / Fig. S1 | `figures/fig1_reliability.pdf` | `code/34_make_figures.py` |
-| Fig. S2 / Fig. S2 | `figures/fig10_per_protein_heatmap.pdf` | `code/107_fig10_heatmap.py` |
-| Fig. S3 / Fig. S3 | `figures/figS1_second_observable.pdf` | `code/34_make_figures.py` |
-| Fig. S4 / Fig. S4 | `figures/figS4_buried_controls.pdf` | `code/115_figS4_buried_controls.py` |
-| Fig. S5 / Fig. S5 | `figures/fig0_workflow.pdf` | `code/34_make_figures.py` |
-
-> Note: the SeqDance/ESMDance inference wrapper is not redistributed because the upstream source is GPL-3.0. The derived per-residue scores used by all analyses are committed as `results/seqdance_raw.tsv` and `results/esmdance_raw.tsv`; re-running the upstream model is optional and requires installing it separately.
-
-## 3. 已知的不可复现项
-
-| 项 | 原因 |
-|---|---|
-| 引文核验记录（本仓库不单独保存） | 依赖 Crossref/PubMed 当时的返回，可能随时间变化 |
-| 步骤 6 的耗时 | 受 HuggingFace 限流影响，与本机网络有关 |
-
-## 4. 校验
+All figure scripts read tables from `results/ncs_v7/` and write PDF + 300-dpi PNG files to `figures/`. Default paths are repository-relative. To write test outputs elsewhere, set `MELTSLOPE_OUT_DIR=/path/to/out` or pass `--out-dir`.
 
 ```bash
-sha256sum results/*.tsv figures/*_source.csv > SHA256SUMS.txt
+# Main figures
+python3 code/make_fig1_hero_workflow.py
+python3 code/make_fig2_pareto_leaderboard.py
+python3 code/make_fig3_context_niches.py
+python3 code/make_fig4_nested_cv_routing.py
+python3 code/make_fig5_law1_reliability.py
+python3 code/make_fig6_law3_eb_moderation.py
+
+# Extended Data figures
+python3 code/v71_ncs_ed_figs_1_3.py
+python3 code/v71_ncs_ed_figs_4_6.py
 ```
 
-当前关键产物的哈希见 `FILE_MANIFEST.tsv`。
+Figure map:
+
+| Figure | Output file | Script | Principal input tables in `results/ncs_v7/` |
+|---|---|---|---|
+| Main Fig. 1 | `figures/fig_ncs_1.pdf/.png` | `code/make_fig1_hero_workflow.py` | `mdcath_5398_icc_summary.tsv`, `mdcath_5398_eb_scaling.tsv`, `atlas_domain_icc.tsv`, `atlas_features.tsv`, `ncs_cross_atlas_scaling_generalization.json`, `panel_a1_pymol.png` |
+| Main Fig. 2 | `figures/fig_ncs_2.pdf/.png` | `code/make_fig2_pareto_leaderboard.py` | `test_a_global_pareto.tsv` |
+| Main Fig. 3 | `figures/fig_ncs_3.pdf/.png` | `code/make_fig3_context_niches.py` | `test_b_ncs_dedup_summary.tsv`, `test_c_ncs_full_covariates.tsv` |
+| Main Fig. 4 | `figures/fig_ncs_4.pdf/.png` | `code/make_fig4_nested_cv_routing.py` | `test_d_ncs_true_nested_cv.tsv`, `ncs_compute_cost_ledger.tsv` |
+| Main Fig. 5 | `figures/fig_ncs_5.pdf/.png` | `code/make_fig5_law1_reliability.py` | `mdcath_5398_icc_summary.tsv`, `atlas_domain_icc.tsv`, `ncs_cross_atlas_scaling_generalization.json` |
+| Main Fig. 6 | `figures/fig_ncs_6.pdf/.png` | `code/make_fig6_law3_eb_moderation.py` | `mdcath_5398_eb_scaling.tsv`, `ncs_cross_atlas_scaling_generalization.tsv/.json` |
+| Extended Data Fig. 1 | `figures/ed_fig_ncs_1.pdf/.png` | `code/v71_ncs_ed_figs_1_3.py` | `test_a_global_pareto.tsv`, `v6_cohort_summary.json`, `v6_master_metrics.json`, `exp_labels_summary_v6.json` |
+| Extended Data Fig. 2 | `figures/ed_fig_ncs_2.pdf/.png` | `code/v71_ncs_ed_figs_1_3.py` | `test_a_global_pareto.tsv` |
+| Extended Data Fig. 3 | `figures/ed_fig_ncs_3.pdf/.png` | `code/v71_ncs_ed_figs_4_6.py` | `test_b_ncs_dedup_summary.tsv`, `plddt_fill_audit.json` |
+| Extended Data Fig. 4 | `figures/ed_fig_ncs_4.pdf/.png` | `code/v71_ncs_ed_figs_4_6.py` | `test_d_ncs_fold_audit.tsv`, `ncs_compute_cost_ledger.tsv` |
+| Extended Data Fig. 5 | `figures/ed_fig_ncs_5.pdf/.png` | `code/v71_ncs_ed_figs_4_6.py` | `test_a_global_pareto.tsv`, `test_b_cross_forcefield_per_protein.tsv`, `figures/legacy_sources/fig06_07_sampling_limits_rebuild.pdf` |
+| Extended Data Fig. 6 | `figures/ed_fig_ncs_6.pdf/.png` | `code/v71_ncs_ed_figs_1_3.py` | `ncs_cross_atlas_scaling_generalization.json`, `figures/legacy_sources/fig3_encoding.pdf` |
+
+`figures/legacy_sources/` keeps the two earlier source PDFs used only for cropped panels in Extended Data Figs. 5 and 6. The PyMOL source composite for Main Fig. 1a1 can be regenerated with:
+
+```bash
+pymol -cq code/render_panel_a1_2lfeA00.pml -- data/structures/2lfeA00.pdb results/ncs_v7/panel_a1_pymol.png
+```
+
+## 2. Rebuild the derived tables from upstream data
+
+Raw downloads and intermediate structures are not committed. The scripts below are the analysis pipeline; each accepts `--help` and uses paths under `data/` and `results/` relative to the repository root.
+
+### 2.1 Cohort manifest and cross-atlas pairing
+
+| Step | Script | Output |
+|---|---|---|
+| 1 | `code/181_build_v6_cohort_manifest.py --pairs-tsv <overlap_pairs_verified.tsv> --out-dir data/v6 --fp-mutations-tsv data/raw/fp_mutations.tsv --cluster-backend mmseqs` | `data/v6/v6_cohort_manifest.tsv`, `v6_cohort_clusters_30pct.tsv`, `v6_cross_ff_pairs.tsv`, `v6_holo_targets.tsv`, `v6_cohort_summary.json` |
+| 2 | `code/182_fetch_atlas_features.py --overlap-tsv <overlap_pairs_verified.tsv> --out-dir data/v6 --exp-seqs-tsv data/v6/exp_wt_sequences.tsv` | `atlas_features.tsv`, `atlas_domain_icc.tsv`, `atlas_exp_residue_map.tsv` |
+| 3 | `code/183_fetch_misato_holo_features.py` or `code/183b_fetch_misato_holo_features_hf.py` | `data/v6/misato_holo_features.tsv` |
+| 4 | `code/183e_fetch_mdcath_missing_domains.py` / `code/183g_build_mdcath_features_local.py` | `data/v6/mdcath_features_v6.tsv`, `mdcath_domain_icc_v6.tsv` |
+
+### 2.2 Experimental labels and residue alignment
+
+| Step | Script | Output |
+|---|---|---|
+| 5 | `code/184_prepare_exp_labels_v6.py` (optionally `--self-test` first) | unified MegaScale, ProteinGym, and FireProtDB site labels under `data/v6/` |
+| 6 | `code/184a_finalize_v6_labels_phase1.py` | Phase-1 label tables and exclusion flags |
+| 7 | `code/184b_align_md_to_exp_v6.py` | `data/v6/v6_unified_md_exp_sites.parquet` and residue-alignment audit |
+
+### 2.3 Modern baselines and structure preparation
+
+| Step | Script | Output |
+|---|---|---|
+| 8 | `code/185a_prepare_singleframe_pdbs.py`, `code/185c_prepare_analysis_pdbs.py`, `code/185d_verify_foldseek_alignment.py` | analysis-ready single-frame PDBs and alignment audit |
+| 9 | `code/185_run_modern_baselines_v6.py --manifest data/v6/v6_manifest_for_185.tsv --out-dir results/v6_baselines --stages all` | `results/v6_baselines/` stage tables (RSA, pLDDT, ProteinMPNN, ThermoMPNN, ESM-2, SaProt) and timings |
+| 10 | `code/185b_fill_plddt_fallback.py` | AFDB v6 pLDDT coverage audit (`results/v6_baselines/plddt_fill_audit.json`) |
+| 11 | `code/186a_prepare_v6_tables.py` | `results/v6_tables/exp_site_labels_v6.tsv`, `modern_baselines_v6.tsv` |
+
+### 2.4 Statistics and NCS table generation
+
+| Step | Script | Output |
+|---|---|---|
+| 12 | `code/186_analyze_v6_benchmarks.py --data-dir results/v6_tables --out-dir results/v6_stats` | global Pareto, paired tests, cross-force-field, and nested-CV summaries |
+| 13 | `code/186b_ncs_statistical_upgrades.py --repo-root .` | `test_b_ncs_dedup_summary.tsv`, `test_c_ncs_full_covariates.tsv`, audit JSON |
+| 14 | `code/186c_true_nested_cv_and_compute_ledger.py --data-dir results/v6_tables --out-dir results/v6_stats` | `test_d_ncs_true_nested_cv.tsv`, `test_d_ncs_fold_audit.tsv`, `ncs_compute_cost_ledger.tsv` |
+| 15 | `code/186d_cross_atlas_scaling_generalization.py --data-dir data/v6 --out-dir results/v6_stats` | `ncs_cross_atlas_scaling_generalization.tsv/.json`, `mdcath_5398_icc_summary.tsv`, `mdcath_5398_eb_scaling.tsv` |
+| 16 | `code/186a_prepare_v6_tables_ncs.py --mode all` | NCS main/Extended Data tables and LaTeX macros |
+
+The committed `results/ncs_v7/` directory is the frozen output of this pipeline used for the 12-figure analysis. Large per-residue/per-site products are gzip-compressed; decompress with `gunzip -k <file>.gz` before use.
+
+## 3. Committed derived table inventory (`results/ncs_v7/`)
+
+- **Cohort and curation:** `v6_cohort_manifest.tsv`, `v6_cohort_clusters_30pct.tsv`, `v6_cohort_summary.json`, `v6_dedup_audit.json`, `exp_labels_summary_v6.json`, `exp_protein_summary_v6.tsv`.
+- **Features and scaling:** `atlas_features.tsv`, `atlas_domain_icc.tsv`, `mdcath_domain_icc_v6.tsv`, `mdcath_5398_icc_summary.tsv`, `mdcath_5398_eb_scaling.tsv`, `ncs_cross_atlas_scaling_generalization.tsv/.json`, `mdcath_features_v6.tsv.gz`, `misato_holo_features.tsv.gz`.
+- **Predictions and labels:** `exp_site_labels_v6.tsv.gz`, `modern_baselines_v6.tsv.gz`.
+- **Statistical outputs:** `test_a_global_pareto.tsv`, `test_a_pairwise_stats.tsv`, `test_b_ncs_dedup_summary.tsv`, `test_b_cross_forcefield_per_protein.tsv`, `test_b_cross_forcefield_paired.tsv`, `test_b_ff_rmsf_agreement.tsv`, `test_c_ncs_full_covariates.tsv`, `test_c_holo_and_core_orthogonal.tsv`, `test_d_ncs_true_nested_cv.tsv`, `test_d_ncs_fold_audit.tsv`, `test_d_nested_cv_fusion_and_triage.tsv`, `ncs_compute_cost_ledger.tsv/.json`, `plddt_fill_audit.json`, `v6_master_metrics.json`, `v6_master_summary.json`, decision-rule JSON files.
+- **Figure assets:** `panel_a1_pymol.png`, `full_library_summary.tsv`.
+
+## 4. Checks
+
+- Figure scripts print text-overlap and canvas-clipping counts; the committed run has 0 overlaps and 0 clipping events for all 12 figures.
+- Every figure PDF/PNG in `figures/` should be reproducible from the files in `results/ncs_v7/` and `figures/legacy_sources/`.
+- File checksums and byte sizes for all tracked files are in `FILE_MANIFEST.tsv`.

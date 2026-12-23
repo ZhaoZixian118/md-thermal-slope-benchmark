@@ -1,0 +1,95 @@
+{
+  "input_pairs_tsv": "overlap_probe_out_with_fp_hf/overlap_pairs_verified.tsv",
+  "input_sha256": "a227045f1329506d4b300c16b8c9f922669b0587c333acfe248d814bcd550933",
+  "qc_params": {
+    "min_md_len": 40,
+    "min_aln_len": 40,
+    "min_identity": 0.95,
+    "min_cov_short": 0.8,
+    "min_fp_sites": 10
+  },
+  "raw_rows": 8433,
+  "dropped_qc_rows_incl_peptides": 880,
+  "canonical_pairs_total": 883,
+  "unique_prot_keys_total": 726,
+  "cross_ff_unique_prot_keys": 128,
+  "cross_ff_atlas_mdcath": 30,
+  "cross_ff_atlas_misato": 25,
+  "cross_ff_mdcath_misato": 87,
+  "cross_ff_triple_atlas": 7,
+  "cross_ff_any_pair_prot_keys": 128,
+  "by_atlas": {
+    "MISATO": {
+      "canonical_pairs": 413
+    },
+    "mdCATH": {
+      "canonical_pairs": 374
+    },
+    "ATLAS": {
+      "canonical_pairs": 96
+    }
+  },
+  "by_tier": {
+    "TIER1_PRIMARY_CORE": {
+      "canonical_pairs": 488,
+      "unique_prot_keys": 331,
+      "unique_exp_uids": 349,
+      "passes_fp_density_pairs": 352
+    },
+    "TIER2_MISATO_HOLO_GT150": {
+      "canonical_pairs": 141,
+      "unique_prot_keys": 141,
+      "unique_exp_uids": 141,
+      "passes_fp_density_pairs": 65
+    },
+    "TIER3_EXTENDED_FIREPROTDB": {
+      "canonical_pairs": 254,
+      "unique_prot_keys": 254,
+      "unique_exp_uids": 254,
+      "passes_fp_density_pairs": 138
+    }
+  },
+  "atlases_present": [
+    "ATLAS",
+    "MISATO",
+    "mdCATH"
+  ],
+  "union_nr95_proteins": 782,
+  "gt150_or_true_holo_nr95": 664,
+  "cross_ff_paired_nr95": 47,
+  "probe_scorecard_verdict": "GO",
+  "probe_scorecard_file": "overlap_probe_out_with_fp_hf/overlap_summary.json",
+  "clean_unique_prot_keys": 726,
+  "clean_cross_ff_prot_keys": 128,
+  "n_30pct_clusters": 545,
+  "clustering": {
+    "backend": "mmseqs",
+    "mmseqs_bin": "mmseqs",
+    "min_seq_id": 0.3,
+    "coverage": 0.8,
+    "cov_mode": 0,
+    "n_sequences": 726,
+    "n_clusters": 545,
+    "backend_requested": "auto",
+    "backend_used": "mmseqs",
+    "sequence_sources": {
+      "fireprotdb_fasta_available": true,
+      "fireprotdb_sequences": 2751,
+      "proteingym_sequences": 217,
+      "megascale_sequences": 123,
+      "mapped_prot_keys": 726,
+      "missing_prot_keys": []
+    }
+  },
+  "outputs": {
+    "manifest": "data/v6/v6_cohort_manifest.tsv",
+    "manifest_compat": "data/v6/cohort_v6_manifest.tsv",
+    "clusters_30pct": "data/v6/v6_cohort_clusters_30pct.tsv",
+    "cross_ff_pairs": "data/v6/v6_cross_ff_pairs.tsv",
+    "holo_targets": "data/v6/v6_holo_targets.tsv"
+  },
+  "manifest_sha256": "5cb45293977cf99c860f8d078f4dac929a4b7a32584578075ee591bce5431c9a",
+  "clusters_30pct_sha256": "9592074390706435cfbe954b3ec2cdbfe39b091c7f88662ac06e7a9fe52c8aa2",
+  "cross_ff_pairs_sha256": "9546a47438fd2d8ec3d74fd8bfc5ced4292415b701a58ff9148e40357fdc5b6c",
+  "holo_targets_sha256": "c33cd91232617d0d036d3a17e137e7ae5dfe22ee26af95f085b7f928e292be23"
+}

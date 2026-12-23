@@ -1,0 +1,1102 @@
+{
+  "ATLAS__FireProtDB_ddG__Stability": {
+    "stage1_features": [
+      "rank_rsa",
+      "rank_proteinmpnn_bb",
+      "rank_saprot",
+      "rank_esm2_650m",
+      "rank_thermompnn"
+    ],
+    "stage1_mean_weights": [
+      0.0467,
+      0.0492,
+      0.1336,
+      0.1323,
+      0.6381
+    ],
+    "stage2_features": [
+      "rank_rsa",
+      "rank_proteinmpnn_bb",
+      "rank_saprot",
+      "rank_esm2_650m",
+      "rank_thermompnn",
+      "rank_rmsf_atlas_300k_npt"
+    ],
+    "stage2_mean_weights": [
+      0.0457,
+      0.0098,
+      0.0904,
+      0.1816,
+      0.5856,
+      0.0869
+    ],
+    "stage2_sd_weights": [
+      0.0619,
+      0.008,
+      0.0985,
+      0.1901,
+      0.3385,
+      0.0712
+    ],
+    "triage_curve": [
+      {
+        "atlas": "ATLAS",
+        "benchmark": "FireProtDB_ddG",
+        "assay_group": "Stability",
+        "model_name": "TwoStage_Triage_10pct_MD",
+        "outer_folds": 5,
+        "n_clusters": 5,
+        "oof_mean_rho": 0.39694101087663036,
+        "oof_rho_ci_lo": -0.13460245433865917,
+        "oof_rho_ci_hi": 0.7452199888733063,
+        "oof_auroc_midpoint": 0.7864292022372682,
+        "oof_auroc_tieaware": 0.7864292022372682,
+        "delta_rho_vs_static_ai": -0.010156382036504152,
+        "delta_rho_ci_lo": -0.030469146109512457,
+        "delta_rho_ci_hi": 0.0,
+        "boot_p_vs_static_ai": 0.6699330066993301,
+        "escalation_rate": 0.2,
+        "compute_saving_vs_all_md": 0.8
+      },
+      {
+        "atlas": "ATLAS",
+        "benchmark": "FireProtDB_ddG",
+        "assay_group": "Stability",
+        "model_name": "TwoStage_Triage_15pct_MD",
+        "outer_folds": 5,
+        "n_clusters": 5,
+        "oof_mean_rho": 0.39694101087663036,
+        "oof_rho_ci_lo": -0.13460245433865917,
+        "oof_rho_ci_hi": 0.7563736605309013,
+        "oof_auroc_midpoint": 0.7864292022372682,
+        "oof_auroc_tieaware": 0.7864292022372682,
+        "delta_rho_vs_static_ai": -0.010156382036504152,
+        "delta_rho_ci_lo": -0.030469146109512457,
+        "delta_rho_ci_hi": 0.0,
+        "boot_p_vs_static_ai": 0.662933706629337,
+        "escalation_rate": 0.2,
+        "compute_saving_vs_all_md": 0.8
+      },
+      {
+        "atlas": "ATLAS",
+        "benchmark": "FireProtDB_ddG",
+        "assay_group": "Stability",
+        "model_name": "TwoStage_Triage_25pct_MD",
+        "outer_folds": 5,
+        "n_clusters": 5,
+        "oof_mean_rho": 0.39694101087663036,
+        "oof_rho_ci_lo": -0.13480350638872904,
+        "oof_rho_ci_hi": 0.7452199888733063,
+        "oof_auroc_midpoint": 0.7864292022372682,
+        "oof_auroc_tieaware": 0.7864292022372682,
+        "delta_rho_vs_static_ai": -0.010156382036504152,
+        "delta_rho_ci_lo": -0.030469146109512457,
+        "delta_rho_ci_hi": 0.0,
+        "boot_p_vs_static_ai": 0.6431356864313569,
+        "escalation_rate": 0.2,
+        "compute_saving_vs_all_md": 0.8
+      }
+    ],
+    "triage_thresholds_fold_local": true
+  },
+  "ATLAS__MegaScale__Stability": {
+    "stage1_features": [
+      "rank_rsa",
+      "rank_proteinmpnn_bb",
+      "rank_saprot",
+      "rank_esm2_650m",
+      "rank_thermompnn"
+    ],
+    "stage1_mean_weights": [
+      0.0342,
+      0.1453,
+      0.073,
+      0.0376,
+      0.7099
+    ],
+    "stage2_features": [
+      "rank_rsa",
+      "rank_proteinmpnn_bb",
+      "rank_saprot",
+      "rank_esm2_650m",
+      "rank_thermompnn",
+      "rank_rmsf_atlas_300k_npt"
+    ],
+    "stage2_mean_weights": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "stage2_sd_weights": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "triage_curve": [
+      {
+        "atlas": "ATLAS",
+        "benchmark": "MegaScale",
+        "assay_group": "Stability",
+        "model_name": "TwoStage_Triage_10pct_MD",
+        "outer_folds": 5,
+        "n_clusters": 5,
+        "oof_mean_rho": 0.8567052432887532,
+        "oof_rho_ci_lo": 0.8241424163172036,
+        "oof_rho_ci_hi": 0.8877664118109069,
+        "oof_auroc_midpoint": 0.9540322797941422,
+        "oof_auroc_tieaware": 0.9540322797941422,
+        "delta_rho_vs_static_ai": 0.0012025901942645633,
+        "delta_rho_ci_lo": 0.0,
+        "delta_rho_ci_hi": 0.00360777058279369,
+        "boot_p_vs_static_ai": 0.6491350864913509,
+        "escalation_rate": 0.4,
+        "compute_saving_vs_all_md": 0.6
+      },
+      {
+        "atlas": "ATLAS",
+        "benchmark": "MegaScale",
+        "assay_group": "Stability",
+        "model_name": "TwoStage_Triage_15pct_MD",
+        "outer_folds": 5,
+        "n_clusters": 5,
+        "oof_mean_rho": 0.8567052432887532,
+        "oof_rho_ci_lo": 0.8241424163172036,
+        "oof_rho_ci_hi": 0.8880223496820066,
+        "oof_auroc_midpoint": 0.9540322797941422,
+        "oof_auroc_tieaware": 0.9540322797941422,
+        "delta_rho_vs_static_ai": 0.0012025901942645633,
+        "delta_rho_ci_lo": 0.0,
+        "delta_rho_ci_hi": 0.00360777058279369,
+        "boot_p_vs_static_ai": 0.6419358064193581,
+        "escalation_rate": 0.4,
+        "compute_saving_vs_all_md": 0.6
+      },
+      {
+        "atlas": "ATLAS",
+        "benchmark": "MegaScale",
+        "assay_group": "Stability",
+        "model_name": "TwoStage_Triage_25pct_MD",
+        "outer_folds": 5,
+        "n_clusters": 5,
+        "oof_mean_rho": 0.8567052432887532,
+        "oof_rho_ci_lo": 0.8241424163172036,
+        "oof_rho_ci_hi": 0.8877728102576844,
+        "oof_auroc_midpoint": 0.9540322797941422,
+        "oof_auroc_tieaware": 0.9540322797941422,
+        "delta_rho_vs_static_ai": 0.0012025901942645633,
+        "delta_rho_ci_lo": 0.0,
+        "delta_rho_ci_hi": 0.00360777058279369,
+        "boot_p_vs_static_ai": 0.6535346465353464,
+        "escalation_rate": 0.4,
+        "compute_saving_vs_all_md": 0.6
+      }
+    ],
+    "triage_thresholds_fold_local": true
+  },
+  "MISATO__FireProtDB_dTm__Stability": {
+    "stage1_features": [
+      "rank_rsa",
+      "rank_proteinmpnn_bb",
+      "rank_saprot",
+      "rank_esm2_650m",
+      "rank_thermompnn"
+    ],
+    "stage1_mean_weights": [
+      0.0985,
+      0.1002,
+      0.2843,
+      0.1747,
+      0.3422
+    ],
+    "stage2_features": [
+      "rank_rsa",
+      "rank_proteinmpnn_bb",
+      "rank_saprot",
+      "rank_esm2_650m",
+      "rank_thermompnn",
+      "rank_rmsf_misato_amber_holo"
+    ],
+    "stage2_mean_weights": [
+      0.094,
+      0.0828,
+      0.2161,
+      0.1212,
+      0.2558,
+      0.23
+    ],
+    "stage2_sd_weights": [
+      0.0539,
+      0.0888,
+      0.0636,
+      0.0295,
+      0.1033,
+      0.0314
+    ],
+    "triage_curve": [
+      {
+        "atlas": "MISATO",
+        "benchmark": "FireProtDB_dTm",
+        "assay_group": "Stability",
+        "model_name": "TwoStage_Triage_10pct_MD",
+        "outer_folds": 5,
+        "n_clusters": 12,
+        "oof_mean_rho": 0.4101966845951707,
+        "oof_rho_ci_lo": 0.23401727149484902,
+        "oof_rho_ci_hi": 0.5735851097998075,
+        "oof_auroc_midpoint": 0.7354617060499413,
+        "oof_auroc_tieaware": 0.7354617060499413,
+        "delta_rho_vs_static_ai": 0.02019788778117762,
+        "delta_rho_ci_lo": 0.0,
+        "delta_rho_ci_hi": 0.04238508482614589,
+        "boot_p_vs_static_ai": 0.06319368063193681,
+        "escalation_rate": 0.31666666666666665,
+        "compute_saving_vs_all_md": 0.6833333333333333
+      },
+      {
+        "atlas": "MISATO",
+        "benchmark": "FireProtDB_dTm",
+        "assay_group": "Stability",
+        "model_name": "TwoStage_Triage_15pct_MD",
+        "outer_folds": 5,
+        "n_clusters": 12,
+        "oof_mean_rho": 0.4101966845951707,
+        "oof_rho_ci_lo": 0.2361933496262821,
+        "oof_rho_ci_hi": 0.5736767292170194,
+        "oof_auroc_midpoint": 0.7354617060499413,
+        "oof_auroc_tieaware": 0.7354617060499413,
+        "delta_rho_vs_static_ai": 0.02019788778117762,
+        "delta_rho_ci_lo": 0.0,
+        "delta_rho_ci_hi": 0.040965071212327536,
+        "boot_p_vs_static_ai": 0.06459354064593541,
+        "escalation_rate": 0.31666666666666665,
+        "compute_saving_vs_all_md": 0.6833333333333333
+      },
+      {
+        "atlas": "MISATO",
+        "benchmark": "FireProtDB_dTm",
+        "assay_group": "Stability",
+        "model_name": "TwoStage_Triage_25pct_MD",
+        "outer_folds": 5,
+        "n_clusters": 12,
+        "oof_mean_rho": 0.4114811612670808,
+        "oof_rho_ci_lo": 0.23659937400148798,
+        "oof_rho_ci_hi": 0.575072840199509,
+        "oof_auroc_midpoint": 0.7349421820010056,
+        "oof_auroc_tieaware": 0.7349421820010056,
+        "delta_rho_vs_static_ai": 0.021482364453087748,
+        "delta_rho_ci_lo": 0.002568953343820258,
+        "delta_rho_ci_hi": 0.042964728906175496,
+        "boot_p_vs_static_ai": 0.013798620137986202,
+        "escalation_rate": 0.3833333333333333,
+        "compute_saving_vs_all_md": 0.6166666666666667
+      }
+    ],
+    "triage_thresholds_fold_local": true
+  },
+  "MISATO__FireProtDB_ddG__Stability": {
+    "stage1_features": [
+      "rank_rsa",
+      "rank_proteinmpnn_bb",
+      "rank_saprot",
+      "rank_esm2_650m",
+      "rank_thermompnn"
+    ],
+    "stage1_mean_weights": [
+      0.2039,
+      0.0327,
+      0.369,
+      0.0735,
+      0.3208
+    ],
+    "stage2_features": [
+      "rank_rsa",
+      "rank_proteinmpnn_bb",
+      "rank_saprot",
+      "rank_esm2_650m",
+      "rank_thermompnn",
+      "rank_rmsf_misato_amber_holo"
+    ],
+    "stage2_mean_weights": [
+      0.4153,
+      0.0706,
+      0.0841,
+      0.1132,
+      0.2312,
+      0.0856
+    ],
+    "stage2_sd_weights": [
+      0.185,
+      0.0559,
+      0.0877,
+      0.0966,
+      0.1237,
+      0.046
+    ],
+    "triage_curve": [
+      {
+        "atlas": "MISATO",
+        "benchmark": "FireProtDB_ddG",
+        "assay_group": "Stability",
+        "model_name": "TwoStage_Triage_10pct_MD",
+        "outer_folds": 5,
+        "n_clusters": 16,
+        "oof_mean_rho": 0.37607699954919693,
+        "oof_rho_ci_lo": 0.22000193684585045,
+        "oof_rho_ci_hi": 0.5182565792624965,
+        "oof_auroc_midpoint": 0.7495673922843141,
+        "oof_auroc_tieaware": 0.7495673922843141,
+        "delta_rho_vs_static_ai": -0.018470833651131027,
+        "delta_rho_ci_lo": -0.061536492888876956,
+        "delta_rho_ci_hi": 0.00612399193548388,
+        "boot_p_vs_static_ai": 0.7051294870512949,
+        "escalation_rate": 0.1,
+        "compute_saving_vs_all_md": 0.9
+      },
+      {
+        "atlas": "MISATO",
+        "benchmark": "FireProtDB_ddG",
+        "assay_group": "Stability",
+        "model_name": "TwoStage_Triage_15pct_MD",
+        "outer_folds": 5,
+        "n_clusters": 16,
+        "oof_mean_rho": 0.3780290195364385,
+        "oof_rho_ci_lo": 0.22434233227506295,
+        "oof_rho_ci_hi": 0.5217413431004402,
+        "oof_auroc_midpoint": 0.7518067734008056,
+        "oof_auroc_tieaware": 0.7518067734008056,
+        "delta_rho_vs_static_ai": -0.016518813663889357,
+        "delta_rho_ci_lo": -0.061536492888876956,
+        "delta_rho_ci_hi": 0.00807601192272555,
+        "boot_p_vs_static_ai": 0.7143285671432856,
+        "escalation_rate": 0.3,
+        "compute_saving_vs_all_md": 0.7
+      },
+      {
+        "atlas": "MISATO",
+        "benchmark": "FireProtDB_ddG",
+        "assay_group": "Stability",
+        "model_name": "TwoStage_Triage_25pct_MD",
+        "outer_folds": 5,
+        "n_clusters": 16,
+        "oof_mean_rho": 0.3740123003227812,
+        "oof_rho_ci_lo": 0.21664961233340393,
+        "oof_rho_ci_hi": 0.5158878533163189,
+        "oof_auroc_midpoint": 0.7504253369977751,
+        "oof_auroc_tieaware": 0.7504253369977751,
+        "delta_rho_vs_static_ai": -0.02053553287754672,
+        "delta_rho_ci_lo": -0.06761791132895002,
+        "delta_rho_ci_hi": 0.00612399193548388,
+        "boot_p_vs_static_ai": 0.36336366363363665,
+        "escalation_rate": 0.35,
+        "compute_saving_vs_all_md": 0.65
+      }
+    ],
+    "triage_thresholds_fold_local": true
+  },
+  "MISATO__MegaScale__Stability": {
+    "stage1_features": [
+      "rank_rsa",
+      "rank_proteinmpnn_bb",
+      "rank_saprot",
+      "rank_esm2_650m",
+      "rank_thermompnn"
+    ],
+    "stage1_mean_weights": [
+      0.0481,
+      0.1229,
+      0.0504,
+      0.0477,
+      0.7309
+    ],
+    "stage2_features": [
+      "rank_rsa",
+      "rank_proteinmpnn_bb",
+      "rank_saprot",
+      "rank_esm2_650m",
+      "rank_thermompnn",
+      "rank_rmsf_misato_amber_holo"
+    ],
+    "stage2_mean_weights": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "stage2_sd_weights": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "triage_curve": [
+      {
+        "atlas": "MISATO",
+        "benchmark": "MegaScale",
+        "assay_group": "Stability",
+        "model_name": "TwoStage_Triage_10pct_MD",
+        "outer_folds": 5,
+        "n_clusters": 7,
+        "oof_mean_rho": 0.8209993223770942,
+        "oof_rho_ci_lo": 0.7594376499484803,
+        "oof_rho_ci_hi": 0.8769855838194057,
+        "oof_auroc_midpoint": 0.9123569023569024,
+        "oof_auroc_tieaware": 0.9123569023569024,
+        "delta_rho_vs_static_ai": 0.0009282937043580011,
+        "delta_rho_ci_lo": -0.0029900440419328472,
+        "delta_rho_ci_hi": 0.0057749251550068504,
+        "boot_p_vs_static_ai": 0.8889111088891111,
+        "escalation_rate": 0.4,
+        "compute_saving_vs_all_md": 0.6
+      },
+      {
+        "atlas": "MISATO",
+        "benchmark": "MegaScale",
+        "assay_group": "Stability",
+        "model_name": "TwoStage_Triage_15pct_MD",
+        "outer_folds": 5,
+        "n_clusters": 7,
+        "oof_mean_rho": 0.8209993223770942,
+        "oof_rho_ci_lo": 0.7586716323190487,
+        "oof_rho_ci_hi": 0.8775030404859905,
+        "oof_auroc_midpoint": 0.9123569023569024,
+        "oof_auroc_tieaware": 0.9123569023569024,
+        "delta_rho_vs_static_ai": 0.0009282937043580011,
+        "delta_rho_ci_lo": -0.0029900440419328472,
+        "delta_rho_ci_hi": 0.0057749251550068504,
+        "boot_p_vs_static_ai": 0.8779122087791221,
+        "escalation_rate": 0.4,
+        "compute_saving_vs_all_md": 0.6
+      },
+      {
+        "atlas": "MISATO",
+        "benchmark": "MegaScale",
+        "assay_group": "Stability",
+        "model_name": "TwoStage_Triage_25pct_MD",
+        "outer_folds": 5,
+        "n_clusters": 7,
+        "oof_mean_rho": 0.8209993223770942,
+        "oof_rho_ci_lo": 0.759686210911327,
+        "oof_rho_ci_hi": 0.8772251194491888,
+        "oof_auroc_midpoint": 0.9123569023569024,
+        "oof_auroc_tieaware": 0.9123569023569024,
+        "delta_rho_vs_static_ai": 0.0009282937043580011,
+        "delta_rho_ci_lo": -0.0029900440419328472,
+        "delta_rho_ci_hi": 0.0057749251550068504,
+        "boot_p_vs_static_ai": 0.8793120687931207,
+        "escalation_rate": 0.4,
+        "compute_saving_vs_all_md": 0.6
+      }
+    ],
+    "triage_thresholds_fold_local": true
+  },
+  "MISATO__ProteinGym__Abundance": {
+    "stage1_features": [
+      "rank_rsa",
+      "rank_proteinmpnn_bb",
+      "rank_saprot",
+      "rank_esm2_650m",
+      "rank_thermompnn"
+    ],
+    "stage1_mean_weights": [
+      0.3342,
+      0.0648,
+      0.1485,
+      0.3795,
+      0.0729
+    ],
+    "stage2_features": [
+      "rank_rsa",
+      "rank_proteinmpnn_bb",
+      "rank_saprot",
+      "rank_esm2_650m",
+      "rank_thermompnn",
+      "rank_rmsf_misato_amber_holo"
+    ],
+    "stage2_mean_weights": [
+      0.2817,
+      0.0474,
+      0.1592,
+      0.3568,
+      0.0935,
+      0.0613
+    ],
+    "stage2_sd_weights": [
+      0.0466,
+      0.0103,
+      0.036,
+      0.0497,
+      0.0227,
+      0.0144
+    ],
+    "triage_curve": [
+      {
+        "atlas": "MISATO",
+        "benchmark": "ProteinGym",
+        "assay_group": "Abundance",
+        "model_name": "TwoStage_Triage_10pct_MD",
+        "outer_folds": 5,
+        "n_clusters": 22,
+        "oof_mean_rho": 0.5389561173451392,
+        "oof_rho_ci_lo": 0.4638706612962072,
+        "oof_rho_ci_hi": 0.6138650715249374,
+        "oof_auroc_midpoint": 0.7865287752480234,
+        "oof_auroc_tieaware": 0.7865287752480234,
+        "delta_rho_vs_static_ai": -0.00046714393979334357,
+        "delta_rho_ci_lo": -0.004335545997324891,
+        "delta_rho_ci_hi": 0.0029329918088481775,
+        "boot_p_vs_static_ai": 0.7921207879212079,
+        "escalation_rate": 0.1476190476190476,
+        "compute_saving_vs_all_md": 0.8523809523809525
+      },
+      {
+        "atlas": "MISATO",
+        "benchmark": "ProteinGym",
+        "assay_group": "Abundance",
+        "model_name": "TwoStage_Triage_15pct_MD",
+        "outer_folds": 5,
+        "n_clusters": 22,
+        "oof_mean_rho": 0.5392141483527348,
+        "oof_rho_ci_lo": 0.4625128199243792,
+        "oof_rho_ci_hi": 0.613761208274683,
+        "oof_auroc_midpoint": 0.786713460519043,
+        "oof_auroc_tieaware": 0.786713460519043,
+        "delta_rho_vs_static_ai": -0.00020911293219767253,
+        "delta_rho_ci_lo": -0.004114599846487707,
+        "delta_rho_ci_hi": 0.003151693221491996,
+        "boot_p_vs_static_ai": 0.9751024897510249,
+        "escalation_rate": 0.17619047619047618,
+        "compute_saving_vs_all_md": 0.8238095238095238
+      },
+      {
+        "atlas": "MISATO",
+        "benchmark": "ProteinGym",
+        "assay_group": "Abundance",
+        "model_name": "TwoStage_Triage_25pct_MD",
+        "outer_folds": 5,
+        "n_clusters": 22,
+        "oof_mean_rho": 0.541313494577314,
+        "oof_rho_ci_lo": 0.4659051636780021,
+        "oof_rho_ci_hi": 0.6146857286490875,
+        "oof_auroc_midpoint": 0.7871815876896608,
+        "oof_auroc_tieaware": 0.7871815876896608,
+        "delta_rho_vs_static_ai": 0.0018902332923815357,
+        "delta_rho_ci_lo": -0.002716637759564222,
+        "delta_rho_ci_hi": 0.0062201562473206354,
+        "boot_p_vs_static_ai": 0.404959504049595,
+        "escalation_rate": 0.2333333333333333,
+        "compute_saving_vs_all_md": 0.7666666666666667
+      }
+    ],
+    "triage_thresholds_fold_local": true
+  },
+  "MISATO__ProteinGym__Activity_Binding": {
+    "stage1_features": [
+      "rank_rsa",
+      "rank_proteinmpnn_bb",
+      "rank_saprot",
+      "rank_esm2_650m",
+      "rank_thermompnn"
+    ],
+    "stage1_mean_weights": [
+      0.2383,
+      0.0555,
+      0.2436,
+      0.4006,
+      0.0619
+    ],
+    "stage2_features": [
+      "rank_rsa",
+      "rank_proteinmpnn_bb",
+      "rank_saprot",
+      "rank_esm2_650m",
+      "rank_thermompnn",
+      "rank_rmsf_misato_amber_holo"
+    ],
+    "stage2_mean_weights": [
+      0.1775,
+      0.053,
+      0.1836,
+      0.4068,
+      0.1606,
+      0.0185
+    ],
+    "stage2_sd_weights": [
+      0.0725,
+      0.0196,
+      0.0778,
+      0.0359,
+      0.0427,
+      0.0176
+    ],
+    "triage_curve": [
+      {
+        "atlas": "MISATO",
+        "benchmark": "ProteinGym",
+        "assay_group": "Activity_Binding",
+        "model_name": "TwoStage_Triage_10pct_MD",
+        "outer_folds": 5,
+        "n_clusters": 12,
+        "oof_mean_rho": 0.6195530273135567,
+        "oof_rho_ci_lo": 0.5441771456940275,
+        "oof_rho_ci_hi": 0.6908768998055813,
+        "oof_auroc_midpoint": 0.7832793785665015,
+        "oof_auroc_tieaware": 0.7832793785665015,
+        "delta_rho_vs_static_ai": -0.0024476355875862285,
+        "delta_rho_ci_lo": -0.005880128194716954,
+        "delta_rho_ci_hi": 0.0,
+        "boot_p_vs_static_ai": 0.2233776622337766,
+        "escalation_rate": 0.11666666666666665,
+        "compute_saving_vs_all_md": 0.8833333333333333
+      },
+      {
+        "atlas": "MISATO",
+        "benchmark": "ProteinGym",
+        "assay_group": "Activity_Binding",
+        "model_name": "TwoStage_Triage_15pct_MD",
+        "outer_folds": 5,
+        "n_clusters": 12,
+        "oof_mean_rho": 0.6182824238353423,
+        "oof_rho_ci_lo": 0.5410752723820088,
+        "oof_rho_ci_hi": 0.6894458667553702,
+        "oof_auroc_midpoint": 0.7828141656737945,
+        "oof_auroc_tieaware": 0.7828141656737945,
+        "delta_rho_vs_static_ai": -0.003718239065800641,
+        "delta_rho_ci_lo": -0.007722224590271197,
+        "delta_rho_ci_hi": 0.0,
+        "boot_p_vs_static_ai": 0.06359364063593641,
+        "escalation_rate": 0.18333333333333332,
+        "compute_saving_vs_all_md": 0.8166666666666667
+      },
+      {
+        "atlas": "MISATO",
+        "benchmark": "ProteinGym",
+        "assay_group": "Activity_Binding",
+        "model_name": "TwoStage_Triage_25pct_MD",
+        "outer_folds": 5,
+        "n_clusters": 12,
+        "oof_mean_rho": 0.6186612514766598,
+        "oof_rho_ci_lo": 0.5419517179639243,
+        "oof_rho_ci_hi": 0.6890986273994626,
+        "oof_auroc_midpoint": 0.7835031667398257,
+        "oof_auroc_tieaware": 0.7835031667398257,
+        "delta_rho_vs_static_ai": -0.003339411424483125,
+        "delta_rho_ci_lo": -0.0074369683177962775,
+        "delta_rho_ci_hi": 0.00024470708705565114,
+        "boot_p_vs_static_ai": 0.07739226077392261,
+        "escalation_rate": 0.25,
+        "compute_saving_vs_all_md": 0.75
+      }
+    ],
+    "triage_thresholds_fold_local": true
+  },
+  "mdCATH__FireProtDB_dTm__Stability": {
+    "stage1_features": [
+      "rank_rsa",
+      "rank_proteinmpnn_bb",
+      "rank_saprot",
+      "rank_esm2_650m",
+      "rank_thermompnn"
+    ],
+    "stage1_mean_weights": [
+      0.1149,
+      0.2769,
+      0.3338,
+      0.1263,
+      0.1482
+    ],
+    "stage2_features": [
+      "rank_rsa",
+      "rank_proteinmpnn_bb",
+      "rank_saprot",
+      "rank_esm2_650m",
+      "rank_thermompnn",
+      "rank_rmsf_mdcath_320k_nvt"
+    ],
+    "stage2_mean_weights": [
+      0.139,
+      0.1936,
+      0.2667,
+      0.1843,
+      0.089,
+      0.1274
+    ],
+    "stage2_sd_weights": [
+      0.0472,
+      0.0945,
+      0.0552,
+      0.0229,
+      0.1082,
+      0.0659
+    ],
+    "triage_curve": [
+      {
+        "atlas": "mdCATH",
+        "benchmark": "FireProtDB_dTm",
+        "assay_group": "Stability",
+        "model_name": "TwoStage_Triage_10pct_MD",
+        "outer_folds": 5,
+        "n_clusters": 7,
+        "oof_mean_rho": 0.37153918557266835,
+        "oof_rho_ci_lo": 0.09232849193669992,
+        "oof_rho_ci_hi": 0.6166185331603161,
+        "oof_auroc_midpoint": 0.6921855921855922,
+        "oof_auroc_tieaware": 0.6921855921855922,
+        "delta_rho_vs_static_ai": 0.002088715594614115,
+        "delta_rho_ci_lo": 0.0,
+        "delta_rho_ci_hi": 0.0062661467838423445,
+        "boot_p_vs_static_ai": 0.6753324667533247,
+        "escalation_rate": 0.2,
+        "compute_saving_vs_all_md": 0.8
+      },
+      {
+        "atlas": "mdCATH",
+        "benchmark": "FireProtDB_dTm",
+        "assay_group": "Stability",
+        "model_name": "TwoStage_Triage_15pct_MD",
+        "outer_folds": 5,
+        "n_clusters": 7,
+        "oof_mean_rho": 0.37153918557266835,
+        "oof_rho_ci_lo": 0.08815099347306068,
+        "oof_rho_ci_hi": 0.6146088641244623,
+        "oof_auroc_midpoint": 0.6921855921855922,
+        "oof_auroc_tieaware": 0.6921855921855922,
+        "delta_rho_vs_static_ai": 0.002088715594614115,
+        "delta_rho_ci_lo": 0.0,
+        "delta_rho_ci_hi": 0.0062661467838423445,
+        "boot_p_vs_static_ai": 0.6957304269573042,
+        "escalation_rate": 0.2,
+        "compute_saving_vs_all_md": 0.8
+      },
+      {
+        "atlas": "mdCATH",
+        "benchmark": "FireProtDB_dTm",
+        "assay_group": "Stability",
+        "model_name": "TwoStage_Triage_25pct_MD",
+        "outer_folds": 5,
+        "n_clusters": 7,
+        "oof_mean_rho": 0.37153918557266835,
+        "oof_rho_ci_lo": 0.08783916367667212,
+        "oof_rho_ci_hi": 0.6172340513119742,
+        "oof_auroc_midpoint": 0.6921855921855922,
+        "oof_auroc_tieaware": 0.6921855921855922,
+        "delta_rho_vs_static_ai": 0.002088715594614115,
+        "delta_rho_ci_lo": 0.0,
+        "delta_rho_ci_hi": 0.0062661467838423445,
+        "boot_p_vs_static_ai": 0.664933506649335,
+        "escalation_rate": 0.2,
+        "compute_saving_vs_all_md": 0.8
+      }
+    ],
+    "triage_thresholds_fold_local": true
+  },
+  "mdCATH__FireProtDB_ddG__Stability": {
+    "stage1_features": [
+      "rank_rsa",
+      "rank_proteinmpnn_bb",
+      "rank_saprot",
+      "rank_esm2_650m",
+      "rank_thermompnn"
+    ],
+    "stage1_mean_weights": [
+      0.3213,
+      0.0693,
+      0.312,
+      0.2259,
+      0.0716
+    ],
+    "stage2_features": [
+      "rank_rsa",
+      "rank_proteinmpnn_bb",
+      "rank_saprot",
+      "rank_esm2_650m",
+      "rank_thermompnn",
+      "rank_rmsf_mdcath_320k_nvt"
+    ],
+    "stage2_mean_weights": [
+      0.1231,
+      0.0402,
+      0.5622,
+      0.0244,
+      0.1124,
+      0.1378
+    ],
+    "stage2_sd_weights": [
+      0.0705,
+      0.0129,
+      0.2682,
+      0.0184,
+      0.1703,
+      0.022
+    ],
+    "triage_curve": [
+      {
+        "atlas": "mdCATH",
+        "benchmark": "FireProtDB_ddG",
+        "assay_group": "Stability",
+        "model_name": "TwoStage_Triage_10pct_MD",
+        "outer_folds": 5,
+        "n_clusters": 14,
+        "oof_mean_rho": 0.10870062431083324,
+        "oof_rho_ci_lo": -0.10813786574506803,
+        "oof_rho_ci_hi": 0.3064948731543705,
+        "oof_auroc_midpoint": 0.6337250051535765,
+        "oof_auroc_tieaware": 0.6337250051535765,
+        "delta_rho_vs_static_ai": -0.013480792505595366,
+        "delta_rho_ci_lo": -0.03652532682554185,
+        "delta_rho_ci_hi": 0.0,
+        "boot_p_vs_static_ai": 0.22577742225777422,
+        "escalation_rate": 0.15,
+        "compute_saving_vs_all_md": 0.85
+      },
+      {
+        "atlas": "mdCATH",
+        "benchmark": "FireProtDB_ddG",
+        "assay_group": "Stability",
+        "model_name": "TwoStage_Triage_15pct_MD",
+        "outer_folds": 5,
+        "n_clusters": 14,
+        "oof_mean_rho": 0.10870062431083324,
+        "oof_rho_ci_lo": -0.11073152870060357,
+        "oof_rho_ci_hi": 0.30523950803931466,
+        "oof_auroc_midpoint": 0.6337250051535765,
+        "oof_auroc_tieaware": 0.6337250051535765,
+        "delta_rho_vs_static_ai": -0.013480792505595366,
+        "delta_rho_ci_lo": -0.03652532682554185,
+        "delta_rho_ci_hi": 0.0,
+        "boot_p_vs_static_ai": 0.23497650234976503,
+        "escalation_rate": 0.15,
+        "compute_saving_vs_all_md": 0.85
+      },
+      {
+        "atlas": "mdCATH",
+        "benchmark": "FireProtDB_ddG",
+        "assay_group": "Stability",
+        "model_name": "TwoStage_Triage_25pct_MD",
+        "outer_folds": 5,
+        "n_clusters": 14,
+        "oof_mean_rho": 0.1342107545131954,
+        "oof_rho_ci_lo": -0.08281249742306283,
+        "oof_rho_ci_hi": 0.3300335068714267,
+        "oof_auroc_midpoint": 0.6469800041228613,
+        "oof_auroc_tieaware": 0.6469800041228613,
+        "delta_rho_vs_static_ai": 0.012029337696766814,
+        "delta_rho_ci_lo": -0.0315556302855611,
+        "delta_rho_ci_hi": 0.07081978205690131,
+        "boot_p_vs_static_ai": 0.7287271272872713,
+        "escalation_rate": 0.3,
+        "compute_saving_vs_all_md": 0.7
+      }
+    ],
+    "triage_thresholds_fold_local": true
+  },
+  "mdCATH__MegaScale__Stability": {
+    "stage1_features": [
+      "rank_rsa",
+      "rank_proteinmpnn_bb",
+      "rank_saprot",
+      "rank_esm2_650m",
+      "rank_thermompnn"
+    ],
+    "stage1_mean_weights": [
+      0.1377,
+      0.1136,
+      0.1467,
+      0.1685,
+      0.4335
+    ],
+    "stage2_features": [
+      "rank_rsa",
+      "rank_proteinmpnn_bb",
+      "rank_saprot",
+      "rank_esm2_650m",
+      "rank_thermompnn",
+      "rank_rmsf_mdcath_320k_nvt"
+    ],
+    "stage2_mean_weights": [
+      0.167,
+      0.0186,
+      0.1391,
+      0.1238,
+      0.487,
+      0.0646
+    ],
+    "stage2_sd_weights": [
+      0.0256,
+      0.0023,
+      0.0287,
+      0.0143,
+      0.0243,
+      0.0225
+    ],
+    "triage_curve": [
+      {
+        "atlas": "mdCATH",
+        "benchmark": "MegaScale",
+        "assay_group": "Stability",
+        "model_name": "TwoStage_Triage_10pct_MD",
+        "outer_folds": 5,
+        "n_clusters": 35,
+        "oof_mean_rho": 0.7779456436467777,
+        "oof_rho_ci_lo": 0.7357155632447797,
+        "oof_rho_ci_hi": 0.8147415252487068,
+        "oof_auroc_midpoint": 0.8978287985478958,
+        "oof_auroc_tieaware": 0.8978287985478958,
+        "delta_rho_vs_static_ai": 0.0023931676503875193,
+        "delta_rho_ci_lo": -0.000394204435020765,
+        "delta_rho_ci_hi": 0.006269770233189566,
+        "boot_p_vs_static_ai": 0.16798320167983202,
+        "escalation_rate": 0.10714285714285714,
+        "compute_saving_vs_all_md": 0.8928571428571429
+      },
+      {
+        "atlas": "mdCATH",
+        "benchmark": "MegaScale",
+        "assay_group": "Stability",
+        "model_name": "TwoStage_Triage_15pct_MD",
+        "outer_folds": 5,
+        "n_clusters": 35,
+        "oof_mean_rho": 0.7775717097180265,
+        "oof_rho_ci_lo": 0.7350614148747353,
+        "oof_rho_ci_hi": 0.8146879839043837,
+        "oof_auroc_midpoint": 0.8974000994217123,
+        "oof_auroc_tieaware": 0.8974000994217123,
+        "delta_rho_vs_static_ai": 0.0020192337216363137,
+        "delta_rho_ci_lo": -0.001114458710092319,
+        "delta_rho_ci_hi": 0.005954987224967793,
+        "boot_p_vs_static_ai": 0.28617138286171384,
+        "escalation_rate": 0.18214285714285713,
+        "compute_saving_vs_all_md": 0.8178571428571428
+      },
+      {
+        "atlas": "mdCATH",
+        "benchmark": "MegaScale",
+        "assay_group": "Stability",
+        "model_name": "TwoStage_Triage_25pct_MD",
+        "outer_folds": 5,
+        "n_clusters": 35,
+        "oof_mean_rho": 0.7749387826394388,
+        "oof_rho_ci_lo": 0.7309432804458873,
+        "oof_rho_ci_hi": 0.8125057415737476,
+        "oof_auroc_midpoint": 0.8963454539650109,
+        "oof_auroc_tieaware": 0.8963454539650109,
+        "delta_rho_vs_static_ai": -0.000613693356951225,
+        "delta_rho_ci_lo": -0.005574433977185643,
+        "delta_rho_ci_hi": 0.00431567371695022,
+        "boot_p_vs_static_ai": 0.7913208679132087,
+        "escalation_rate": 0.29642857142857143,
+        "compute_saving_vs_all_md": 0.7035714285714285
+      }
+    ],
+    "triage_thresholds_fold_local": true
+  },
+  "mdCATH__ProteinGym__Abundance": {
+    "stage1_features": [
+      "rank_rsa",
+      "rank_proteinmpnn_bb",
+      "rank_saprot",
+      "rank_esm2_650m",
+      "rank_thermompnn"
+    ],
+    "stage1_mean_weights": [
+      0.0766,
+      0.0518,
+      0.1103,
+      0.6178,
+      0.1434
+    ],
+    "stage2_features": [
+      "rank_rsa",
+      "rank_proteinmpnn_bb",
+      "rank_saprot",
+      "rank_esm2_650m",
+      "rank_thermompnn",
+      "rank_rmsf_mdcath_320k_nvt"
+    ],
+    "stage2_mean_weights": [
+      0.2409,
+      0.0212,
+      0.0486,
+      0.6328,
+      0.0435,
+      0.0131
+    ],
+    "stage2_sd_weights": [
+      0.2234,
+      0.026,
+      0.0478,
+      0.3191,
+      0.0359,
+      0.0119
+    ],
+    "triage_curve": [
+      {
+        "atlas": "mdCATH",
+        "benchmark": "ProteinGym",
+        "assay_group": "Abundance",
+        "model_name": "TwoStage_Triage_10pct_MD",
+        "outer_folds": 5,
+        "n_clusters": 7,
+        "oof_mean_rho": 0.33185235566693916,
+        "oof_rho_ci_lo": 0.08575188180767324,
+        "oof_rho_ci_hi": 0.551489300174685,
+        "oof_auroc_midpoint": 0.6723984938964433,
+        "oof_auroc_tieaware": 0.6723984938964433,
+        "delta_rho_vs_static_ai": -0.009641076932410897,
+        "delta_rho_ci_lo": -0.02892323079723269,
+        "delta_rho_ci_hi": 0.0,
+        "boot_p_vs_static_ai": 0.6735326467353264,
+        "escalation_rate": 0.2,
+        "compute_saving_vs_all_md": 0.8
+      },
+      {
+        "atlas": "mdCATH",
+        "benchmark": "ProteinGym",
+        "assay_group": "Abundance",
+        "model_name": "TwoStage_Triage_15pct_MD",
+        "outer_folds": 5,
+        "n_clusters": 7,
+        "oof_mean_rho": 0.33185235566693916,
+        "oof_rho_ci_lo": 0.08575188180767324,
+        "oof_rho_ci_hi": 0.551489300174685,
+        "oof_auroc_midpoint": 0.6723984938964433,
+        "oof_auroc_tieaware": 0.6723984938964433,
+        "delta_rho_vs_static_ai": -0.009641076932410897,
+        "delta_rho_ci_lo": -0.02892323079723269,
+        "delta_rho_ci_hi": 0.0,
+        "boot_p_vs_static_ai": 0.6743325667433256,
+        "escalation_rate": 0.2,
+        "compute_saving_vs_all_md": 0.8
+      },
+      {
+        "atlas": "mdCATH",
+        "benchmark": "ProteinGym",
+        "assay_group": "Abundance",
+        "model_name": "TwoStage_Triage_25pct_MD",
+        "outer_folds": 5,
+        "n_clusters": 7,
+        "oof_mean_rho": 0.33185235566693916,
+        "oof_rho_ci_lo": 0.09227031145395329,
+        "oof_rho_ci_hi": 0.5479828211426796,
+        "oof_auroc_midpoint": 0.6723984938964433,
+        "oof_auroc_tieaware": 0.6723984938964433,
+        "delta_rho_vs_static_ai": -0.009641076932410897,
+        "delta_rho_ci_lo": -0.02892323079723269,
+        "delta_rho_ci_hi": 0.0,
+        "boot_p_vs_static_ai": 0.6727327267273273,
+        "escalation_rate": 0.2,
+        "compute_saving_vs_all_md": 0.8
+      }
+    ],
+    "triage_thresholds_fold_local": true
+  }
+}

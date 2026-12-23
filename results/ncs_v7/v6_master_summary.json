@@ -1,0 +1,18 @@
+{
+  "seed": 20261219,
+  "n_boot": 10000,
+  "n_perm": 10000,
+  "tost_margin": 0.03,
+  "n_total_rows": 25488,
+  "n_unique_proteins": 161,
+  "n_unique_clusters_30pct": 124,
+  "output_row_counts": {
+    "test_a_global_pareto": 153,
+    "test_a_pairwise_stats": 213,
+    "test_b_cross_forcefield_paired": 8,
+    "test_b_ff_rmsf_agreement": 3,
+    "test_c_holo_and_core_orthogonal": 17,
+    "test_d_nested_cv_fusion_and_triage": 66
+  },
+  "status": "PASS"
+}

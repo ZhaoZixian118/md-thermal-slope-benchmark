@@ -1,0 +1,77 @@
+{
+  "gates": {
+    "min_sites_per_protein": 10,
+    "min_muts_per_site_dms": 3,
+    "min_muts_per_site_invitro": 1,
+    "require_100pct_wt_match": true
+  },
+  "MegaScale": {
+    "target_entries": 123,
+    "passed_entries": 56,
+    "total_valid_sites": 3184,
+    "sign_audit": "VERIFIED_NEGATIVE_DESTAB (median ddG_ML=-0.487 < 0; rule: ddG_ML <= -1.0)"
+  },
+  "ProteinGym": {
+    "target_assays": 92,
+    "tsuboyama_overlap_flagged": 23,
+    "non_megascale_passed": 69,
+    "tsuboyama_overlap_passed_excluded_from_union": 23,
+    "non_megascale_passed_by_selection_type": {
+      "Activity": 18,
+      "Binding": 4,
+      "Expression": 3,
+      "OrganismalFitness": 42,
+      "Stability": 2
+    },
+    "total_valid_sites_non_megascale": 20314
+  },
+  "FireProtDB": {
+    "target_uniprots": 529,
+    "total_target_rows_scanned": 485648,
+    "dropped_embedded_megascale_rows": 0,
+    "sign_audit": {
+      "FireProtDB_ddG_invitro": "VERIFIED_POSITIVE_DESTAB (median=0.930 >= 0; rule: ddG >= +1.0)",
+      "FireProtDB_dTm": "median=-1.400 -> destab le -2.0",
+      "FireProtDB_Domainome": "VERIFIED_POSITIVE_DESTAB (median=0.073 >= 0; rule: ddG >= +1.0)"
+    },
+    "cohorts": {
+      "FireProtDB_ddG_invitro": {
+        "proteins_with_raw_muts": 93,
+        "passed_proteins": 30,
+        "passed_proteins_with_ge10_sites_at_ge3_muts": 4,
+        "total_valid_sites": 1004,
+        "v505_domainome_tracked_overlap": 0
+      },
+      "FireProtDB_dTm": {
+        "proteins_with_raw_muts": 96,
+        "passed_proteins": 18,
+        "passed_proteins_with_ge10_sites_at_ge3_muts": 4,
+        "total_valid_sites": 986,
+        "v505_domainome_tracked_overlap": 0
+      },
+      "FireProtDB_Domainome": {
+        "proteins_with_raw_muts": 184,
+        "passed_proteins": 184,
+        "passed_proteins_with_ge10_sites_at_ge3_muts": 184,
+        "total_valid_sites": 17280,
+        "v505_domainome_tracked_overlap": 0
+      }
+    }
+  },
+  "union_zero_double_count": {
+    "total_valid_site_rows": 25488,
+    "unique_cohort_entry_pairs": 173,
+    "by_cohort_site_rows": {
+      "MegaScale": 3184,
+      "ProteinGym_nonMegaScale": 20314,
+      "FireProtDB_ddG_invitro": 1004,
+      "FireProtDB_dTm": 986
+    },
+    "by_cohort_proteins": {
+      "FireProtDB_dTm": 18,
+      "FireProtDB_ddG_invitro": 30,
+      "MegaScale": 56,
+      "ProteinGym_nonMegaScale": 69
+    }
+  }
+}

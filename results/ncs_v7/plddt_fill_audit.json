@@ -1,0 +1,25 @@
+{
+  "rows_total": 128918,
+  "rows_purged_corrupt": 745,
+  "rows_valid_before_fill": 117024,
+  "rows_valid_after_fill": 120866,
+  "rows_unmapped_no_afdb": 8052,
+  "coverage_fraction": 0.937542,
+  "tier1_atlas_local_filled": 0,
+  "tier2_afdb_api_filled": 3842,
+  "tier2_afdb_api_proteins": 46,
+  "tier3_afzip_filled": 0,
+  "forbidden_bfactor_rows": 0,
+  "global_spearman_plddt_vs_neg_rsa": 0.3733,
+  "median_protein_spearman_plddt_vs_neg_rsa": 0.4918,
+  "source_counts": {
+    "afdb_6": 103496,
+    "afdb_v6_api": 9775,
+    "unmapped_no_afdb": 8052,
+    "afzip_bfactor": 2978,
+    "atlas_af2_local": 2874,
+    "afzip_af2_model": 873,
+    "afdb_1": 870
+  },
+  "status": "PASS"
+}

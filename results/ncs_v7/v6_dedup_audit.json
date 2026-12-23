@@ -1,0 +1,37 @@
+{
+  "fireprotdb_megascale_domainome_remaining": 0,
+  "fireprotdb_embedded_megascale_rows_dropped": 0,
+  "fireprotdb_cohorts_isolated": [
+    "FireProtDB_Domainome",
+    "FireProtDB_dTm",
+    "FireProtDB_ddG_invitro"
+  ],
+  "canonical_key": [
+    "cohort",
+    "exp_entry_id",
+    "uniprot_pos",
+    "wt_aa",
+    "mut_aa",
+    "endpoint_type"
+  ],
+  "fireprotdb_domainome_excluded_from_union": true,
+  "mutation_rows_total": 741863,
+  "mutation_rows_by_cohort": {
+    "MegaScale": 57119,
+    "ProteinGym_nonMegaScale": 329306,
+    "ProteinGym_TsuboyamaOverlap": 24393,
+    "FireProtDB_ddG_invitro": 2089,
+    "FireProtDB_dTm": 1599,
+    "FireProtDB_Domainome": 327357
+  },
+  "duplicate_canonical_mutation_keys": 0,
+  "quarantined_wt_mismatch_proteins": 0,
+  "notes": "FireProtDB_Domainome is excluded from the wet-lab union (Pfam homology-imputed, not wet-lab); embedded MegaScale rows in FireProtDB are excluded; remaining overlap is 0.",
+  "mutation_rows_before_key_dedup": 741863,
+  "mutation_rows_after_key_dedup": 741863,
+  "mutation_rows_clean_wet_lab": 390113,
+  "site_rows_clean_wet_lab": 25488,
+  "duplicate_keys_collapsed": 0,
+  "alignment_reference": "experimental_wt_sequence (interim; 184b replaces with real_md_structure)",
+  "md_residue_alignment_note": "placeholder until 184b_align_md_to_exp_v6.py runs; 184b overwrites v6_exp_mutations_aligned.parquet with real_md_structure alignment."
+}
